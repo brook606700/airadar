@@ -17,7 +17,7 @@ from html import escape as esc
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE_NAME = 'AI 實戰情報站'
-SITE_URL = os.environ.get('SITE_URL', 'https://brook606700.github.io/ai-usecases-zh').rstrip('/')
+SITE_URL = os.environ.get('SITE_URL', 'https://brook606700.github.io/airadar').rstrip('/')
 SLOGAN = '每日進步 1%'
 
 CATEGORIES = [

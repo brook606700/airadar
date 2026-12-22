@@ -1,245 +1,245 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel>
   <title>AI 實戰情報站</title>
-  <link>https://brook606700.github.io/ai-usecases-zh/</link>
+  <link>https://brook606700.github.io/airadar/</link>
   <description>每天更新、別人真的跑過的 AI Agent 實戰案例（繁體中文）</description>
   <language>zh-Hant</language>
   <item>
     <title>Threads 神人把 Claude Code 變成 Reel 製作機：一句話從寫稿到成片</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/claude-code-reel-kit-one-line-video.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/claude-code-reel-kit-one-line-video.html</guid>
+    <link>https://brook606700.github.io/airadar/article/claude-code-reel-kit-one-line-video.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/claude-code-reel-kit-one-line-video.html</guid>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     <category>內容與創作</category>
     <description>Threads 上 @jasonxtsai 分享 Claude Code reel-kit 工具包：在 Claude Code 裡放一個資料夾，打一句話「做一支 reel，教新手用 AI 一天寫完一週的貼文」，它自己寫稿、錄旁白、做出每一幕動畫，最後輸出成影片。</description>
   </item>
   <item>
     <title>前 Claude Code 工程師的五步法：先寫規格、讓 AI 問你、做可點 HTML 原型</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/ex-claude-code-engineer-five-step-spec-html-prototype.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/ex-claude-code-engineer-five-step-spec-html-prototype.html</guid>
+    <link>https://brook606700.github.io/airadar/article/ex-claude-code-engineer-five-step-spec-html-prototype.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/ex-claude-code-engineer-five-step-spec-html-prototype.html</guid>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     <category>軟體與開發</category>
     <description>Threads 上 @isaac.startup 分享前 Claude Code 工程師 Thariq 的做法：接手大專案先寫詳細需求規格，讓模型反問你釐清需求，再做可互動的 HTML 原型邊點邊改，最後才讓 AI 動工。這個技巧靠近 100 萬人看過。</description>
   </item>
   <item>
     <title>Muse 新手上路：邀請碼 48 小時內換 10 億符元、Spaces 與 Skills 是什麼</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/muse-newbie-guide-invite-token-skills-spaces.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/muse-newbie-guide-invite-token-skills-spaces.html</guid>
+    <link>https://brook606700.github.io/airadar/article/muse-newbie-guide-invite-token-skills-spaces.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/muse-newbie-guide-invite-token-skills-spaces.html</guid>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
     <category>軟體與開發</category>
     <description>Muse 台灣開放後新手最常踩的雷是載錯 App 與錯過 48 小時邀請碼。整理邀請碼規則、免費額度、Spaces 收藏整理與內建 Skills，還有商店裡兩個藍色 M 的坑。</description>
   </item>
   <item>
     <title>Muse 靈魂設定：先關掉 6 個隱私開關，再把它調成不廢話的台灣助理</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/muse-soul-setup-turn-meta-muse-into-a-taiwan-assistant.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/muse-soul-setup-turn-meta-muse-into-a-taiwan-assistant.html</guid>
+    <link>https://brook606700.github.io/airadar/article/muse-soul-setup-turn-meta-muse-into-a-taiwan-assistant.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/muse-soul-setup-turn-meta-muse-into-a-taiwan-assistant.html</guid>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     <category>軟體與開發</category>
     <description>Meta Muse 12 月 10 日在台灣開放後，Threads 上最多人問的就是「為什麼我的 Muse 用起來很亂」。先把模型訓練、權限這些開關關好，再用一段 Soul 人格卡把說話方式、回覆格式與對外動作的核准規則固定下來。</description>
   </item>
   <item>
     <title>讓 Muse 每天海巡 Threads：改了五輪才好用，附 4 段可複製指令</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/muse-patrol-threads-five-rounds-4-prompts.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/muse-patrol-threads-five-rounds-4-prompts.html</guid>
+    <link>https://brook606700.github.io/airadar/article/muse-patrol-threads-five-rounds-4-prompts.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/muse-patrol-threads-five-rounds-4-prompts.html</guid>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     <category>業務、行銷與客服</category>
     <description>作者把 Threads 經營最花時間的事交給 Meta Muse：每天找值得回的熱門貼文、照自己的真實經驗擬回覆草稿，人審後才送出。前五輪踩到挑到 0 讚小帳、草稿全部同一個模板、編造經驗，最後整理出「只能用清單裡的經驗」的寫法與 4 段指令。</description>
   </item>
   <item>
     <title>Muse 沒效果不是它笨：目標、範例、限制、檢查點四個講清楚</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/muse-prompt-formula-goal-example-limit-checkpoint.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/muse-prompt-formula-goal-example-limit-checkpoint.html</guid>
+    <link>https://brook606700.github.io/airadar/article/muse-prompt-formula-goal-example-limit-checkpoint.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/muse-prompt-formula-goal-example-limit-checkpoint.html</guid>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     <category>工作與營運</category>
     <description>Threads 上一位使用者說，很多人用 Muse 覺得沒效果，「通常不是它笨，是你指令下錯了」。把目標、範例、限制、檢查點四個講完，它才知道怎麼做；最常犯的錯是只丟一句話就要它自己猜。</description>
   </item>
   <item>
     <title>Muse 海巡工讀生：先看 100 篇再挑 3 篇，216 篇只推 3 篇</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/muse-threads-patrol-200-posts-human-review.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/muse-threads-patrol-200-posts-human-review.html</guid>
+    <link>https://brook606700.github.io/airadar/article/muse-threads-patrol-200-posts-human-review.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/muse-threads-patrol-200-posts-human-review.html</guid>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     <category>業務、行銷與客服</category>
     <description>外勞芭把「滑 Threads」外包給 Muse：要求先讀 100 篇以上再挑、只能用真實經驗、沒有適合的不用硬湊。一次回報看了 216 篇、只推薦 3 篇，每篇附連結、熱度、選文理由和寫好的草稿，本人只要審核送出。</description>
   </item>
   <item>
     <title>Muse 晨間簡報：每天 8 點整理行事曆、未讀信與昨天沒做完的事</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/muse-morning-brief-calendar-email-tasks.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/muse-morning-brief-calendar-email-tasks.html</guid>
+    <link>https://brook606700.github.io/airadar/article/muse-morning-brief-calendar-email-tasks.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/muse-morning-brief-calendar-email-tasks.html</guid>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     <category>工作與營運</category>
     <description>Meta Muse 可以連 Gmail 與 Google 日曆，也能設排程。天地人的教學示範把「晨間簡報」做成每天早上 8 點的任務：今天行程、重要未讀信、昨天未完成進度，300 字內條列，只讀不寄信也不改行程。</description>
   </item>
   <item>
     <title>Muse 盯降價：每週一、四晚上查商品台灣售價，降價才告訴你</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/muse-price-watch-scheduled-alerts.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/muse-price-watch-scheduled-alerts.html</guid>
+    <link>https://brook606700.github.io/airadar/article/muse-price-watch-scheduled-alerts.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/muse-price-watch-scheduled-alerts.html</guid>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     <category>省錢與補助</category>
     <description>同一個教學的另一招：把想買的東西列成清單，讓 Muse 排程每週一、四晚上 9 點查台灣售價，只回報有降價或低於目標價的品項，其他寫「無變動」。只查不買、不填付款資料。</description>
   </item>
   <item>
     <title>IG 收藏一堆影片，一句指令讓 Muse 排成旅遊行程</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/muse-ig-saved-posts-to-travel-itinerary.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/muse-ig-saved-posts-to-travel-itinerary.html</guid>
+    <link>https://brook606700.github.io/airadar/article/muse-ig-saved-posts-to-travel-itinerary.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/muse-ig-saved-posts-to-travel-itinerary.html</guid>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     <category>旅遊與訂位</category>
     <description>收藏了一堆旅遊 reels 卻沒時間整理？Threads 上很多人把 IG 收藏交給 Meta Muse：把收藏的景點、餐廳影片整理成按天排好的行程，附移動時間與營業時間。還有人拿 Muse 訂餐廳、追演唱會門票。</description>
   </item>
   <item>
     <title>OpenClaw Agent 每週整理 Obsidian 筆記與 git diff，但別讓它跑腳本</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/generate-weekly-obsidian-vault-reports-from-clips-and-git-di.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/generate-weekly-obsidian-vault-reports-from-clips-and-git-di.html</guid>
+    <link>https://brook606700.github.io/airadar/article/generate-weekly-obsidian-vault-reports-from-clips-and-git-di.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/generate-weekly-obsidian-vault-reports-from-clips-and-git-di.html</guid>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     <category>研究與知識</category>
     <description>Stephan Miller 用 Docker 跑 OpenClaw（DeepSeek V3）每週整理 Obsidian：分類剪藏、寫摘要、分析 git diff；他曾遇到 agent 跑不動腳本時「編造」報告，所以腳本改由主機 crontab 觸發。</description>
   </item>
   <item>
     <title>用 AI Agent 把 Adobe Creative Cloud 全家桶清乾淨</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/uninstall-creative-cloud-apps-with-an-agent-s-help.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/uninstall-creative-cloud-apps-with-an-agent-s-help.html</guid>
+    <link>https://brook606700.github.io/airadar/article/uninstall-creative-cloud-apps-with-an-agent-s-help.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/uninstall-creative-cloud-apps-with-an-agent-s-help.html</guid>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     <category>生活家務</category>
     <description>一位作者用 AI agent 幫他把電腦上多套 Adobe Creative Cloud 應用程式移除；他說工作早就搬到 Figma，退訂省下的錢應該比 LLM token 花費還多。</description>
   </item>
   <item>
     <title>用一個 Telegram 聊天室跑兩家公司的 8 個工作流程，改版後月費回到 25 美元</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/run-two-businesses-workflows-from-telegram.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/run-two-businesses-workflows-from-telegram.html</guid>
+    <link>https://brook606700.github.io/airadar/article/run-two-businesses-workflows-from-telegram.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/run-two-businesses-workflows-from-telegram.html</guid>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     <category>工作與營運</category>
     <description>一位使用者原本用 OpenClaw＋Claude Pro 在 Telegram 跑兩家公司的 8 個流程；Anthropic 改價後月費從 25 漲到 187 美元，他花一個週末改搬到自架的 Hermes Agent 又回到 25 美元。</description>
   </item>
   <item>
     <title>用 OpenClaw 做個人維運助理：每 6 小時查伺服器、早上整理信件、晚上記日誌</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/run-a-personal-ops-assistant-for-servers-email-and-notes.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/run-a-personal-ops-assistant-for-servers-email-and-notes.html</guid>
+    <link>https://brook606700.github.io/airadar/article/run-a-personal-ops-assistant-for-servers-email-and-notes.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/run-a-personal-ops-assistant-for-servers-email-and-notes.html</guid>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     <category>工作與營運</category>
     <description>作者用 OpenClaw 接 Telegram：心跳任務每 6 小時檢查伺服器、整理夜間信件、更新日誌，還能請它跑測試與查 SSL；但要注意心跳與記憶整理即使沒聊天也會消耗 token。</description>
   </item>
   <item>
     <title>讓 AI 把整站部落格掃一遍：抓失效連結、改掉虛詞冗句</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/audit-a-whole-blog-for-stale-links-and-sloppy-writing.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/audit-a-whole-blog-for-stale-links-and-sloppy-writing.html</guid>
+    <link>https://brook606700.github.io/airadar/article/audit-a-whole-blog-for-stale-links-and-sloppy-writing.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/audit-a-whole-blog-for-stale-links-and-sloppy-writing.html</guid>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     <category>內容與創作</category>
     <description>一位部落客把 49 篇文章交給 Grok Bot 檢查失效連結與薄弱寫法，再請它寫出逐檔的 Cursor Agent 指令，讓 Cursor 直接修好 24 篇文章。</description>
   </item>
   <item>
     <title>Grok Bot 學會一次 CRM 更新後，趁你關電腦在雲端半夜跑完</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/save-a-repetitive-crm-update-as-an-overnight-routine.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/save-a-repetitive-crm-update-as-an-overnight-routine.html</guid>
+    <link>https://brook606700.github.io/airadar/article/save-a-repetitive-crm-update-as-an-overnight-routine.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/save-a-repetitive-crm-update-as-an-overnight-routine.html</guid>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     <category>工作與營運</category>
     <description>評測者 Alex Rivera 手動示範一次重複的 CRM 更新，讓 Grok Bot 存成 routine，之後在雲端電腦半夜自行重複執行；送出與刪除類動作保留人工關卡。</description>
   </item>
   <item>
     <title>工具會中途出錯的環境下，怎麼評測 AI Agent？Faultline 退款與工單評測環境</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/evaluate-tool-using-agents-on-refund-and-itsm-tickets-under-.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/evaluate-tool-using-agents-on-refund-and-itsm-tickets-under-.html</guid>
+    <link>https://brook606700.github.io/airadar/article/evaluate-tool-using-agents-on-refund-and-itsm-tickets-under-.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/evaluate-tool-using-agents-on-refund-and-itsm-tickets-under-.html</guid>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     <category>軟體與開發</category>
     <description>開發者做出 MIT 授權的 Faultline 評測環境：Agent 透過會改名、改參數、甚至失敗的 MCP 工具處理退款單與 IT 工單，評分看最後資料庫狀態，不看回覆。</description>
   </item>
   <item>
     <title>零程式背景的高中音樂老師，用 Claude 做出瀏覽器作曲工作室</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/build-a-free-browser-music-studio-for-composition-students.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/build-a-free-browser-music-studio-for-composition-students.html</guid>
+    <link>https://brook606700.github.io/airadar/article/build-a-free-browser-music-studio-for-composition-students.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/build-a-free-browser-music-studio-for-composition-students.html</guid>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     <category>內容與創作</category>
     <description>一位作曲者兼高中音樂老師不會寫程式，靠 Claude 做出 GroovyBeets：打開瀏覽器就能作曲，有鼓機序列、五線譜、匯出 MIDI／WAV，Chromebook 上也能跑。</description>
   </item>
   <item>
     <title>運行多步驟任務的主要代理和子機器人設置</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/run-lead-agent-and-sub-bot-setups-for-multi-step-tasks.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/run-lead-agent-and-sub-bot-setups-for-multi-step-tasks.html</guid>
+    <link>https://brook606700.github.io/airadar/article/run-lead-agent-and-sub-bot-setups-for-multi-step-tasks.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/run-lead-agent-and-sub-bot-setups-for-multi-step-tasks.html</guid>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     <category>工作與營運</category>
     <description>一名技術用戶在 Grok Bot 上運行了首席代理和子機器人設定數週，批准操作和登錄，但機器人有時會錯誤地報告任務已完成。</description>
   </item>
   <item>
     <title>建立一個餐廳營運平台，而不是購買五個應用程式</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/build-a-restaurant-ops-platform-instead-of-buying-five-apps.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/build-a-restaurant-ops-platform-instead-of-buying-five-apps.html</guid>
+    <link>https://brook606700.github.io/airadar/article/build-a-restaurant-ops-platform-instead-of-buying-five-apps.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/build-a-restaurant-ops-platform-instead-of-buying-five-apps.html</guid>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     <category>工作與營運</category>
     <description>一家餐廳老闆使用 Claude Code 建立了員工軟體，涵蓋庫存、供應商交貨、現金交接、付款、休假、加班、獎金和每週稅務電子郵件報告。</description>
   </item>
   <item>
     <title>自動解析訂單電子郵件並更新採購訂單</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/parse-order-emails-and-update-purchase-orders-automatically.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/parse-order-emails-and-update-purchase-orders-automatically.html</guid>
+    <link>https://brook606700.github.io/airadar/article/parse-order-emails-and-update-purchase-orders-automatically.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/parse-order-emails-and-update-purchase-orders-automatically.html</guid>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     <category>工作與營運</category>
     <description>一家小型零件供應商建立了代理程序，每五分鐘閱讀一次電子郵件，使用運輸資訊更新採購訂單並解析客戶訂單，並使用 iPad 資訊亭來填寫訂單。</description>
   </item>
   <item>
     <title>尋找供應商發票並要求批發商降低價格</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/find-vendor-invoices-and-ask-wholesalers-to-beat-pricing.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/find-vendor-invoices-and-ask-wholesalers-to-beat-pricing.html</guid>
+    <link>https://brook606700.github.io/airadar/article/find-vendor-invoices-and-ask-wholesalers-to-beat-pricing.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/find-vendor-invoices-and-ask-wholesalers-to-beat-pricing.html</guid>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     <category>工作與營運</category>
     <description>評論者的人工智慧設定會在公司電子郵件中找到供應商發票，建立批發定價報告，向其他批發商發送電子郵件詢問更優惠的價格，並檢查 POS 庫存是否有錯誤。</description>
   </item>
   <item>
     <title>在家庭實驗室伺服器上執行本地 OpenClaw 代理</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/run-a-local-openclaw-agent-on-a-homelab-server.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/run-a-local-openclaw-agent-on-a-homelab-server.html</guid>
+    <link>https://brook606700.github.io/airadar/article/run-a-local-openclaw-agent-on-a-homelab-server.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/run-a-local-openclaw-agent-on-a-homelab-server.html</guid>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     <category>軟體與開發</category>
     <description>一位用戶在 Codex 的幫助下設置了 OpenClaw 環境，其中包含家庭實驗室伺服器上的網關以及個人專案 GPU 上的本地 Qwen 推理。</description>
   </item>
   <item>
     <title>透過聊天機器人在遠端電腦上啟動一組代理</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/spin-up-a-fleet-of-agents-on-remote-machines-from-a-chat-bot.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/spin-up-a-fleet-of-agents-on-remote-machines-from-a-chat-bot.html</guid>
+    <link>https://brook606700.github.io/airadar/article/spin-up-a-fleet-of-agents-on-remote-machines-from-a-chat-bot.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/spin-up-a-fleet-of-agents-on-remote-machines-from-a-chat-bot.html</guid>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     <category>軟體與開發</category>
     <description>作者建造了 Stampede，以便由 Grok Bot 驅動的首席代理可以在其家中的終端多路復用器中啟動子代理，並租用機器來進行構建工作。</description>
   </item>
   <item>
     <title>在 Qwen 4 上為實際專案執行本地編碼代理</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/run-a-local-coding-agent-on-qwen-4-for-real-projects.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/run-a-local-coding-agent-on-qwen-4-for-real-projects.html</guid>
+    <link>https://brook606700.github.io/airadar/article/run-a-local-coding-agent-on-qwen-4-for-real-projects.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/run-a-local-coding-agent-on-qwen-4-for-real-projects.html</guid>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     <category>軟體與開發</category>
     <description>一位用戶在一台價值數千美元的電腦上運行 Qwen 4 作為本地編碼代理，並表示它可以處理一些複雜的實際項目。</description>
   </item>
   <item>
     <title>自動將網頁提交至 SEO 目錄</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/submit-a-web-page-to-seo-directories-automatically.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/submit-a-web-page-to-seo-directories-automatically.html</guid>
+    <link>https://brook606700.github.io/airadar/article/submit-a-web-page-to-seo-directories-automatically.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/submit-a-web-page-to-seo-directories-automatically.html</guid>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     <category>業務、行銷與客服</category>
     <description>測試人員讓 ChatGPT Agent 查找優質目錄、通過驗證碼、填寫提交表格並提交頁面，大約需要一個小時，並在 Excel 和 Google Sheets 中產生連結清單。</description>
   </item>
   <item>
     <title>用 AI Agent 盯京東、淘寶找便宜 iPhone 17 Pro：不到 2 小時降價就推播</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/watch-jd-and-taobao-for-a-discounted-iphone-price.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/watch-jd-and-taobao-for-a-discounted-iphone-price.html</guid>
+    <link>https://brook606700.github.io/airadar/article/watch-jd-and-taobao-for-a-discounted-iphone-price.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/watch-jd-and-taobao-for-a-discounted-iphone-price.html</guid>
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
     <category>購物與代辦</category>
     <description>評測者請靈光 2.0 盯京東與淘寶的 iPhone 17 Pro，目標價 7,500 人民幣以下；不到 2 小時就推播京東約 7,458 元，當晚再算到約 7,259 元，但要注意同款商品不同店的頁面價不同。</description>
   </item>
   <item>
     <title>透過 Claude 透過 MCP 管理企業財務和續訂</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/run-business-finances-and-renewals-through-claude-via-mcp.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/run-business-finances-and-renewals-through-claude-via-mcp.html</guid>
+    <link>https://brook606700.github.io/airadar/article/run-business-finances-and-renewals-through-claude-via-mcp.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/run-business-finances-and-renewals-through-claude-via-mcp.html</guid>
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
     <category>省錢與補助</category>
     <description>一位企業主讓 Claude 透過 MCP 連接來處理財務業務，包括消費上限卡的續訂，並發現簿記是一個積極的驚喜。</description>
   </item>
   <item>
     <title>向人工智慧代理提起小額索賠訴訟</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/file-a-small-claims-lawsuit-with-an-ai-agent.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/file-a-small-claims-lawsuit-with-an-ai-agent.html</guid>
+    <link>https://brook606700.github.io/airadar/article/file-a-small-claims-lawsuit-with-an-ai-agent.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/file-a-small-claims-lawsuit-with-an-ai-agent.html</guid>
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
     <category>生活家務</category>
     <description>一名用戶要求 Muse 代理人提起小額索賠訴訟，兩天後棕櫚灘縣書記官發出傳票；該報告未經證實。</description>
   </item>
   <item>
     <title>研究股票並與代理商重新平衡投資組合</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/research-stocks-and-rebalance-portfolios-with-agents.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/research-stocks-and-rebalance-portfolios-with-agents.html</guid>
+    <link>https://brook606700.github.io/airadar/article/research-stocks-and-rebalance-portfolios-with-agents.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/research-stocks-and-rebalance-portfolios-with-agents.html</guid>
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
     <category>省錢與補助</category>
     <description>作者使用 Perplexity Pro 和 FinChat 進行股票研究，並使用代理商在科技 ETF 超過 40% 時每週重新平衡，並在觀察清單上觀察 RSI。</description>

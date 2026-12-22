@@ -21,7 +21,7 @@ from html import unescape as html_unescape
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FEED_URL = 'https://agentusecases.ai/feed.xml'
 SITE_BASE = 'https://agentusecases.ai'
-UA = 'Mozilla/5.0 (compatible; AIRadarBot/1.0; +https://brook606700.github.io/ai-usecases-zh/)'
+UA = 'Mozilla/5.0 (compatible; AIRadarBot/1.0; +https://brook606700.github.io/airadar/)'
 KNOWN_CATEGORIES = {'money', 'life', 'shopping', 'travel', 'operations', 'growth', 'research', 'creative', 'software', 'games', 'science'}
 KNOWN_AGENTS = {
     'grok-bot', 'claude-code', 'claude', 'openclaw', 'codex', 'n8n', 'chatgpt', 'chatgpt-agent', 'claude-cowork',
