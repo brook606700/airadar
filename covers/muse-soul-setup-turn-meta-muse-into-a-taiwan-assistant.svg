@@ -7,7 +7,7 @@
 </defs>
 <rect width="1200" height="630" fill="url(#g)"/>
 <circle cx="1010" cy="490" r="260" fill="none" stroke="#fff" stroke-opacity="0.10" stroke-width="3"/><circle cx="1010" cy="490" r="180" fill="none" stroke="#fff" stroke-opacity="0.10" stroke-width="3"/>
-<g transform="translate(820 300) scale(12.5)" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/></g>
+<g transform="translate(820 300) scale(12.5)" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15z"/></g>
 <text x="72" y="110" font-family="ui-monospace, Menlo, monospace" font-size="26" font-weight="700" letter-spacing="4" fill="#FFFFFF" fill-opacity="0.92">SOFTWARE</text>
 <rect x="931" y="76" width="197" height="46" rx="23" fill="#FFFFFF" fill-opacity="0.16" stroke="#FFFFFF" stroke-opacity="0.25"/>
 <text x="1030" y="107" text-anchor="middle" font-family="system-ui, 'PingFang TC', 'Noto Sans TC', sans-serif" font-size="24" font-weight="600" fill="#FFFFFF">Meta Muse</text>

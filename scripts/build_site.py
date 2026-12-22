@@ -168,32 +168,35 @@ def cover_style_for(a):
 
 
 def pick_symbol(a):
+    title = str(a.get('title', '')).lower()
     text = ' '.join(str(a.get(k, '')) for k in ('title', 'summary', 'slug', 'what', 'agent')).lower()
     rules = [
-        (('漏洞', '資安', 'security', 'cve', '安全'), 'shield'),
-        (('excel', '表格', 'spreadsheet', '試算表', '報表', '資料清理', '清理'), 'table'),
-        (('ig', 'instagram', 'threads', '社群', '貼文', '自媒', 'reel', '短影音', '影音', '影片'), 'video'),
-        (('email', 'e-mail', 'gmail', '收件', '信件', '客服', 'inbox', '寄信', 'daily-email'), 'mail'),
-        (('3d', 'cad', '機械', 'blender', '人頭', '模型'), 'cube'),
-        (('語音', 'voice', 'dictation', '口述', '電話', 'call', 'phone'), 'voice'),
-        (('旅遊', '行程', '機票', '訂房', '旅行', 'hotel', 'flight', 'trip'), 'plane'),
-        (('購物', '比價', '降價', '商品', '購物車', 'price'), 'cart'),
-        (('遊戲', 'game', '賽車', 'fantasy'), 'game'),
-        (('錢', '理財', '補助', '信用卡', '訂閱', '省錢', '費用', '發票'), 'money'),
-        (('程式', 'code', 'repo', 'github', 'spring', '開發', '網站', 'app', 'api', 'mcp', 'claude code', '前端', '測試'), 'code'),
-        (('面試', '履歷', '簡報', '文件', '筆記', '報告', '申請', '自介'), 'doc'),
-        (('研究', '論文', '學習', '閱讀', '整理'), 'book'),
-        (('muse', 'agent', '代理', '自動化', 'workflow'), 'spark'),
-        (('設計', '寫作', '內容', '創作', '畫', '音樂'), 'pen'),
-        (('客戶', '行銷', '業務', '成長', '談判', '銷售'), 'target'),
+        (r'漏洞|資安|security|\bcve\b|安全', 'shield'),
+        (r'excel|表格|spreadsheet|試算表|報表|資料清理|清理', 'table'),
+        (r'email|e-mail|gmail|收件|信件|客服|\binbox\b|寄信|daily-email', 'mail'),
+        (r'3d|cad|機械|blender|人頭|模型', 'cube'),
+        (r'語音|voice|dictation|口述|電話|\bcall\b|phone', 'voice'),
+        (r'\bib\b|instagram|threads|社群|貼文|自媒|reel|短影音|影音|影片|留言', 'video'),
+        (r'network|協作|群組|對話|同事|朋友|\bslack\b|\bline\b|訪談|訪問', 'chat'),
+        (r'旅遊|行程|機票|訂房|旅行|hotel|flight|trip', 'plane'),
+        (r'購物|比價|降價|商品|購物車|price', 'cart'),
+        (r'遊戲|\bgame\b|賽車|fantasy', 'game'),
+        (r'程式|程式碼|\bcode\b|\brepo\b|github|spring|開發|網站|\bapp\b|\bapi\b|\bmcp\b|claude code|前端|測試|設計稿', 'code'),
+        (r'面試|履歷|簡報|文件|筆記|報告|申請|自介', 'doc'),
+        (r'計畫|專案|任務|待辦|規劃', 'target'),
+        (r'研究|論文|學習|閱讀|整理', 'book'),
+        (r'muse|\bagent\b|代理|自動化|workflow', 'spark'),
+        (r'錢|理財|補助|信用卡|訂閱|省錢|費用|發票', 'money'),
+        (r'設計|寫作|內容|創作|畫|音樂', 'pen'),
+        (r'客戶|行銷|業務|成長|談判|銷售', 'target'),
     ]
-    for keys, sym in rules:
-        if any(k in text for k in keys):
-            return sym
+    for scope in (title, text):
+        for pat, sym in rules:
+            if re.search(pat, scope):
+                return sym
     fallback = {'money': 'money', 'life': 'spark', 'shopping': 'cart', 'travel': 'plane', 'operations': 'gear',
                 'growth': 'target', 'research': 'book', 'creative': 'pen', 'software': 'code', 'games': 'game', 'science': 'shield'}
     return fallback.get(a.get('category'), 'spark')
-
 
 def symbol_svg(key, cls='ai-radar-cover-symbol'):
     body = SYMBOLS.get(key) or ICONS['other']

@@ -7,7 +7,7 @@
 </defs>
 <rect width="1200" height="630" fill="url(#g)"/>
 <path d="M760 630 L1200 140" stroke="#fff" stroke-opacity="0.10" stroke-width="3"/><path d="M860 630 L1200 250" stroke="#fff" stroke-opacity="0.10" stroke-width="3"/><path d="M960 630 L1200 360" stroke="#fff" stroke-opacity="0.10" stroke-width="3"/>
-<g transform="translate(820 300) scale(12.5)" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/></g>
+<g transform="translate(820 300) scale(12.5)" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6 7 7M17 17l1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4"/></g>
 <text x="72" y="110" font-family="ui-monospace, Menlo, monospace" font-size="26" font-weight="700" letter-spacing="4" fill="#FFFFFF" fill-opacity="0.92">OPERATIONS</text>
 <rect x="948" y="76" width="180" height="46" rx="23" fill="#FFFFFF" fill-opacity="0.16" stroke="#FFFFFF" stroke-opacity="0.25"/>
 <text x="1038" y="107" text-anchor="middle" font-family="system-ui, 'PingFang TC', 'Noto Sans TC', sans-serif" font-size="24" font-weight="600" fill="#FFFFFF">Grok Bot</text>

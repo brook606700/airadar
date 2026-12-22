@@ -7,7 +7,7 @@
 </defs>
 <rect width="1200" height="630" fill="url(#g)"/>
 <path d="M760 630 L1200 140" stroke="#fff" stroke-opacity="0.10" stroke-width="3"/><path d="M860 630 L1200 250" stroke="#fff" stroke-opacity="0.10" stroke-width="3"/><path d="M960 630 L1200 360" stroke="#fff" stroke-opacity="0.10" stroke-width="3"/>
-<g transform="translate(820 300) scale(12.5)" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></g>
+<g transform="translate(820 300) scale(12.5)" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1"/></g>
 <text x="72" y="110" font-family="ui-monospace, Menlo, monospace" font-size="26" font-weight="700" letter-spacing="4" fill="#FFFFFF" fill-opacity="0.92">OPERATIONS</text>
 <rect x="1008" y="76" width="120" height="46" rx="23" fill="#FFFFFF" fill-opacity="0.16" stroke="#FFFFFF" stroke-opacity="0.25"/>
 <text x="1068" y="107" text-anchor="middle" font-family="system-ui, 'PingFang TC', 'Noto Sans TC', sans-serif" font-size="24" font-weight="600" fill="#FFFFFF">n8n</text>
