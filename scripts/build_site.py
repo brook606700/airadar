@@ -519,7 +519,7 @@ def build():
                 '<li><strong>可複製的 Prompt</strong>：繁體中文版＋英文原文</li>'
                 '</ul>'
                 + subscribe_form()
-                + '<p class="ai-radar-locked-note">免費訂閱、隨時可退訂。訂閱後在這台裝置會記住，全站全文直接看。</p>'
+                + '<p class="ai-radar-locked-note">免費訂閱、隨時可退訂。送出後這台裝置會記住並解鎖全站全文，同時打開寄給 ai5888@muse.ai 的訂閱信。</p>'
                 '</div>'
             )
         else:
@@ -660,7 +660,7 @@ def build():
 <div class="ai-radar-subscribe-wrap">
 {subscribe_form()}
 </div>
-<p class="ai-radar-plan-note">填一次 Email 就完成；訂閱狀態會記在這台裝置的瀏覽器，之後打開網站直接看全文。</p>
+<p class="ai-radar-plan-note">送出後會解鎖全站全文，並同時開好一封寄給 ai5888@muse.ai 的訂閱信，按「送出」就完成訂閱。</p>
 </div>
 </div>
 <footer class="ai-radar-foot">資料整理自公開分享的 AI Agent 案例，每篇都附原文連結。每日自動更新。</footer>

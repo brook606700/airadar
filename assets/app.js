@@ -50,7 +50,20 @@
     }
     try { localStorage.setItem(SUB_KEY, JSON.stringify({ email: email, at: Date.now() })); } catch (err) {}
     applySubState();
-    if (msg) { msg.textContent = '訂閱完成！全文已解鎖。'; msg.classList.remove('is-error'); msg.style.display = ''; }
+    var mailto = 'mailto:ai5888@muse.ai?subject=' + encodeURIComponent('訂閱 AI 實戰情報站每日精選') +
+      '&body=' + encodeURIComponent('請把我的 Email 加入 AI 實戰情報站每日精選電子報名單：\n' + email + '\n\n（由 AI 實戰情報站網頁帶入）');
+    try { window.location.href = mailto; } catch (err) {}
+    if (msg) { msg.textContent = '訂閱完成！全文已解鎖。已幫你開好寄給 ai5888@muse.ai 的訂閱信，按送出即可。'; msg.classList.remove('is-error'); msg.style.display = ''; }
+    var toast = document.querySelector('[data-ar-toast]');
+    if (!toast) {
+      toast = document.createElement('div');
+      toast.className = 'ai-radar-toast';
+      toast.setAttribute('data-ar-toast', '');
+      document.body.appendChild(toast);
+    }
+    toast.textContent = '已解鎖全文！已幫你打開寄給 ai5888@muse.ai 的訂閱信，按「送出」就完成訂閱。';
+    toast.classList.add('is-show');
+    setTimeout(function () { toast.classList.remove('is-show'); }, 10000);
   });
 
   document.addEventListener('click', function (e) {
