@@ -21,20 +21,20 @@ SITE_URL = os.environ.get('SITE_URL', 'https://brook606700.github.io/ai-usecases
 CUBE_URL = 'https://cubelv.com/p/airadar'
 
 CATEGORIES = [
-    ('money', '省錢與補助', 'MONEY', '訂閱、帳單、補助與省錢', '#1F8A5B', '#145F3E'),
-    ('life', '生活家務', 'LIFE', '居家、家務與日常生活', '#C2572B', '#8A3A1A'),
-    ('shopping', '購物與代辦', 'SHOPPING', '比價、找便宜與代辦', '#B0761B', '#7C5210'),
-    ('travel', '旅遊與訂位', 'TRAVEL', '行程、機票、訂房與訂位', '#1C7A9C', '#11536B'),
-    ('operations', '工作與營運', 'OPERATIONS', '日常工作、團隊流程與營運', '#3E5BC4', '#2A3F8C'),
-    ('growth', '業務、行銷與客服', 'GROWTH', '開發客戶、行銷與客服', '#8B3FB5', '#5E287F'),
-    ('research', '研究與知識', 'RESEARCH', '整理資料、研究與學習', '#4B6B7A', '#314A56'),
-    ('creative', '內容與創作', 'CREATIVE', '寫作、影音、設計與創作', '#C63F7E', '#8C2957'),
-    ('software', '軟體與開發', 'SOFTWARE', '寫程式、測試與系統維運', '#2F5BA8', '#1F3E75'),
-    ('games', '遊戲與模擬', 'GAMES', '遊戲、模擬與娛樂', '#B23A56', '#7C2439'),
-    ('science', '安全、科學與硬體', 'SCIENCE', '安全檢查、科學與硬體裝置', '#2E7D6B', '#1E5649'),
+    ('money', '省錢與補助', 'MONEY', '訂閱、帳單、補助與省錢', '#1F8A5B', '#145F3E', '財'),
+    ('life', '生活家務', 'LIFE', '居家、家務與日常生活', '#C2572B', '#8A3A1A', '家'),
+    ('shopping', '購物與代辦', 'SHOPPING', '比價、找便宜與代辦', '#B0761B', '#7C5210', '購'),
+    ('travel', '旅遊與訂位', 'TRAVEL', '行程、機票、訂房與訂位', '#1C7A9C', '#11536B', '旅'),
+    ('operations', '工作與營運', 'OPERATIONS', '日常工作、團隊流程與營運', '#3E5BC4', '#2A3F8C', '營'),
+    ('growth', '業務、行銷與客服', 'GROWTH', '開發客戶、行銷與客服', '#8B3FB5', '#5E287F', '銷'),
+    ('research', '研究與知識', 'RESEARCH', '整理資料、研究與學習', '#4B6B7A', '#314A56', '研'),
+    ('creative', '內容與創作', 'CREATIVE', '寫作、影音、設計與創作', '#C63F7E', '#8C2957', '創'),
+    ('software', '軟體與開發', 'SOFTWARE', '寫程式、測試與系統維運', '#2F5BA8', '#1F3E75', '軟'),
+    ('games', '遊戲與模擬', 'GAMES', '遊戲、模擬與娛樂', '#B23A56', '#7C2439', '遊'),
+    ('science', '安全、科學與硬體', 'SCIENCE', '安全檢查、科學與硬體裝置', '#2E7D6B', '#1E5649', '科'),
 ]
-CAT = {k: {'key': k, 'label': l, 'en': e, 'blurb': b, 'c1': c1, 'c2': c2} for k, l, e, b, c1, c2 in CATEGORIES}
-CAT['other'] = {'key': 'other', 'label': '其他', 'en': 'OTHER', 'blurb': '其他實戰案例', 'c1': '#5B6470', 'c2': '#3D444D'}
+CAT = {k: {'key': k, 'label': l, 'en': e, 'blurb': b, 'c1': c1, 'c2': c2, 'mark': mk} for k, l, e, b, c1, c2, mk in CATEGORIES}
+CAT['other'] = {'key': 'other', 'label': '其他', 'en': 'OTHER', 'blurb': '其他實戰案例', 'c1': '#5B6470', 'c2': '#3D444D', 'mark': '其'}
 
 AGENTS = {
     'grok-bot': 'Grok Bot', 'claude-code': 'Claude Code', 'claude': 'Claude', 'openclaw': 'OpenClaw',
@@ -85,7 +85,7 @@ def cover_html(a, size='', href=None, rel=''):
     c = cat_of(a.get('category'))
     cls = 'ai-radar-cover' + (f' ai-radar-cover-{size}' if size else '')
     inner = (
-        f'<span class="ai-radar-cover-mark" aria-hidden="true">{esc(c["en"][:1])}</span>'
+        f'<span class="ai-radar-cover-mark" aria-hidden="true">{esc(c["mark"])}</span>'
         f'<div class="ai-radar-cover-top"><span class="ai-radar-cover-cat">{esc(c["en"])}</span>'
         f'<span class="ai-radar-cover-agent">{esc(agent_label(a.get("agent")))}</span></div>'
         f'<div class="ai-radar-cover-title">{esc(a.get("title", ""))}</div>'
@@ -122,7 +122,7 @@ def sidebar_html(rel, active, articles):
         f'<span class="ai-radar-brand-sub">每日精選 · 繁體中文</span></span></a>',
         f'<p class="ai-radar-tagline">每天整理最新、別人真的跑過的 AI Agent 實戰案例</p>',
         f'<div class="ai-radar-cta"><div class="ai-radar-cta-title">解鎖完整實戰</div>'
-        f'<p class="ai-radar-cta-text">訂閱後看得到每則案例的做法、結果、注意事項與可複製的 Prompt。</p>'
+        f'<p class="ai-radar-cta-text">訂閱後看得到每則案例的做法、結果、注意事項與可複製的 Prompt 範本。</p>'
         f'<a class="ai-radar-btn ai-radar-btn-primary" href="{rel}subscribe.html">每月 8 點訂閱</a></div>',
         f'<nav class="ai-radar-nav" aria-label="主要導覽">'
         f'<a class="ai-radar-nav-item{" is-active" if active == "home" else ""}" href="{rel}index.html">全部案例</a>'
@@ -131,7 +131,7 @@ def sidebar_html(rel, active, articles):
         f'</nav>',
         f'<div class="ai-radar-side-section"><div class="ai-radar-side-title">分類</div>',
     ]
-    for k, l, e, b, c1, c2 in CATEGORIES:
+    for k, l, e, b, c1, c2, mk in CATEGORIES:
         act = ' is-active' if active == f'category/{k}' else ''
         parts.append(
             f'<a class="ai-radar-side-link{act}" href="{rel}category/{k}.html"><span>{esc(l)}</span>'
@@ -252,7 +252,7 @@ def svg_cover(a):
 </linearGradient>
 </defs>
 <rect width="1200" height="630" fill="url(#g)"/>
-<text x="1010" y="650" font-family="ui-monospace, Menlo, monospace" font-size="470" font-weight="800" fill="#FFFFFF" fill-opacity="0.14">{esc(c['en'][:1])}</text>
+<text x="1010" y="650" font-family="ui-monospace, Menlo, monospace" font-size="470" font-weight="800" fill="#FFFFFF" fill-opacity="0.14">{esc(c['mark'])}</text>
 <text x="72" y="110" font-family="ui-monospace, Menlo, monospace" font-size="26" font-weight="700" letter-spacing="4" fill="#FFFFFF" fill-opacity="0.92">{esc(c['en'])}</text>
 <rect x="{1200 - 72 - max(120, len(ag) * 17 + 44)}" y="76" width="{max(120, len(ag) * 17 + 44)}" height="46" rx="23" fill="#FFFFFF" fill-opacity="0.16" stroke="#FFFFFF" stroke-opacity="0.25"/>
 <text x="{1200 - 72 - max(120, len(ag) * 17 + 44) / 2:.0f}" y="107" text-anchor="middle" font-family="system-ui, 'PingFang TC', 'Noto Sans TC', sans-serif" font-size="24" font-weight="600" fill="#FFFFFF">{esc(ag)}</text>
@@ -275,7 +275,7 @@ def build():
     for a in articles:
         cat_count[a.get('category')] = cat_count.get(a.get('category'), 0) + 1
     chips = [f'<a class="ai-radar-chip is-active" href="index.html">全部</a>']
-    for k, l, e, b, c1, c2 in CATEGORIES:
+    for k, l, e, b, c1, c2, mk in CATEGORIES:
         chips.append(f'<a class="ai-radar-chip" href="category/{k}.html">{esc(l)}<span class="ai-radar-chip-count">{cat_count.get(k, 0)}</span></a>')
     used_agents = len([1 for a in articles if a.get('agent')])
     cats_used = len(set(a.get('category') for a in articles))
@@ -292,10 +292,10 @@ def build():
             '</div>'
         )
     tiles = []
-    for k, l, e, b, c1, c2 in CATEGORIES:
+    for k, l, e, b, c1, c2, mk in CATEGORIES:
         tiles.append(
             f'<a class="ai-radar-catcard" href="category/{k}.html">'
-            f'<span class="ai-radar-catcard-icon" style="background:linear-gradient(135deg, {c1}, {c2})">{esc(e[:1])}</span>'
+            f'<span class="ai-radar-catcard-icon" style="background:linear-gradient(135deg, {c1}, {c2})">{esc(mk)}</span>'
             f'<span class="ai-radar-catcard-body"><span class="ai-radar-catcard-top">'
             f'<span class="ai-radar-catcard-name">{esc(l)}</span>'
             f'<span class="ai-radar-catcard-count">{cat_count.get(k, 0)} 則</span></span>'
@@ -311,7 +311,7 @@ def build():
 <header class="ai-radar-hero">
 <div class="ai-radar-hero-kicker">AI USE CASES · 每日早上 6 點更新</div>
 <h1 class="ai-radar-hero-title">{SITE_NAME}</h1>
-<p class="ai-radar-hero-lead">每天掃描公開分享的 AI Agent 實戰案例，整理成繁體中文：做了什麼、結果如何、要注意什麼，還有可以馬上跟著做的 Prompt。</p>
+<p class="ai-radar-hero-lead">每天掃描公開分享的 AI Agent 實戰案例，整理成繁體中文：做了什麼、結果如何、要注意什麼，還有可以馬上跟著用的 Prompt 範本。</p>
 <div class="ai-radar-hero-stats"><span class="ai-radar-stat"><strong>{len(articles)}</strong> 則實戰案例</span><span class="ai-radar-stat"><strong>{cats_used}</strong> 個分類</span><span class="ai-radar-stat"><strong>{len(AGENTS)}</strong> 種工具</span><span class="ai-radar-stat"><strong>06:00</strong> 每天更新</span></div>
 </header>
 {banner}
@@ -390,7 +390,7 @@ def build():
         write(f'covers/{slug}.svg', svg_cover(a))
 
     # ---- 分類頁 ----
-    for k, l, e, b, c1, c2 in CATEGORIES:
+    for k, l, e, b, c1, c2, mk in CATEGORIES:
         items = [a for a in articles_sorted if a.get('category') == k]
         grid = ''.join(card_html(a, '../') for a in items) if items else '<div class="ai-radar-empty"><div class="ai-radar-empty-title">這個分類還沒有案例</div><p>每天早上 6 點會自動補上新的。</p></div>'
         main = f'''
@@ -495,7 +495,7 @@ def build():
 <header class="ai-radar-page-head">
 <div class="ai-radar-section-kicker">SUBSCRIPTION</div>
 <h1 class="ai-radar-h1">訂閱方案</h1>
-<p class="ai-radar-lead">公開頁看得到標題與摘要；訂閱後看得到每一則案例的完整做法、結果、注意事項與可複製的 Prompt。</p>
+<p class="ai-radar-lead">公開頁看得到標題與摘要；訂閱後看得到每一則案例的完整做法、結果、注意事項與可複製的 Prompt 範本。</p>
 </header>
 <div class="ai-radar-plans">
 <div class="ai-radar-plan">
