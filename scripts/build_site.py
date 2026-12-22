@@ -11,6 +11,7 @@ import json
 import os
 import re
 import sys
+import urllib.parse
 from datetime import datetime, timezone
 from email.utils import format_datetime
 from html import escape as esc
@@ -46,6 +47,37 @@ TASKS = [
     ('software', '寫程式、建網站', '做工具、測試與系統維運', 'software'),
     ('money', '省錢與查補助', '訂閱、帳單、補助與理財', 'money'),
     ('research', '整理資料與研究', '查資料、做報告與學習', 'research'),
+]
+
+PACKS = [
+    {
+        'slug': 'muse-start',
+        'title': 'Muse 新手 5 步：從邀請碼到自動化',
+        'kicker': 'MUSE STARTER PACK',
+        'blurb': '第一次用 Muse 就上手：邀請碼、隱私設定、靈魂設定、Prompt 公式，到每天自動跑晨間簡報。',
+        'slugs': ['muse-newbie-guide-invite-token-skills-spaces', 'muse-soul-setup-turn-meta-muse-into-a-taiwan-assistant', 'muse-prompt-formula-goal-example-limit-checkpoint', 'muse-morning-brief-calendar-email-tasks', 'muse-network-friends-colleagues-collaborate'],
+    },
+    {
+        'slug': 'muse-growth',
+        'title': 'Muse 自媒體與社群自動化',
+        'kicker': 'MUSE GROWTH PACK',
+        'blurb': '用 Muse 設定 IG 留言 +1 自動私訊、每天海巡 Threads、整理收藏景點，讓社群經營不再靠手動。',
+        'slugs': ['muse-instagram-comment-plus-one-auto-dm', 'muse-patrol-threads-five-rounds-4-prompts', 'muse-threads-patrol-200-posts-human-review', 'muse-ig-saved-posts-to-travel-itinerary'],
+    },
+    {
+        'slug': 'claude-code-builder',
+        'title': 'Claude Code 打造內容與產品',
+        'kicker': 'CLAUDE CODE BUILDER PACK',
+        'blurb': '從一句話做 Reel、寫規格做原型，到用 MCP 管收件匣與日曆，看 Claude Code 怎麼把想法做成可用的東西。',
+        'slugs': ['claude-code-reel-kit-one-line-video', 'ex-claude-code-engineer-five-step-spec-html-prototype', 'handle-inbox-and-calendar-work-through-one-mcp', 'build-a-restaurant-ops-platform-instead-of-buying-five-apps'],
+    },
+    {
+        'slug': 'email-automation',
+        'title': 'Email 與客服自動化',
+        'kicker': 'EMAIL AUTOMATION PACK',
+        'blurb': '用 n8n 與 AI Agent 分類信件、回覆客服、抽出 PDF 資料，把每天重複的信件處理交給流程。',
+        'slugs': ['classify-and-handle-email-across-six-accounts', 'route-emails-to-four-specialized-agents', 'answer-customer-emails-from-a-company-knowledge-base', 'extract-pdf-data-from-emails-into-a-crm-and-draft-replies'],
+    },
 ]
 
 AGENTS = {
@@ -176,7 +208,7 @@ def taskgrid_html(cat_count):
             '<span class="ai-radar-taskcard-arrow" aria-hidden="true">→</span></a>'
         )
     return (
-        '<section class="ai-radar-tasks">'
+        '<section class="ai-radar-tasks" id="tasks">'
         '<div class="ai-radar-section-head"><h2 class="ai-radar-h2">我想用 AI 做…</h2>'
         '<span class="ai-radar-section-sub">從任務找案例，不用先懂工具</span></div>'
         '<div class="ai-radar-taskgrid">' + ''.join(items) + '</div>'
@@ -451,6 +483,143 @@ def generator_main(articles):
 """
 
 
+def learn_main(articles):
+    steps = [
+        ('01', '先搞懂有哪些工具', '看 AI 工具目錄，知道每個工具在站內被拿來做什麼，不用先背規格。', 'tools.html', '打開 AI 工具目錄'),
+        ('02', '挑一個你想解決的任務', '從「我想用 AI 做…」入口挑選情境：寫貼文、回客服、自動化、比價、旅遊、寫程式。', 'index.html#tasks', '挑一個任務'),
+        ('03', '看別人真的怎麼做', '每篇案例固定整理：做了什麼、怎麼做到、結果如何、要注意什麼，還有原文出處。', 'daily.html', '看每日精選'),
+        ('04', '直接複製 Prompt 來用', '從 Prompt 技能庫找同類情境的 Prompt；訂閱後可看完整內容並一鍵複製。', 'prompts.html', '打開 Prompt 技能庫'),
+        ('05', '用產生器組自己的 Prompt', '不知道怎麼開口時，用 Prompt 產生器選身分、目標、語氣與格式。', 'generator.html', '試試 Prompt 產生器'),
+        ('06', '每天收到最新玩法', '免費訂閱電子報，每天收到最值得看的實戰案例；也可以從技能包專題一次學一整組。', 'subscribe.html', '免費訂閱電子報'),
+    ]
+    cards = ''.join(
+        '<a class="ai-radar-learncard" href="' + href + '"><span class="ai-radar-learncard-num">' + num + '</span>'
+        '<h2>' + esc(title) + '</h2><p>' + esc(desc) + '</p><span class="ai-radar-learncard-cta">' + esc(cta) + ' →</span></a>'
+        for num, title, desc, href, cta in steps
+    )
+    return (
+        '<div class="ai-radar-main-inner">'
+        '<header class="ai-radar-page-head">'
+        '<div class="ai-radar-section-kicker">LEARNING PATH</div>'
+        '<h1 class="ai-radar-h1">學習路徑</h1>'
+        '<p class="ai-radar-lead">第一次來不知道從哪開始？照這 6 步走，30 分鐘內從「知道有哪些工具」到「做出第一個可複製的成果」。</p>'
+        '<div class="ai-radar-stats"><span class="ai-radar-stat"><strong>6</strong> 個步驟</span><span class="ai-radar-stat">新手友善</span><span class="ai-radar-stat">可照著做</span></div>'
+        '</header>'
+        '<div class="ai-radar-learngrid">' + cards + '</div>'
+        '<section class="ai-radar-bm-section"><div class="ai-radar-bm-callout">'
+        '<p><strong>建議節奏：</strong>第 1 天選 1 個工具看 2 篇案例；第 2 天複製 1 組 Prompt 實際跑一次；第 3 天用產生器改成自己的工作情境；之後每天花 5 分鐘看每日精選。</p>'
+        '</div></section>'
+        '<footer class="ai-radar-foot">想收到每天的新案例？<a href="subscribe.html">免費訂閱電子報</a></footer>'
+        '</div>'
+    )
+
+
+def glossary_main(articles):
+    terms = [
+        ('AI Agent', 'AI 代理', '能自己規劃步驟、呼叫工具、完成多步驟任務的 AI，不只是回答問題。'),
+        ('Prompt', '提示詞', '你給 AI 的指令與背景資訊；寫清楚目標、範圍、格式與限制，結果通常差很多。'),
+        ('MCP', 'Model Context Protocol', '讓 AI 連接外部工具與資料的協定，例如連接 Gmail、日曆、資料庫或檔案。'),
+        ('Tool Calling', '工具呼叫', 'AI 依照任務需要，呼叫搜尋、程式、API 或其他工具來完成工作。'),
+        ('RAG', '檢索增強生成', '先從你的文件或資料庫檢索相關內容，再讓 AI 根據內容回答，減少亂編。'),
+        ('Context Window', '上下文視窗', 'AI 一次能記住的文字量；太長會忘或成本變高，需要分段與摘要。'),
+        ('Token', '符元', 'AI 計費與計算長度的單位，中文與英文的換算不同；用量大時要注意額度。'),
+        ('Fine-tuning', '微調', '用特定資料再訓練模型，讓它更符合某個任務；通常比直接寫 Prompt 成本高。'),
+        ('Chain of Thought', '思維鏈', '請 AI 先列步驟再回答，常用於推理、數學與多步驟規劃。'),
+        ('Hallucination', '幻覺', 'AI 產生看似合理但實際錯誤或捏造的內容；重要資訊要查來源。'),
+        ('Structured Output', '結構化輸出', '要求 AI 用 JSON、表格或固定欄位回答，方便後續程式處理。'),
+        ('Guardrails', '防護規則', '限制 AI 可以做什麼、不能做什麼，例如不能寄信、不能改資料、不能碰個資。'),
+        ('Workflow', '工作流程', '把多個步驟串起來自動執行，例如收到信→分類→回覆→記到表格。'),
+        ('Routine', '例行任務', '固定在特定時間或條件下自動執行的任務，例如每天早上整理晨間簡報。'),
+        ('System Prompt', '系統提示詞', '在對話開始前設定 AI 的身分、規則與語氣，影響整個對話的行為。'),
+        ('Few-shot', '少量範例', '在 Prompt 裡放幾個輸入輸出範例，讓 AI 模仿你要的格式與風格。'),
+        ('Function Calling', '函式呼叫', '模型依需求呼叫你提供的函式，取得資料或執行動作。'),
+        ('Multimodal', '多模態', 'AI 同時理解文字、圖片、音訊或影片等多種輸入。'),
+        ('Sub-agent', '子代理', '主代理把任務拆給其他代理處理，再彙整結果；可平行加速或分工。'),
+        ('Human-in-the-loop', '人工確認', '在 AI 送出、寄信、付款或修改重要資料前，先由人檢查與批准。'),
+    ]
+    items = ''.join(
+        '<div class="ai-radar-glossary-item" id="term-' + str(i) + '"><div class="ai-radar-glossary-term"><strong>' + esc(en) + '</strong><span>' + esc(zh) + '</span></div>'
+        '<p>' + esc(desc) + '</p></div>'
+        for i, (en, zh, desc) in enumerate(terms, 1)
+    )
+    return (
+        '<div class="ai-radar-main-inner">'
+        '<header class="ai-radar-page-head">'
+        '<div class="ai-radar-section-kicker">AI GLOSSARY</div>'
+        '<h1 class="ai-radar-h1">AI 詞彙表</h1>'
+        '<p class="ai-radar-lead">看案例時常遇到的名詞，用白話解釋一次。不需要背，遇到再回來查就好。</p>'
+        '<div class="ai-radar-stats"><span class="ai-radar-stat"><strong>' + str(len(terms)) + '</strong> 個名詞</span><span class="ai-radar-stat">白話解釋</span></div>'
+        '</header>'
+        '<div class="ai-radar-glossary-list">' + items + '</div>'
+        '<footer class="ai-radar-foot">覺得哪個名詞可以解釋得更清楚？<a href="join.html">告訴我們</a></footer>'
+        '</div>'
+    )
+
+
+def packs_main(articles):
+    by_slug = {a['slug']: a for a in articles}
+    cards = []
+    for pack in PACKS:
+        valid = [by_slug[s] for s in pack['slugs'] if s in by_slug]
+        cards.append(
+            '<a class="ai-radar-packcard" href="pack/' + pack['slug'] + '.html">'
+            '<div class="ai-radar-packcard-kicker">' + esc(pack['kicker']) + '</div>'
+            '<h2>' + esc(pack['title']) + '</h2>'
+            '<p>' + esc(pack['blurb']) + '</p>'
+            '<div class="ai-radar-packcard-meta">' + str(len(valid)) + ' 篇案例 · ' + str(len([a for a in valid if a.get('prompt')])) + ' 組 Prompt</div>'
+            '<span class="ai-radar-packcard-cta">打開技能包 →</span></a>'
+        )
+    return (
+        '<div class="ai-radar-main-inner">'
+        '<header class="ai-radar-page-head">'
+        '<div class="ai-radar-section-kicker">SKILL PACKS</div>'
+        '<h1 class="ai-radar-h1">技能包專題</h1>'
+        '<p class="ai-radar-lead">像一本小專題，把同一個主題的實戰案例收在一起：一次看懂某個工具或工作流程怎麼用、有哪些 Prompt 可以直接抄。</p>'
+        '<div class="ai-radar-stats"><span class="ai-radar-stat"><strong>' + str(len(PACKS)) + '</strong> 個技能包</span><span class="ai-radar-stat">陸續新增</span></div>'
+        '</header>'
+        '<div class="ai-radar-packgrid">' + ''.join(cards) + '</div>'
+        '<footer class="ai-radar-foot">想看哪個主題的技能包？<a href="join.html">投稿許願</a></footer>'
+        '</div>'
+    )
+
+
+def pack_page_main(pack, articles):
+    by_slug = {a['slug']: a for a in articles}
+    valid = sorted([by_slug[s] for s in pack['slugs'] if s in by_slug], key=lambda a: a.get('date', ''), reverse=True)
+    grid = ''.join(card_html(a, '../') for a in valid)
+    return (
+        '<div class="ai-radar-main-inner">'
+        '<header class="ai-radar-page-head">'
+        '<div class="ai-radar-crumb"><a class="ai-radar-crumb-link" href="../packs.html">技能包專題</a><span class="ai-radar-dot">/</span><span>' + esc(pack['title']) + '</span></div>'
+        '<div class="ai-radar-section-kicker">' + esc(pack['kicker']) + '</div>'
+        '<h1 class="ai-radar-h1">' + esc(pack['title']) + '</h1>'
+        '<p class="ai-radar-lead">' + esc(pack['blurb']) + '</p>'
+        '<div class="ai-radar-stats"><span class="ai-radar-stat"><strong>' + str(len(valid)) + '</strong> 篇案例</span><span class="ai-radar-stat"><strong>' + str(len([a for a in valid if a.get('prompt')])) + '</strong> 組 Prompt</span></div>'
+        '</header>'
+        '<div class="ai-radar-grid">' + grid + '</div>'
+        '<footer class="ai-radar-foot">想收到這個主題的新案例？<a href="../subscribe.html">免費訂閱電子報</a></footer>'
+        '</div>'
+    )
+
+
+def join_main(articles):
+    return (
+        '<div class="ai-radar-main-inner">'
+        '<header class="ai-radar-page-head">'
+        '<div class="ai-radar-section-kicker">JOIN & CONTRIBUTE</div>'
+        '<h1 class="ai-radar-h1">投稿與共學</h1>'
+        '<p class="ai-radar-lead">這個站的內容來自公開分享的實戰。如果你也有一個用 AI 做出來的做法，歡迎投稿；或者先訂閱電子報，一起每天進步 1%。</p>'
+        '</header>'
+        '<div class="ai-radar-learngrid ai-radar-joingrid">'
+        '<div class="ai-radar-learncard"><span class="ai-radar-learncard-num">投稿</span><h2>分享你的 AI 實戰</h2><p>寫下你做了什麼、怎麼做到、結果如何、最關鍵的 Prompt，還有原始出處。我們會整理成案例，讓更多人照著做。</p><a class="ai-radar-btn ai-radar-btn-primary ai-radar-btn-sm" href="mailto:ai5888@muse.ai?subject=' + urllib.parse.quote('投稿 AI 實戰案例') + '">寄到 ai5888@muse.ai →</a></div>'
+        '<a class="ai-radar-learncard" href="subscribe.html"><span class="ai-radar-learncard-num">訂閱</span><h2>加入每日精選電子報</h2><p>每天一封，整理最值得看的 AI 實戰案例。免費訂閱後可在網頁內閱讀完整做法與 Prompt。</p><span class="ai-radar-learncard-cta">免費訂閱 →</span></a>'
+        '<a class="ai-radar-learncard" href="packs.html"><span class="ai-radar-learncard-num">共學</span><h2>從技能包開始一起做</h2><p>挑一個主題，照著案例與 Prompt 做一遍；做完再投稿你的版本，讓下一個人更容易上手。</p><span class="ai-radar-learncard-cta">看技能包 →</span></a>'
+        '</div>'
+        '<section class="ai-radar-bm-section"><div class="ai-radar-bm-callout"><p><strong>我們怎麼處理投稿：</strong>確認來源與日期、整理成固定格式、補上注意事項與 Prompt；不確定的資訊會標明，不把沒有來源的內容寫成案例。</p></div></section>'
+        '</div>'
+    )
+
+
 def cover_style(category):
     c = cat_of(category)
     return f'background:linear-gradient(135deg, {c["c1"]}, {c["c2"]})'
@@ -535,6 +704,12 @@ def sidebar_html(rel, active, articles):
         f'<a class="ai-radar-nav-item{" is-active" if active == "benchmark" else ""}" href="{rel}benchmark.html">對標與差異化</a>'
         f'<a class="ai-radar-nav-item{" is-active" if active == "subscribe" else ""}" href="{rel}subscribe.html">免費訂閱</a>'
         f'</nav>',
+        f'<div class="ai-radar-side-section"><div class="ai-radar-side-title">探索資源</div>'
+        f'<a class="ai-radar-side-link{" is-active" if active == "learn" else ""}" href="{rel}learn.html"><span>學習路徑</span><span class="ai-radar-count">6 步</span></a>'
+        f'<a class="ai-radar-side-link{" is-active" if active == "packs" else ""}" href="{rel}packs.html"><span>技能包專題</span><span class="ai-radar-count">{len(PACKS)}</span></a>'
+        f'<a class="ai-radar-side-link{" is-active" if active == "glossary" else ""}" href="{rel}glossary.html"><span>AI 詞彙表</span><span class="ai-radar-count">20</span></a>'
+        f'<a class="ai-radar-side-link{" is-active" if active == "join" else ""}" href="{rel}join.html"><span>投稿與共學</span></a>'
+        f'</div>',
         f'<div class="ai-radar-side-section"><div class="ai-radar-side-title">分類</div>',
     ]
     for k, l, e, b, c1, c2, mk in CATEGORIES:
@@ -999,6 +1174,29 @@ def build():
                                 '選身分、目標、語氣與輸出格式，產生可直接複製的繁體中文 Prompt。',
                                 '', generator_main(articles), 'generator', articles))
 
+    # ---- 學習路徑 ----
+    write('learn.html', page(f'學習路徑｜{SITE_NAME}',
+                            '第一次來不知道從哪開始？照這 6 步走，從認識工具、看案例、複製 Prompt，到訂閱每日精選。',
+                            '', learn_main(articles), 'learn', articles))
+
+    # ---- AI 詞彙表 ----
+    write('glossary.html', page(f'AI 詞彙表｜{SITE_NAME}',
+                               '用白話解釋 AI Agent、Prompt、MCP、RAG、Token 等常見名詞。',
+                               '', glossary_main(articles), 'glossary', articles))
+
+    # ---- 技能包專題 ----
+    write('packs.html', page(f'技能包專題｜{SITE_NAME}',
+                            '把同一個主題的 AI 實戰案例收在一起，一次看懂工具怎麼用、有哪些 Prompt 可以直接抄。',
+                            '', packs_main(articles), 'packs', articles))
+    for pack in PACKS:
+        write('pack/' + pack['slug'] + '.html', page(f'{pack["title"]}｜技能包｜{SITE_NAME}',
+                                                     pack['blurb'], '../', pack_page_main(pack, articles), 'packs', articles))
+
+    # ---- 投稿與共學 ----
+    write('join.html', page(f'投稿與共學｜{SITE_NAME}',
+                           '分享你的 AI 實戰案例、訂閱每日精選，或從技能包開始一起做。',
+                           '', join_main(articles), 'join', articles))
+
     # ---- 免費訂閱電子報 ----
     sub_main = f'''
 <div class="ai-radar-main-inner">
@@ -1053,7 +1251,8 @@ def build():
     write('feed.xml', feed)
 
     # ---- sitemap.xml ----
-    urls = [f'{SITE_URL}/', f'{SITE_URL}/daily.html', f'{SITE_URL}/prompts.html', f'{SITE_URL}/generator.html', f'{SITE_URL}/tools.html', f'{SITE_URL}/ranking.html', f'{SITE_URL}/benchmark.html', f'{SITE_URL}/subscribe.html']
+    urls = [f'{SITE_URL}/', f'{SITE_URL}/daily.html', f'{SITE_URL}/prompts.html', f'{SITE_URL}/generator.html', f'{SITE_URL}/tools.html', f'{SITE_URL}/ranking.html', f'{SITE_URL}/learn.html', f'{SITE_URL}/packs.html', f'{SITE_URL}/glossary.html', f'{SITE_URL}/join.html', f'{SITE_URL}/benchmark.html', f'{SITE_URL}/subscribe.html']
+    urls += [f'{SITE_URL}/pack/{p["slug"]}.html' for p in PACKS]
     urls += [f'{SITE_URL}/category/{k}.html' for k, *_ in CATEGORIES]
     urls += [f'{SITE_URL}/agent/{k}.html' for k in agent_keys]
     urls += [f'{SITE_URL}/article/{a["slug"]}.html' for a in articles_sorted]
