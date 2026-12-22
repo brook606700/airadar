@@ -741,6 +741,33 @@ def join_main(articles):
     )
 
 
+def news_main(news):
+    items = news.get('items', []) if isinstance(news, dict) else []
+    rows = []
+    for it in items:
+        rows.append(
+            '<article class="ai-radar-news-item">'
+            '<div class="ai-radar-news-meta"><span class="ai-radar-news-source">' + esc(it.get('source', '')) + '</span>'
+            '<span>' + esc(it.get('date', '')) + '</span></div>'
+            '<h2 class="ai-radar-news-title"><a href="' + esc(it.get('link', '#')) + '" target="_blank" rel="noopener noreferrer">' + esc(it.get('title', '')) + ' ↗</a></h2>'
+            '<p class="ai-radar-news-summary">' + esc(it.get('summary', '')) + '</p>'
+            '</article>'
+        )
+    sources = '、'.join(news.get('sources', [])) if isinstance(news, dict) else ''
+    return (
+        '<div class="ai-radar-main-inner">'
+        '<header class="ai-radar-page-head">'
+        '<div class="ai-radar-section-kicker">DAILY RADAR</div>'
+        '<h1 class="ai-radar-h1">今日 AI 雷達</h1>'
+        '<p class="ai-radar-lead">每天自動抓取對標網站的最新公開內容：TheAI 學院、AI郵報、Prompts AI 指令庫。這裡先看最新標題與摘要，點進原文看完整內容；網站每天 06:00 更新。</p>'
+        '<div class="ai-radar-stats"><span class="ai-radar-stat"><strong>' + str(len(items)) + '</strong> 則最新情報</span><span class="ai-radar-stat">來源：' + esc(sources) + '</span><span class="ai-radar-stat">每日更新</span></div>'
+        '</header>'
+        '<div class="ai-radar-news-list">' + ''.join(rows) + '</div>'
+        '<footer class="ai-radar-foot">想收到每天的整理？<a href="subscribe.html">免費訂閱電子報</a></footer>'
+        '</div>'
+    )
+
+
 def cover_style(category):
     c = cat_of(category)
     return f'background:linear-gradient(135deg, {c["c1"]}, {c["c2"]})'
@@ -819,6 +846,7 @@ def sidebar_html(rel, active, articles):
         f'<a class="ai-radar-btn ai-radar-btn-primary" href="{rel}subscribe.html">免費訂閱</a></div>',
         f'<nav class="ai-radar-nav" aria-label="主要導覽">'
         f'<a class="ai-radar-nav-item{" is-active" if active == "home" else ""}" href="{rel}index.html">全部實戰案例</a>'
+        f'<a class="ai-radar-nav-item{" is-active" if active == "news" else ""}" href="{rel}news.html">今日 AI 雷達</a>'
         f'<a class="ai-radar-nav-item{" is-active" if active == "daily" else ""}" href="{rel}daily.html">每日精選</a>'
         f'<a class="ai-radar-nav-item{" is-active" if active == "prompts" else ""}" href="{rel}prompts.html">Prompt 技能庫</a>'
         f'<a class="ai-radar-nav-item{" is-active" if active == "generator" else ""}" href="{rel}generator.html">Prompt 產生器</a>'
@@ -983,6 +1011,7 @@ def build():
     articles = read_json('articles.json', [])
     digest = read_json('digest.json', None)
     digests = read_json('digests.json', [])
+    news = read_json('news.json', {'sources': [], 'items': []})
     by_slug = {a['slug']: a for a in articles}
     # 新到舊（同一天精選優先）
     articles_sorted = sorted(articles, key=lambda a: (a.get('date', ''), 1 if a.get('featured') else 0), reverse=True)
@@ -1057,6 +1086,20 @@ def build():
             f'<div class="ai-radar-featured-grid">{"".join(feature_html(a) for a in featured_picks)}</div>'
             '</section>'
         )
+    news_items = news.get('items', []) if isinstance(news, dict) else []
+    radar_strip = ''
+    if news_items:
+        links = ''.join(
+            '<a class="ai-radar-radar-item" href="' + esc(it.get('link', '#')) + '" target="_blank" rel="noopener noreferrer">'
+            '<span class="ai-radar-radar-source">' + esc(it.get('source', '')) + '</span>'
+            '<span class="ai-radar-radar-title">' + esc(clip(it.get('title', ''), 54)) + '</span></a>'
+            for it in news_items[:4]
+        )
+        radar_strip = (
+            '<section class="ai-radar-radar"><div class="ai-radar-section-head"><h2 class="ai-radar-h2">今日 AI 雷達</h2>'
+            '<a class="ai-radar-section-link" href="news.html">看更多最新情報 →</a></div>'
+            '<div class="ai-radar-radar-grid">' + links + '</div></section>'
+        )
     home_main = f'''
 <div class="ai-radar-main-inner">
 <header class="ai-radar-hero">
@@ -1068,6 +1111,7 @@ def build():
 {hero_art}
 </header>
 {banner}
+{radar_strip}
 {taskgrid}
 {shortcuts}
 {featured_block}
@@ -1283,6 +1327,11 @@ def build():
 </div>'''
     write('daily.html', page(f'每日精選｜{SITE_NAME}', '每日更新：今天最值得看的 AI Agent 實戰案例。', '', daily_main, 'daily', articles, embed=daily_embed))
 
+    # ---- 今日 AI 雷達 ----
+    write('news.html', page(f'今日 AI 雷達｜{SITE_NAME}',
+                            '每天自動整理 TheAI 學院、AI郵報、Prompts AI 指令庫的最新公開內容與連結。',
+                            '', news_main(news), 'news', articles))
+
     # ---- Prompt 技能庫 ----
     write('prompts.html', page(f'Prompt 技能庫｜{SITE_NAME}',
                               '從真實 AI 實戰案例抽出的可直接複製 Prompt，依用途分類；免費訂閱電子報解鎖全站完整 Prompt。',
@@ -1355,6 +1404,30 @@ def build():
 </div>'''
     write('subscribe.html', page(f'免費訂閱電子報｜{SITE_NAME}', '免費訂閱 AI 實戰情報站電子報：訂閱後在網頁內閱讀每則 AI 實戰案例的完整做法與可複製的 Prompt。', '', sub_main, 'subscribe', articles))
 
+    # ---- 每日給 Muse 的信件資料 ----
+    digest_articles = []
+    if digest:
+        for s in digest.get('slugs', []):
+            a = by_slug.get(s)
+            if a:
+                digest_articles.append({
+                    'title': a.get('title', ''),
+                    'summary': a.get('summary', ''),
+                    'url': f'{SITE_URL}/article/{a["slug"]}.html',
+                    'category': cat_of(a.get('category'))['label'],
+                    'agent': agent_label(a.get('agent')),
+                })
+    daily_email = {
+        'generatedAt': int(datetime.now(timezone.utc).timestamp() * 1000),
+        'date': (digest or {}).get('issueDate', datetime.now(timezone.utc).strftime('%Y-%m-%d')),
+        'siteUrl': SITE_URL,
+        'title': (digest or {}).get('title', '今日 AI 雷達'),
+        'intro': (digest or {}).get('intro', ''),
+        'digestArticles': digest_articles,
+        'latestNews': news_items[:10],
+    }
+    write('data/daily_email.json', json.dumps(daily_email, ensure_ascii=False, indent=1))
+
     # ---- feed.xml ----
     items_xml = []
     for a in articles_sorted[:30]:
@@ -1385,7 +1458,7 @@ def build():
     write('feed.xml', feed)
 
     # ---- sitemap.xml ----
-    urls = [f'{SITE_URL}/', f'{SITE_URL}/daily.html', f'{SITE_URL}/prompts.html', f'{SITE_URL}/generator.html', f'{SITE_URL}/tools.html', f'{SITE_URL}/ranking.html', f'{SITE_URL}/learn.html', f'{SITE_URL}/packs.html', f'{SITE_URL}/glossary.html', f'{SITE_URL}/join.html', f'{SITE_URL}/benchmark.html', f'{SITE_URL}/subscribe.html']
+    urls = [f'{SITE_URL}/', f'{SITE_URL}/news.html', f'{SITE_URL}/daily.html', f'{SITE_URL}/prompts.html', f'{SITE_URL}/generator.html', f'{SITE_URL}/tools.html', f'{SITE_URL}/ranking.html', f'{SITE_URL}/learn.html', f'{SITE_URL}/packs.html', f'{SITE_URL}/glossary.html', f'{SITE_URL}/join.html', f'{SITE_URL}/benchmark.html', f'{SITE_URL}/subscribe.html']
     urls += [f'{SITE_URL}/pack/{p["slug"]}.html' for p in PACKS]
     urls += [f'{SITE_URL}/category/{k}.html' for k, *_ in CATEGORIES]
     urls += [f'{SITE_URL}/agent/{k}.html' for k in agent_keys]

@@ -17,8 +17,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: 抓取公開案例、翻成繁體中文、更新每日精選
-        run: python3 scripts/update_from_source.py
+      - name: 抓取多來源最新情報（TheAI 學院、AI郵報、Prompts AI 指令庫）
+        run: python3 scripts/update_multi_sources.py
       - name: 重新產生網站
         run: python3 scripts/build_site.py
       - name: 提交變更

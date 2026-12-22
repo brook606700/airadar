@@ -1,0 +1,147 @@
+{
+ "generatedAt": 1797956553378,
+ "date": "2026-12-22",
+ "siteUrl": "https://brook606700.github.io/airadar",
+ "title": "12 月 22 日 AI 雷達：Muse 全玩法、Claude 5.6、GPT-Ada 與 8 個最新工具",
+ "intro": "今天的精選整理自 TheAI 學院、WaytoAGI、Prompts AI 指令庫與 AI 郵報的最新公開內容：Muse 6 大模塊與 7 個日常玩法、Claude Opus 5.6 / Sonnet 5.6 換版重點、GPT-Ada 多代理寫 JavaScript 引擎的案例，以及 Elyx、Filament、Koji 等最新工具。每一則都附原文出處與可複製 Prompt。",
+ "digestArticles": [
+  {
+   "title": "Muse Network 上線：跟朋友、同事、伴侶的 Muse 直接對話，自動喬時間、對接專案",
+   "summary": "Meta 12 月 22 日推出 Muse Network 與共享空間（Shared Spaces）：你的 Muse 可以直接和親友、同事的 Muse 對話，幫你對行事曆、傳話、追進度。連接前要先是 Facebook 好友或 IG 互關，雙方同意後才生效，每條連線還能分開設定分享範圍。",
+   "url": "https://brook606700.github.io/airadar/article/muse-network-friends-colleagues-collaborate.html",
+   "category": "工作與營運",
+   "agent": "Meta Muse"
+  },
+  {
+   "title": "Muse 全玩法實測：6 大模塊、7 個省事省錢日常玩法（附指令）",
+   "summary": "WaytoAGI 12 月 19 日整理 Muse 全玩法實測：拆解 6 大模塊，示範 7 個省事省錢的日常用法，並附上可直接使用的指令。",
+   "url": "https://brook606700.github.io/airadar/article/muse-all-features-6-modules-7-daily-use-cases.html",
+   "category": "工作與營運",
+   "agent": "Meta Muse"
+  },
+  {
+   "title": "Claude Opus 5.6 與 Sonnet 5.6 上線：價格不變，但換版前先看這四件事",
+   "summary": "Anthropic 推出 Claude Opus 5.6 與 Sonnet 5.6：價格不變、能做 3D 模型，但思考關不掉、預訓練研究被擋，台灣開發者換版前要先確認四件事。",
+   "url": "https://brook606700.github.io/airadar/article/claude-opus-56-sonnet-56-upgrade-checklist.html",
+   "category": "軟體與開發",
+   "agent": "Claude"
+  },
+  {
+   "title": "GPT-Ada：一位工程師指揮約 70 個 AI 代理，兩天寫出 JavaScript 引擎",
+   "summary": "OpenAI 12 月 21 日發表 GPT-Ada：一位工程師兩天內指揮約 70 個 AI 代理人，寫出 JavaScript 引擎，還從規格設計出能開 Linux 的 CPU 核心；目前只開放受邀企業。",
+   "url": "https://brook606700.github.io/airadar/article/gpt-ada-70-agents-write-javascript-engine.html",
+   "category": "軟體與開發",
+   "agent": "ChatGPT Agent"
+  },
+  {
+   "title": "Elyx：把設計稿變成 repo 裡的文字檔，讓 Claude Code 直接讀懂",
+   "summary": "設計稿不再只是一個雲端連結：Elyx 讓設計檔跟著程式碼一起 commit、能開分支，也能被 Claude Code 讀懂，減少設計與工程來回貼圖。",
+   "url": "https://brook606700.github.io/airadar/article/elyx-design-in-repo-for-claude-code.html",
+   "category": "軟體與開發",
+   "agent": "Elyx"
+  },
+  {
+   "title": "Filament：你和朋友的 AI 代理，終於能進同一個群組一起討論",
+   "summary": "每次跟朋友或同事的 AI 代理合作，都要在兩個視窗之間複製貼上？Filament 讓雙方的代理直接進同一個群組，一起討論、分工、交接。",
+   "url": "https://brook606700.github.io/airadar/article/filament-agents-join-group-chat-collaboration.html",
+   "category": "工作與營運",
+   "agent": "Filament"
+  },
+  {
+   "title": "Koji：派 AI 訪談員去問退訂原因，週末前把原因和原話整理好",
+   "summary": "想聽 100 個使用者為什麼退訂，卻約不到半場會議？Koji 派 AI 訪談員去問、去追問，再把原因和原話整理好，省下排訪談的時間。",
+   "url": "https://brook606700.github.io/airadar/article/koji-ai-interviewer-churn-reasons.html",
+   "category": "業務、行銷與客服",
+   "agent": "Koji"
+  },
+  {
+   "title": "IG 留言「+1」就自動私訊：用 Muse 一句中文指令，不用買 ManyChat 也能設",
+   "summary": "IG 上大量創作者在用「留言 +1／留言『指令』就私訊你」衝互動，最新玩法是直接叫 Muse 設定。Threads 上有人分享用中文提示詞加上貼文連結，Muse 就會定時檢查新留言並自動回覆；另一位創作者說直接跟 Muse 說「只要有人在我的貼文底下留言，就自動發私訊給他」就設定完成，這次沒另外付 ManyChat 的月費。",
+   "url": "https://brook606700.github.io/airadar/article/muse-instagram-comment-plus-one-auto-dm.html",
+   "category": "業務、行銷與客服",
+   "agent": "Meta Muse"
+  }
+ ],
+ "latestNews": [
+  {
+   "title": "Notion 工作區與資料庫規劃 AI 指令：流程盤點、欄位設計、檢視到團隊使用規則",
+   "link": "https://prompts.tw/blog/pillar12-notion-workspace-database-prompts",
+   "summary": "用 AI 規劃 Notion 工作區，先盤點工作流程，再請 AI 產出頁面階層、資料庫欄位表與依角色規劃的檢視，最後寫成團隊使用規則。本文附可直接複製的 AI 指令範本與行銷小組從 Excel 搬到 Notion 的實作流程。",
+   "date": "2026-12-22",
+   "ts": 1797933480000,
+   "source": "Prompts AI 指令庫"
+  },
+  {
+   "title": "Google 雲端硬碟整理與檔案命名規則 AI 指令：資料夾架構、舊檔改名到文件範本",
+   "link": "https://prompts.tw/blog/pillar12-google-drive-naming-rules-prompts",
+   "summary": "用 AI 訂出 Google 雲端硬碟的資料夾架構與檔案命名規則，再把舊檔名批次產出新舊對照表、設計 Google 文件範本，並搭配雲端硬碟搜尋語法快速找檔。附業務部年底整理共用雲端硬碟的實作流程。",
+   "date": "2026-12-22",
+   "ts": 1797933480000,
+   "source": "Prompts AI 指令庫"
+  },
+  {
+   "title": "Canva 設計需求描述 AI 指令：需求單、圖上文字精簡、風格描述到完稿檢查",
+   "link": "https://prompts.tw/blog/pillar12-canva-design-brief-prompts",
+   "summary": "用 AI 把模糊的設計想法寫成 Canva 設計需求單：用途尺寸、資訊層級、主副標、風格與配色方向，再把長文案精簡成圖上文字，完稿後用檢查清單把關。附咖啡店週年活動圖的實作流程與常見錯誤。",
+   "date": "2026-12-22",
+   "ts": 1797933480000,
+   "source": "Prompts AI 指令庫"
+  },
+  {
+   "title": "心智圖與思考框架 AI 指令：5W1H、SWOT、魚骨圖怎麼問 AI 才有用",
+   "link": "https://prompts.tw/blog/pillar12-mindmap-thinking-framework-prompts",
+   "summary": "指定思考框架問 AI，回答才有結構也比較好檢查。本文整理心智圖、5W1H、SWOT 與魚骨圖的 AI 指令範本，說明各框架適用情境、如何輸出成 Markdown 匯入心智圖工具，並附電商客服抱怨增加的分析流程。",
+   "date": "2026-12-22",
+   "ts": 1797933480000,
+   "source": "Prompts AI 指令庫"
+  },
+  {
+   "title": "會議逐字稿轉決策紀錄 AI 指令：清理逐字稿、萃取決策、行動項目到決策日誌",
+   "link": "https://prompts.tw/blog/pillar12-meeting-transcript-decision-log-prompts",
+   "summary": "把會議逐字稿交給 AI 分三輪處理：先清理錯字與發言者，再只萃取有共識的決策、理由與被否決方案，最後整理行動項目並建立跨會議決策日誌。每項都附原文出處，附官網改版專案會議的實作流程。",
+   "date": "2026-12-22",
+   "ts": 1797933480000,
+   "source": "Prompts AI 指令庫"
+  },
+  {
+   "title": "長文件摘要與比較 AI 指令：報告摘要、合約新舊版差異、法規白話化一次學會",
+   "link": "https://prompts.tw/blog/pillar12-long-document-summary-compare-prompts",
+   "summary": "用 AI 讀長文件，最可靠的是先引用、再摘要、最後比較。本文提供引用式摘要、合約與規章新舊版逐條比較、法規條文白話化與多份報告交叉比對的 AI 指令範本，附員工手冊改版的實作流程，並說明哪些判斷要交給專業人員。",
+   "date": "2026-12-22",
+   "ts": 1797933480000,
+   "source": "Prompts AI 指令庫"
+  },
+  {
+   "title": "新手爸媽 AI 指令：育兒紀錄週摘要、副食品計畫到托育選項比較",
+   "link": "https://prompts.tw/blog/pillar11-new-parents-baby-log-solid-food-daycare-prompts",
+   "summary": "新手爸媽用 AI 指令把餵奶、睡眠與看診紀錄整理成每週摘要，把醫師給的副食品建議排成週菜單與採買清單，再把托嬰中心、居家托育人員與家人照顧做成同一張比較表。AI 只整理不判斷，健康問題以兒科醫師為準。",
+   "date": "2026-12-22",
+   "ts": 1797933302000,
+   "source": "Prompts AI 指令庫"
+  },
+  {
+   "title": "長輩照護 AI 指令：照顧排班表、就醫紀錄本到長照資源待辦清單",
+   "link": "https://prompts.tw/blog/pillar11-elderly-caregiving-schedule-medical-records-ltc-prompts",
+   "summary": "照顧家中長輩時，用 AI 指令把手足與看護的輪值整理成排班表、把每次回診的醫師交代與用藥變化整理成就醫紀錄，再把長照申請資訊整理成待辦清單。長照服務可撥打 1966 長照服務專線洽各縣市照管中心，用藥以醫師藥師為準。",
+   "date": "2026-12-22",
+   "ts": 1797933302000,
+   "source": "Prompts AI 指令庫"
+  },
+  {
+   "title": "大學生 AI 指令：選課比較表、分組報告分工到實習申請履歷",
+   "link": "https://prompts.tw/blog/pillar11-college-course-group-project-internship-prompts",
+   "summary": "大學生用 AI 指令把課程大綱與學分規定整理成選課比較表、把分組報告拆成任務與進度表，再把課堂專題與社團經驗改寫成實習履歷與面試練習。AI 只當整理員與教練，不代寫報告，履歷內容必須真實。",
+   "date": "2026-12-22",
+   "ts": 1797933302000,
+   "source": "Prompts AI 指令庫"
+  },
+  {
+   "title": "退休規劃 AI 指令：退休生活預算表、興趣作息安排到退休前待辦清單",
+   "link": "https://prompts.tw/blog/pillar11-retirement-life-budget-hobby-plan-prompts",
+   "summary": "退休規劃不只是錢，也是時間。用 AI 指令把退休後的開銷拆成必要與想要支出、把興趣與運動排成每週作息，再整理退休前一年的待辦與提問清單。AI 不推薦商品、不估算年金，勞保年資可向勞保局官方管道查詢試算。",
+   "date": "2026-12-22",
+   "ts": 1797933302000,
+   "source": "Prompts AI 指令庫"
+  }
+ ]
+}
