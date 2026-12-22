@@ -17,6 +17,7 @@ from html import escape as esc
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE_NAME = 'AI 實戰情報站'
+SITE_TAGLINE = 'AI 實戰技能與 Prompt 情報站'
 SITE_URL = os.environ.get('SITE_URL', 'https://brook606700.github.io/airadar').rstrip('/')
 SLOGAN = '每日進步 1%'
 
@@ -35,6 +36,17 @@ CATEGORIES = [
 ]
 CAT = {k: {'key': k, 'label': l, 'en': e, 'blurb': b, 'c1': c1, 'c2': c2, 'mark': mk} for k, l, e, b, c1, c2, mk in CATEGORIES}
 CAT['other'] = {'key': 'other', 'label': '其他', 'en': 'OTHER', 'blurb': '其他實戰案例', 'c1': '#5B6470', 'c2': '#3D444D', 'mark': '其'}
+
+TASKS = [
+    ('content', '寫貼文、做內容', '社群貼文、影音腳本、設計與創作', 'creative'),
+    ('growth', '找客戶、回客服', '開發名單、行銷與客服回覆', 'growth'),
+    ('ops', '把重複工作自動化', 'Email、報表、流程與營運', 'operations'),
+    ('shopping', '比價、找便宜', '購物、機票、訂房與代辦', 'shopping'),
+    ('travel', '規劃旅遊與訂位', '行程、訂房、訂餐廳', 'travel'),
+    ('software', '寫程式、建網站', '做工具、測試與系統維運', 'software'),
+    ('money', '省錢與查補助', '訂閱、帳單、補助與理財', 'money'),
+    ('research', '整理資料與研究', '查資料、做報告與學習', 'research'),
+]
 
 AGENTS = {
     'grok-bot': 'Grok Bot', 'claude-code': 'Claude Code', 'claude': 'Claude', 'openclaw': 'OpenClaw',
@@ -150,6 +162,143 @@ def write(rel, text):
         f.write(text)
 
 
+def taskgrid_html(cat_count):
+    items = []
+    for key, title, blurb, cat_key in TASKS:
+        c = cat_of(cat_key)
+        n = cat_count.get(cat_key, 0)
+        items.append(
+            '<a class="ai-radar-taskcard" href="category/' + cat_key + '.html">'
+            '<span class="ai-radar-taskcard-icon" style="background:linear-gradient(135deg, ' + c["c1"] + ', ' + c["c2"] + ')">' + cat_icon(cat_key, "ai-radar-catcard-glyph") + '</span>'
+            '<span class="ai-radar-taskcard-body"><span class="ai-radar-taskcard-kicker">' + esc(c["label"]) + ' · ' + str(n) + ' 則案例</span>'
+            '<span class="ai-radar-taskcard-title">' + esc(title) + '</span>'
+            '<span class="ai-radar-taskcard-blurb">' + esc(blurb) + '</span></span>'
+            '<span class="ai-radar-taskcard-arrow" aria-hidden="true">→</span></a>'
+        )
+    return (
+        '<section class="ai-radar-tasks">'
+        '<div class="ai-radar-section-head"><h2 class="ai-radar-h2">我想用 AI 做…</h2>'
+        '<span class="ai-radar-section-sub">從任務找案例，不用先懂工具</span></div>'
+        '<div class="ai-radar-taskgrid">' + ''.join(items) + '</div>'
+        '</section>'
+    )
+
+
+def benchmark_main(articles):
+    rows = [
+        ('TheAI 學院', '台灣', '7,100+ 工具、69 分類、386 任務入口、21 種語言', '工具目錄最完整；每日更新；永久刊登 NT$15,000；有 Prompt 庫、排行榜、任務入口', '學它的任務入口、SEO 分類架構、每日更新節奏與 B2B 刊登模式'),
+        ('WaytoAGI', '中國', '約 1,145 工具、153 份模型檔案、4 種語言', '每日精選 6–8 篇；知識庫＋共學社群；直播、線下聚會與賽事', '學它的每日高頻更新、內容深度與社群經營'),
+        ('Prompts AI 指令庫', '台灣', '1,790 組指令、17 用途、25 身份、39 台灣場景、6 模型', '繁中 Prompt 產品化；三模型實測；每週新增 40+（站方標示）；週電子報', '學它把 Prompt 做成可搜尋、可分類、可訂閱的產品'),
+        ('AgentAI 智庫', '台灣', '800+ AI 應用、每日一篇（站方標示）', '食譜式教學、可複製 Prompt、分類與電子報；但列表最新停在 6 月底', '學它的食譜格式；以它的停更為戒，不靠單一來源'),
+        ('AI Agents Directory', '國際', '4,117 agents、3,004 skills', 'Daily Brief、排行榜、Newsletter、Podcast、付費曝光刊登', '學它的目錄結構、排行榜與電子報變現'),
+        ('500 AI Agents Projects／AI郵報', '國際／台灣', '500+ 開源專案、GitHub 約 39.7k 星', '依產業與商業職能分類；單一爆款選題寫成長文＋SEO＋電子報導流', '學它用「場景」分類，以及把一個熱門主題做成完整專題'),
+    ]
+    trs = ''.join(
+        '<tr><td><strong>' + esc(name) + '</strong><span class="ai-radar-bm-region">' + esc(region) + '</span></td>'
+        '<td>' + esc(scale) + '</td><td>' + esc(good) + '</td><td>' + esc(learn) + '</td></tr>'
+        for name, region, scale, good, learn in rows
+    )
+    diffs = [
+        ('01', '實戰案例，不是工具規格', 'TheAI 回答「有哪些工具」；我們回答「有人用這個工具做了什麼、怎麼做、結果如何」。每一篇都有來源與可執行步驟。'),
+        ('02', 'Prompt 直接綁定案例', '不是另外搬一份提示詞大全，而是每個案例都附上做出成果的關鍵 Prompt；訂閱後可直接複製。'),
+        ('03', '新玩法更新更快', 'Muse、Claude Code、IG 留言 +1 自動私訊、多個 Muse 分工分攤額度——工具目錄來不及收的即時玩法，我們優先追。'),
+        ('04', '繁中、台灣場景、照著做', '用台灣讀者的情境、語言與預算整理，從 Threads、IG、X、Reddit、YouTube 的真實分享萃取，不是翻譯國外文章。'),
+        ('05', '每日精選＋電子報資產', '每日挑 3–5 則最值得看的案例，透過電子報與社群分享累積訂閱者，再往下接會員、贊助與合作。'),
+    ]
+    diff_html = ''.join(
+        '<div class="ai-radar-diffcard"><div class="ai-radar-diffcard-num">' + esc(num) + '</div>'
+        '<h3>' + esc(title) + '</h3><p>' + esc(body) + '</p></div>'
+        for num, title, body in diffs
+    )
+    return (
+        '<div class="ai-radar-main-inner ai-radar-benchmark">'
+        '<header class="ai-radar-page-head">'
+        '<div class="ai-radar-section-kicker">BENCHMARK & POSITIONING</div>'
+        '<h1 class="ai-radar-h1">對標與差異化</h1>'
+        '<p class="ai-radar-lead">我們研究了國內外做得好的 AI 內容站。結論是：不當另一個「AI 工具大全」，而是做一個以真實案例、完整做法與可複製 Prompt 為核心的 <strong>' + SITE_TAGLINE + '</strong>。</p>'
+        '<div class="ai-radar-stats"><span class="ai-radar-stat">研究日期：2026-12-22</span><span class="ai-radar-stat">目前收錄 <strong>' + str(len(articles)) + '</strong> 則實戰案例</span><span class="ai-radar-stat">每日更新</span></div>'
+        '</header>'
+        '<section class="ai-radar-bm-section">'
+        '<div class="ai-radar-section-head"><h2 class="ai-radar-h2">我們對標誰</h2><span class="ai-radar-section-sub">各自做得好在哪、我們要學什麼</span></div>'
+        '<div class="ai-radar-bm-table-wrap"><table class="ai-radar-bm-table">'
+        '<thead><tr><th>網站</th><th>規模／定位</th><th>做得好在哪</th><th>我們學什麼</th></tr></thead>'
+        '<tbody>' + trs + '</tbody></table></div>'
+        '<p class="ai-radar-bm-note">資料整理自各站公開頁面與搜尋結果（2026-12-22 查證）。規模數字會隨時間變動，以各站公告為準。</p>'
+        '</section>'
+        '<section class="ai-radar-bm-section">'
+        '<div class="ai-radar-section-head"><h2 class="ai-radar-h2">我們的不一樣</h2><span class="ai-radar-section-sub">五個不能讓的差異點</span></div>'
+        '<div class="ai-radar-diffgrid">' + diff_html + '</div>'
+        '</section>'
+        '<section class="ai-radar-bm-section">'
+        '<div class="ai-radar-section-head"><h2 class="ai-radar-h2">我們要怎麼長到那麼大</h2><span class="ai-radar-section-sub">先內容與訂閱者，再變現</span></div>'
+        '<div class="ai-radar-roadmap">'
+        '<div class="ai-radar-roadmap-step"><span class="ai-radar-roadmap-phase">第一階段</span><h3>內容資產</h3><p>每天追最新來源、每週整理主題技能包；把每個案例寫成「做了什麼→怎麼做→注意事項→可複製 Prompt→原文出處」。</p></div>'
+        '<div class="ai-radar-roadmap-step"><span class="ai-radar-roadmap-phase">第二階段</span><h3>流量與訂閱</h3><p>用任務入口、分類頁、Prompt 技能庫與每日精選做 SEO；搭配 Threads、IG、電子報分享，累積可重複觸達的訂閱名單。</p></div>'
+        '<div class="ai-radar-roadmap-step"><span class="ai-radar-roadmap-phase">第三階段</span><h3>變現</h3><p>除了免費內容，發展工具商實戰案例合作、電子報贊助、進階 Prompt 包、課程與會員，像 TheAI 學院向廠商收曝光與內容製作費。</p></div>'
+        '</div>'
+        '</section>'
+        '<section class="ai-radar-bm-section">'
+        '<div class="ai-radar-section-head"><h2 class="ai-radar-h2">來源策略</h2><span class="ai-radar-section-sub">不再只靠單一網站</span></div>'
+        '<div class="ai-radar-bm-callout">'
+        '<p>先前依賴的 agentusecases.ai 已停在 2026-12-07。接下來改為多來源：Muse 官方與社群、Threads／IG／X 的實測貼文、YouTube 教學、Reddit 討論、國內外 AI 情報站與工具官方網誌；以自動收集搭配每週人工選題與查證。</p>'
+        '<p>核心原則：<strong>每一則都要找得到原文出處</strong>；沒有來源的資訊不寫成案例，過時的做法要標明日期與限制。</p>'
+        '</div>'
+        '</section>'
+        '<div class="ai-radar-cta ai-radar-bm-cta">'
+        '<div class="ai-radar-cta-title">想看我們怎麼把案例變成可用的技能？</div>'
+        '<p class="ai-radar-cta-text">先看每日精選，或免費訂閱電子報，解鎖全站完整做法與 Prompt。</p>'
+        '<div class="ai-radar-bm-cta-actions"><a class="ai-radar-btn ai-radar-btn-primary" href="daily.html">看每日精選</a><a class="ai-radar-btn ai-radar-btn-ghost" href="subscribe.html">免費訂閱電子報</a></div>'
+        '</div>'
+        '</div>'
+    )
+
+
+def prompts_main(articles):
+    ps = sorted([a for a in articles if (a.get('prompt') or '').strip()], key=lambda a: a.get('date', ''), reverse=True)
+    opts = ''.join('<option value="' + k + '">' + esc(l) + '</option>' for k, l, *_ in CATEGORIES)
+    cards = []
+    for i, a in enumerate(ps):
+        c = cat_of(a.get('category'))
+        ag = agent_label(a.get('agent'))
+        hay = re.sub(r'\s+', ' ', f'{a.get("title", "")} {a.get("summary", "")} {a.get("prompt", "")} {c["label"]} {ag}').lower()
+        cards.append(
+            '<article class="ai-radar-prompt-card" data-ar-prompt-card data-cat="' + c["key"] + '" data-search="' + esc(hay) + '">'
+            '<div class="ai-radar-prompt-card-top"><span class="ai-radar-prompt-card-cat">' + esc(c["label"]) + '</span>'
+            '<span class="ai-radar-prompt-card-agent">' + esc(ag) + '</span>'
+            '<span class="ai-radar-prompt-card-date">' + esc(fmt_date(a.get("date", ""))) + '</span></div>'
+            '<h2 class="ai-radar-prompt-card-title"><a href="article/' + a["slug"] + '.html">' + esc(a.get("title", "")) + '</a></h2>'
+            '<p class="ai-radar-prompt-card-summary">' + esc(clip(a.get("summary", ""), 130)) + '</p>'
+            '<div class="ai-radar-prompt-gate">'
+            '<p class="ai-radar-prompt-preview">' + esc(clip(a.get("prompt", ""), 118)) + '</p>'
+            '<a class="ai-radar-btn ai-radar-btn-primary ai-radar-btn-sm" href="subscribe.html">免費訂閱解鎖完整 Prompt</a>'
+            '</div>'
+            '<div class="ai-radar-prompt-full">'
+            '<pre class="ai-radar-prompt-body" id="prompt-lib-' + str(i) + '">' + esc(a.get("prompt", "")) + '</pre>'
+            '<div class="ai-radar-prompt-actions">'
+            '<button type="button" class="ai-radar-copy-btn" data-ar-copy="prompt-lib-' + str(i) + '">複製 Prompt</button>'
+            '<a class="ai-radar-prompt-article-link" href="article/' + a["slug"] + '.html">看完整實戰案例 →</a>'
+            '</div></div></article>'
+        )
+    return (
+        '<div class="ai-radar-main-inner ai-radar-prompts-page">'
+        '<header class="ai-radar-page-head">'
+        '<div class="ai-radar-section-kicker">PROMPT LIBRARY</div>'
+        '<h1 class="ai-radar-h1">Prompt 技能庫</h1>'
+        '<p class="ai-radar-lead">從真實實戰案例抽出的可直接複製 Prompt。免費訂閱電子報，解鎖全站完整 Prompt；每一組都對應一篇看得到做法的案例。</p>'
+        '<div class="ai-radar-stats"><span class="ai-radar-stat"><strong>' + str(len(ps)) + '</strong> 組 Prompt</span><span class="ai-radar-stat">依用途分類</span><span class="ai-radar-stat">持續更新</span></div>'
+        '</header>'
+        '<div class="ai-radar-prompt-toolbar">'
+        '<input class="ai-radar-search-input" id="arPromptSearch" type="search" placeholder="搜尋 Prompt、工具或用途，例如「Muse」「客服」「IG」">'
+        '<select class="ai-radar-select" id="arPromptCat" aria-label="依用途篩選"><option value="">全部用途</option>' + opts + '</select>'
+        '</div>'
+        '<div class="ai-radar-result-line" id="arPromptCount">共 ' + str(len(ps)) + ' 組 Prompt</div>'
+        '<div class="ai-radar-prompt-list" id="arPromptList">' + ''.join(cards) + '</div>'
+        '<div class="ai-radar-empty" id="arPromptEmpty" style="display:none"><div class="ai-radar-empty-title">找不到符合的 Prompt</div><p>換個關鍵字或用途試試。</p></div>'
+        '<footer class="ai-radar-foot">每一組 Prompt 都來自一篇有原文出處的實戰案例。每日更新。</footer>'
+        '</div>'
+    )
+
+
 def cover_style(category):
     c = cat_of(category)
     return f'background:linear-gradient(135deg, {c["c1"]}, {c["c2"]})'
@@ -219,14 +368,16 @@ def sidebar_html(rel, active, articles):
         f'<aside class="ai-radar-sidebar">',
         f'<a class="ai-radar-brand" href="{rel}index.html"><span class="ai-radar-logo">AI</span>'
         f'<span class="ai-radar-brand-text"><span class="ai-radar-brand-name">{SITE_NAME}</span>'
-        f'<span class="ai-radar-brand-sub">{SLOGAN} · 繁體中文</span></span></a>',
-        f'<p class="ai-radar-tagline">{SLOGAN}：每天整理最新、別人真的跑過的 AI Agent 實戰案例</p>',
+        f'<span class="ai-radar-brand-sub">{SITE_TAGLINE}</span></span></a>',
+        f'<p class="ai-radar-tagline">看別人怎麼用 AI 做出成果，照著做就能複製。每日整理真實案例、完整做法與可複製 Prompt。</p>',
         f'<div class="ai-radar-cta"><div class="ai-radar-cta-title">免費訂閱電子報</div>'
         f'<p class="ai-radar-cta-text">每天一封，精選當日最值得看的 AI 實戰案例。免費訂閱後，在網頁內閱讀完整做法與 Prompt。</p>'
         f'<a class="ai-radar-btn ai-radar-btn-primary" href="{rel}subscribe.html">免費訂閱</a></div>',
         f'<nav class="ai-radar-nav" aria-label="主要導覽">'
-        f'<a class="ai-radar-nav-item{" is-active" if active == "home" else ""}" href="{rel}index.html">全部案例</a>'
+        f'<a class="ai-radar-nav-item{" is-active" if active == "home" else ""}" href="{rel}index.html">全部實戰案例</a>'
         f'<a class="ai-radar-nav-item{" is-active" if active == "daily" else ""}" href="{rel}daily.html">每日精選</a>'
+        f'<a class="ai-radar-nav-item{" is-active" if active == "prompts" else ""}" href="{rel}prompts.html">Prompt 技能庫</a>'
+        f'<a class="ai-radar-nav-item{" is-active" if active == "benchmark" else ""}" href="{rel}benchmark.html">對標與差異化</a>'
         f'<a class="ai-radar-nav-item{" is-active" if active == "subscribe" else ""}" href="{rel}subscribe.html">免費訂閱</a>'
         f'</nav>',
         f'<div class="ai-radar-side-section"><div class="ai-radar-side-title">分類</div>',
@@ -263,6 +414,7 @@ def mobilebar_html():
         '<a class="ai-radar-mobilebrand" href="../index.html" data-home-link>AI 實戰情報站</a>'
         '<div class="ai-radar-mobilelinks">'
         '<a class="ai-radar-mobilelink" href="../daily.html" data-daily-link>每日精選</a>'
+        '<a class="ai-radar-mobilelink" href="../prompts.html" data-prompts-link>Prompt</a>'
         '<a class="ai-radar-mobilelink" href="../subscribe.html" data-sub-link>訂閱</a>'
         '</div></div>'
     )
@@ -274,6 +426,7 @@ def page(title, desc, rel, main_html, active, articles, extra_head='', embed='')
         f'<a class="ai-radar-mobilebrand" href="{rel}index.html">{SITE_NAME}</a>'
         '<div class="ai-radar-mobilelinks">'
         f'<a class="ai-radar-mobilelink" href="{rel}daily.html">每日精選</a>'
+        f'<a class="ai-radar-mobilelink" href="{rel}prompts.html">Prompt</a>'
         f'<a class="ai-radar-mobilelink" href="{rel}subscribe.html">訂閱</a>'
         '</div></div>'
     )
@@ -377,7 +530,8 @@ def build():
     chips = [f'<a class="ai-radar-chip is-active" href="index.html">全部</a>']
     for k, l, e, b, c1, c2, mk in CATEGORIES:
         chips.append(f'<a class="ai-radar-chip" href="category/{k}.html">{esc(l)}<span class="ai-radar-chip-count">{cat_count.get(k, 0)}</span></a>')
-    used_agents = len([1 for a in articles if a.get('agent')])
+    used_agents = len(set(a.get('agent') for a in articles if a.get('agent')))
+    prompt_count = len([a for a in articles if (a.get('prompt') or '').strip()])
     cats_used = len(set(a.get('category') for a in articles))
     banner = ''
     if digest:
@@ -402,9 +556,18 @@ def build():
             f'<span class="ai-radar-catcard-blurb">{esc(b)}</span></span></a>'
         )
     catgrid = (
-        '<div class="ai-radar-section-head"><h2 class="ai-radar-h2">探索分類</h2>'
+        '<div class="ai-radar-section-head"><h2 class="ai-radar-h2">主題分類</h2>'
         f'<span class="ai-radar-section-sub">{len(CATEGORIES)} 個分類 · 依用途整理</span></div>'
         f'<div class="ai-radar-catgrid">{"".join(tiles)}</div>'
+    )
+    taskgrid = taskgrid_html(cat_count)
+    bench_teaser = (
+        '<section class="ai-radar-bm-teaser">'
+        '<div class="ai-radar-bm-teaser-copy"><div class="ai-radar-section-kicker">WHY US & BENCHMARK</div>'
+        '<h2 class="ai-radar-h2">不是另一個 AI 工具大全，而是可執行的實戰案例庫</h2>'
+        '<p>我們對標 TheAI 學院、WaytoAGI、Prompts AI 指令庫與國際目錄，但走的是不一樣的路：每一則都有真實來源、完整做法，以及可以直接複製的 Prompt。</p></div>'
+        '<a class="ai-radar-btn ai-radar-btn-ghost" href="benchmark.html">看完整對標與差異化 →</a>'
+        '</section>'
     )
     hero_art = (
         '<div class="ai-radar-hero-art" aria-hidden="true">'
@@ -426,15 +589,17 @@ def build():
     home_main = f'''
 <div class="ai-radar-main-inner">
 <header class="ai-radar-hero">
-<div class="ai-radar-hero-kicker">AI USE CASES · 每日進步 1%</div>
+<div class="ai-radar-hero-kicker">AI USE CASES · 實戰技能與 PROMPT 情報站</div>
 <h1 class="ai-radar-hero-title">{SITE_NAME}</h1>
 <p class="ai-radar-hero-slogan">讓 AI 替你多做一點，<strong>每日進步 1%</strong></p>
-<p class="ai-radar-hero-lead">每天掃描公開分享的 AI Agent 實戰案例（含 Threads 上大家實測的 MUSE、Claude Code 玩法），整理成繁體中文：做了什麼、結果如何、要注意什麼，還有可以馬上跟著用的 Prompt 範本。免費訂閱電子報，就能在網頁內閱讀全文。</p>
-<div class="ai-radar-hero-stats"><span class="ai-radar-stat"><strong>{len(articles)}</strong> 則實戰案例</span><span class="ai-radar-stat"><strong>{cats_used}</strong> 個分類</span><span class="ai-radar-stat"><strong>{len(AGENTS)}</strong> 種工具</span><span class="ai-radar-stat"><strong>每日</strong>更新</span></div>
+<p class="ai-radar-hero-lead">不是 AI 工具大全，而是每天更新的 AI 實戰技能與 Prompt 情報站：收錄公開分享的 MUSE、Claude Code 等真實案例，整理成繁體中文的「做了什麼、怎麼做、要注意什麼」，還有可以直接複製的 Prompt。免費訂閱電子報，就能在網頁內閱讀全文。</p>
+<div class="ai-radar-hero-stats"><span class="ai-radar-stat"><strong>{len(articles)}</strong> 則實戰案例</span><span class="ai-radar-stat"><strong>{cats_used}</strong> 個分類</span><span class="ai-radar-stat"><strong>{used_agents}</strong> 種工具</span><span class="ai-radar-stat"><strong>{prompt_count}</strong> 組 Prompt</span><span class="ai-radar-stat"><strong>每日</strong>更新</span></div>
 {hero_art}
 </header>
 {banner}
+{taskgrid}
 {featured_block}
+{bench_teaser}
 {catgrid}
 <div class="ai-radar-toolbar">
 <div class="ai-radar-search">
@@ -456,8 +621,8 @@ def build():
         + json.dumps(articles_sorted, ensure_ascii=False).replace('</', '<\\/')
         + '</script>'
     )
-    write('index.html', page(f'{SLOGAN}｜{SITE_NAME}｜每天更新的 AI 實戰案例',
-                             '每日進步 1%：每天整理公開分享的 AI Agent 實戰案例（MUSE、Claude Code 等）：做了什麼、結果如何、要注意什麼，附可直接複製的 Prompt。免費訂閱電子報就能在網頁內閱讀全文。',
+    write('index.html', page(f'{SITE_TAGLINE}｜{SITE_NAME}｜真實案例與可複製 Prompt',
+                             '不是 AI 工具大全，而是每天更新的 AI 實戰技能與 Prompt 情報站：整理 MUSE、Claude Code 等真實案例的完整做法、注意事項與可直接複製的 Prompt。免費訂閱電子報就能在網頁內閱讀全文。',
                              '', home_main, 'home', articles, embed=embed_json))
 
     # ---- 文章頁 ----
@@ -646,6 +811,16 @@ def build():
 </div>'''
     write('daily.html', page(f'每日精選｜{SITE_NAME}', '每日更新：今天最值得看的 AI Agent 實戰案例。', '', daily_main, 'daily', articles, embed=daily_embed))
 
+    # ---- Prompt 技能庫 ----
+    write('prompts.html', page(f'Prompt 技能庫｜{SITE_NAME}',
+                              '從真實 AI 實戰案例抽出的可直接複製 Prompt，依用途分類；免費訂閱電子報解鎖全站完整 Prompt。',
+                              '', prompts_main(articles), 'prompts', articles))
+
+    # ---- 對標與差異化 ----
+    write('benchmark.html', page(f'對標與差異化｜{SITE_NAME}',
+                                '我們對標 TheAI 學院、WaytoAGI、Prompts AI 指令庫與國外 AI Agent 目錄，說明差異化定位、來源策略與成長路線。',
+                                '', benchmark_main(articles), 'benchmark', articles))
+
     # ---- 免費訂閱電子報 ----
     sub_main = f'''
 <div class="ai-radar-main-inner">
@@ -658,7 +833,7 @@ def build():
 <div class="ai-radar-plan ai-radar-plan-featured">
 <div class="ai-radar-plan-badge">免費</div>
 <div class="ai-radar-plan-name">每日精選電子報</div>
-<ul class="ai-radar-plan-list"><li>訂閱後在網頁內閱讀全站全文：做了什麼、怎麼做到、結果如何、要注意什麼</li><li>每一則都附最關鍵的 Prompt：繁體中文版＋英文原文，可直接複製</li><li>每日精選：每天挑出最值得看的幾則實戰案例（MUSE、Claude Code 等）</li><li>隨時可以退訂，不會寄廣告</li></ul>
+<ul class="ai-radar-plan-list"><li>訂閱後在網頁內閱讀全站全文：做了什麼、怎麼做到、結果如何、要注意什麼</li><li>每一則都附最關鍵的 Prompt：繁體中文版＋英文原文，可直接複製；另有 Prompt 技能庫可依用途搜尋</li><li>每日精選：每天挑出最值得看的幾則實戰案例（MUSE、Claude Code 等）</li><li>隨時可以退訂，不會寄廣告</li></ul>
 <div class="ai-radar-subscribed-box">✓ 你已經訂閱了，全站全文已解鎖。<a class="ai-radar-foot-link" href="index.html">去挑一篇開始讀 →</a></div>
 <div class="ai-radar-subscribe-wrap">
 {subscribe_form()}
@@ -700,7 +875,7 @@ def build():
     write('feed.xml', feed)
 
     # ---- sitemap.xml ----
-    urls = [f'{SITE_URL}/', f'{SITE_URL}/daily.html', f'{SITE_URL}/subscribe.html']
+    urls = [f'{SITE_URL}/', f'{SITE_URL}/daily.html', f'{SITE_URL}/prompts.html', f'{SITE_URL}/benchmark.html', f'{SITE_URL}/subscribe.html']
     urls += [f'{SITE_URL}/category/{k}.html' for k, *_ in CATEGORIES]
     urls += [f'{SITE_URL}/agent/{k}.html' for k in agent_keys]
     urls += [f'{SITE_URL}/article/{a["slug"]}.html' for a in articles_sorted]

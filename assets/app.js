@@ -146,6 +146,32 @@
 
   var CATS = {"money": {"label": "省錢與補助", "en": "MONEY"}, "life": {"label": "生活家務", "en": "LIFE"}, "shopping": {"label": "購物與代辦", "en": "SHOPPING"}, "travel": {"label": "旅遊與訂位", "en": "TRAVEL"}, "operations": {"label": "工作與營運", "en": "OPERATIONS"}, "growth": {"label": "業務、行銷與客服", "en": "GROWTH"}, "research": {"label": "研究與知識", "en": "RESEARCH"}, "creative": {"label": "內容與創作", "en": "CREATIVE"}, "software": {"label": "軟體與開發", "en": "SOFTWARE"}, "games": {"label": "遊戲與模擬", "en": "GAMES"}, "science": {"label": "安全、科學與硬體", "en": "SCIENCE"}, "other": {"label": "其他", "en": "OTHER"}};
   var AGENTS = {"grok-bot": "Grok Bot", "claude-code": "Claude Code", "claude": "Claude", "openclaw": "OpenClaw", "codex": "Codex", "chatgpt": "ChatGPT", "chatgpt-agent": "ChatGPT Agent", "claude-cowork": "Claude Cowork", "meta-muse": "Meta Muse", "gemini": "Gemini", "cursor": "Cursor", "hermes-agent": "Hermes Agent", "manus": "Manus", "replit-agent": "Replit Agent", "perplexity-comet": "Perplexity Comet", "dots": "Dots", "claude-in-chrome": "Claude in Chrome", "devin": "Devin", "github-copilot": "GitHub Copilot", "operator": "Operator", "make": "Make", "lindy": "Lindy", "zapier-agents": "Zapier Agents", "claude-computer-use": "Claude computer use", "alexa-plus": "Alexa+", "microsoft-scout": "Microsoft Scout", "other": "其他自訂 Agent"};
+  (function () {
+    var input = document.getElementById('arPromptSearch');
+    var select = document.getElementById('arPromptCat');
+    if (!input && !select) return;
+    var cards = document.querySelectorAll('[data-ar-prompt-card]');
+    var count = document.getElementById('arPromptCount');
+    var empty = document.getElementById('arPromptEmpty');
+    function filterPrompts() {
+      var q = input ? input.value.trim().toLowerCase() : '';
+      var cat = select ? select.value : '';
+      var n = 0;
+      for (var i = 0; i < cards.length; i++) {
+        var hay = cards[i].getAttribute('data-search') || '';
+        var c = cards[i].getAttribute('data-cat') || '';
+        var show = (!q || hay.indexOf(q) !== -1) && (!cat || c === cat);
+        cards[i].style.display = show ? '' : 'none';
+        if (show) n++;
+      }
+      if (count) count.textContent = (q || cat) ? ('找到 ' + n + ' 組 Prompt') : ('共 ' + cards.length + ' 組 Prompt');
+      if (empty) empty.style.display = n ? 'none' : 'block';
+    }
+    if (input) input.addEventListener('input', filterPrompts);
+    if (select) select.addEventListener('change', filterPrompts);
+    filterPrompts();
+  })();
+
   var dataEl = document.getElementById('articles-data');
   if (!dataEl || !document.getElementById('arGrid')) return;
   var articles = [];
