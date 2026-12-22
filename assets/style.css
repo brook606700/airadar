@@ -863,3 +863,168 @@ a.ai-radar-learncard:hover { border-color: var(--ar-border-strong); transform: t
 @media (max-width: 900px) {
   .ai-radar-learngrid, .ai-radar-packgrid, .ai-radar-glossary-list { grid-template-columns: 1fr; }
 }
+
+
+/* ===== 視覺優化 2026-12-22：更聚焦的層次、卡片與閱讀體驗 ===== */
+html { scroll-behavior: smooth; }
+body { background: var(--ar-bg, #fff); }
+.ai-radar-root {
+  background:
+    radial-gradient(1100px 520px at 88% -12%, var(--ar-hero-glow), transparent 62%),
+    var(--ar-bg);
+}
+.ai-radar-sidebar {
+  background: linear-gradient(180deg, var(--ar-bg) 0%, color-mix(in srgb, var(--ar-surface) 42%, var(--ar-bg)) 100%);
+  border-right-color: color-mix(in srgb, var(--ar-border) 72%, transparent);
+}
+.ai-radar-logo { box-shadow: 0 8px 20px var(--ar-hero-glow); }
+.ai-radar-nav-item {
+  border: 1px solid transparent;
+  transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease, transform 0.16s ease;
+}
+.ai-radar-nav-item:hover { transform: translateX(2px); }
+.ai-radar-nav-item.is-active {
+  background: linear-gradient(90deg, var(--ar-accent-soft), color-mix(in srgb, var(--ar-accent-soft) 20%, transparent));
+  border-color: color-mix(in srgb, var(--ar-accent) 16%, transparent);
+}
+.ai-radar-cta {
+  background: linear-gradient(135deg, var(--ar-accent-soft), var(--ar-bg) 72%);
+  border-color: color-mix(in srgb, var(--ar-accent) 16%, var(--ar-border));
+  box-shadow: 0 12px 28px -22px var(--ar-hero-glow);
+}
+
+/* 首頁主視覺 */
+.ai-radar-hero {
+  padding: 44px 42px 38px;
+  border-radius: 24px;
+  border: 1px solid color-mix(in srgb, var(--ar-accent) 12%, var(--ar-border));
+  background:
+    radial-gradient(540px 280px at 86% 18%, color-mix(in srgb, var(--ar-hero-glow) 160%, transparent), transparent 68%),
+    linear-gradient(135deg, var(--ar-hero-a) 0%, var(--ar-hero-b) 74%);
+  box-shadow: 0 28px 70px -44px var(--ar-hero-glow);
+  overflow: hidden;
+}
+.ai-radar-hero::before {
+  width: 360px; height: 360px; right: -110px; top: -160px;
+  background: radial-gradient(circle, color-mix(in srgb, var(--ar-hero-glow) 180%, transparent), transparent 68%);
+  opacity: 0.8;
+}
+.ai-radar-hero-kicker { letter-spacing: 0.18em; font-weight: 700; }
+.ai-radar-hero-title { font-size: clamp(31px, 4.2vw, 45px); letter-spacing: -0.035em; }
+.ai-radar-hero-slogan { font-size: 20px; margin-top: 10px; }
+.ai-radar-hero-lead { font-size: 15.5px; line-height: 1.75; max-width: 650px; margin-top: 12px; }
+.ai-radar-hero-stats { gap: 8px; margin-top: 20px; }
+.ai-radar-stat {
+  display: inline-flex; align-items: baseline; gap: 4px;
+  padding: 6px 11px; border-radius: 999px;
+  background: var(--ar-stat-bg);
+  border: 1px solid color-mix(in srgb, var(--ar-border) 72%, transparent);
+  backdrop-filter: blur(8px);
+  color: var(--ar-text-2);
+}
+.ai-radar-stat strong { color: var(--ar-text); font-weight: 800; }
+
+/* 卡片與入口 */
+.ai-radar-card {
+  border-radius: 16px; overflow: hidden;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+.ai-radar-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 44px -28px rgba(0, 0, 0, 0.38);
+  border-color: var(--ar-border-strong);
+}
+.ai-radar-card .ai-radar-cover { border-radius: 0; }
+.ai-radar-taskcard {
+  background: linear-gradient(135deg, var(--ar-bg), color-mix(in srgb, var(--ar-surface) 48%, var(--ar-bg)));
+}
+.ai-radar-taskcard-arrow { transition: transform 0.16s ease, color 0.16s ease; }
+.ai-radar-taskcard:hover .ai-radar-taskcard-arrow { transform: translateX(4px); color: var(--ar-accent); }
+.ai-radar-shortcut {
+  position: relative; overflow: hidden;
+  background: linear-gradient(135deg, var(--ar-bg), var(--ar-surface));
+  border-left: 3px solid var(--ar-accent);
+}
+.ai-radar-shortcut:nth-child(2) { border-left-color: var(--ar-cat-growth); }
+.ai-radar-shortcut:nth-child(3) { border-left-color: var(--ar-cat-creative); }
+.ai-radar-shortcut strong { font-size: 14.5px; }
+.ai-radar-bm-teaser {
+  background:
+    radial-gradient(380px 180px at 88% 0%, var(--ar-hero-glow), transparent 70%),
+    var(--ar-hero-a);
+  border-color: color-mix(in srgb, var(--ar-accent) 14%, var(--ar-border));
+}
+.ai-radar-daily-banner {
+  background: linear-gradient(135deg, var(--ar-accent-soft), var(--ar-bg) 72%);
+  border-color: color-mix(in srgb, var(--ar-accent) 18%, var(--ar-border));
+}
+.ai-radar-section-head { margin-top: 30px; }
+.ai-radar-section-head .ai-radar-h2 { letter-spacing: -0.015em; }
+
+/* 文章與 Prompt 閱讀 */
+.ai-radar-article-title { font-size: clamp(29px, 4vw, 41px); letter-spacing: -0.03em; line-height: 1.25; }
+.ai-radar-article-lead { font-size: 17px; line-height: 1.75; color: var(--ar-text-2); }
+.ai-radar-full-sec { padding: 4px 0 6px; }
+.ai-radar-full-sec .ai-radar-h2 { font-size: 20px; letter-spacing: -0.015em; margin-bottom: 10px; }
+.ai-radar-gate, .ai-radar-locked {
+  background:
+    radial-gradient(420px 240px at 100% 0%, color-mix(in srgb, var(--ar-locked-badge-bg) 40%, transparent), transparent 70%),
+    var(--ar-locked-bg);
+  border-color: var(--ar-locked-border);
+  box-shadow: 0 18px 46px -34px rgba(0, 0, 0, 0.4);
+}
+.ai-radar-prompt { box-shadow: 0 14px 34px -28px rgba(0, 0, 0, 0.35); }
+.ai-radar-prompt-card {
+  transition: border-color 0.16s ease, box-shadow 0.16s ease, transform 0.16s ease;
+}
+.ai-radar-prompt-card:hover {
+  border-color: var(--ar-border-strong);
+  box-shadow: 0 18px 40px -32px rgba(0, 0, 0, 0.4);
+  transform: translateY(-2px);
+}
+.ai-radar-prompt-card-title a { transition: color 0.15s ease; }
+.ai-radar-prompt-full .ai-radar-prompt-body { font-size: 13.5px; line-height: 1.8; }
+
+/* 按鈕 */
+.ai-radar-btn {
+  border-radius: 10px; font-weight: 700;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+}
+.ai-radar-btn:hover { transform: translateY(-1px); }
+.ai-radar-btn-primary { box-shadow: 0 8px 20px -14px rgba(0, 0, 0, 0.55); }
+.ai-radar-btn-ghost:hover { border-color: var(--ar-border-strong); box-shadow: var(--ar-shadow); }
+
+/* 排行榜、工具卡、技能包 */
+.ai-radar-toolcard, .ai-radar-learncard, .ai-radar-packcard, .ai-radar-diffcard {
+  transition: border-color 0.16s ease, box-shadow 0.16s ease, transform 0.16s ease;
+}
+.ai-radar-toolcard:hover, .ai-radar-packcard:hover, a.ai-radar-learncard:hover, .ai-radar-diffcard:hover {
+  border-color: var(--ar-border-strong);
+  box-shadow: 0 16px 36px -28px rgba(0, 0, 0, 0.35);
+}
+.ai-radar-learncard-num {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: fit-content; padding: 3px 8px; border-radius: 999px;
+  background: var(--ar-accent-soft); color: var(--ar-accent);
+}
+
+/* 深色模式微調 */
+html[data-theme="dark"] .ai-radar-hero,
+html.theme-dark .ai-radar-hero {
+  border-color: color-mix(in srgb, var(--ar-accent) 20%, var(--ar-border));
+}
+html[data-theme="dark"] .ai-radar-sidebar,
+html.theme-dark .ai-radar-sidebar {
+  background: linear-gradient(180deg, var(--ar-bg) 0%, color-mix(in srgb, var(--ar-surface) 55%, var(--ar-bg)) 100%);
+}
+
+@media (max-width: 900px) {
+  .ai-radar-hero { padding: 26px 20px 24px; border-radius: 20px; }
+  .ai-radar-hero-slogan { font-size: 16px; }
+  .ai-radar-hero-lead { font-size: 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .ai-radar-card, .ai-radar-btn, .ai-radar-taskcard, .ai-radar-toolcard, .ai-radar-learncard, .ai-radar-packcard, .ai-radar-prompt-card, .ai-radar-diffcard { transition: none; }
+  .ai-radar-card:hover, .ai-radar-btn:hover, .ai-radar-taskcard:hover, .ai-radar-packcard:hover, a.ai-radar-learncard:hover, .ai-radar-prompt-card:hover { transform: none; }
+}
