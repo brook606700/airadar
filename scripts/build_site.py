@@ -125,7 +125,10 @@ def subscribe_form(large=True):
     return (
         '<form class="ai-radar-email-form js-ar-subscribe" data-ar-subscribe-form novalidate>'
         '<input class="ai-radar-input" type="email" name="email" required placeholder="輸入你的 Email" '
-        'autocomplete="email" aria-label="你的 Email">'
+        'autocomplete="email" aria-label="你的 Email" maxlength="254">'
+        '<input class="ai-radar-input" type="email" name="email2" required placeholder="再輸入一次 Email 確認" '
+        'autocomplete="email" aria-label="再輸入一次 Email 確認" maxlength="254">'
+        '<input class="ai-radar-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">'
         f'<button type="submit" class="{btn_cls}">免費訂閱電子報</button>'
         '</form>'
         '<p class="ai-radar-form-msg" data-ar-form-msg style="display:none"></p>'
@@ -660,7 +663,7 @@ def build():
 <div class="ai-radar-subscribe-wrap">
 {subscribe_form()}
 </div>
-<p class="ai-radar-plan-note">送出後會解鎖全站全文，並同時開好一封寄給 ai5888@muse.ai 的訂閱信，按「送出」就完成訂閱。</p>
+<p class="ai-radar-plan-note">請輸入正確的 Email 並再確認一次；檢查通過後會解鎖全站全文，並同時開好一封寄給 ai5888@muse.ai 的訂閱信，按「送出」就完成訂閱。</p>
 </div>
 </div>
 <footer class="ai-radar-foot">資料整理自公開分享的 AI Agent 案例，每篇都附原文連結。每日自動更新。</footer>

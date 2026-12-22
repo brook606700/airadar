@@ -683,3 +683,4 @@ html[data-ar-subscribed="1"] .ai-radar-subscribe-wrap { display: none; }
   transition: opacity 0.2s ease, transform 0.2s ease; z-index: 1000;
 }
 .ai-radar-toast.is-show { opacity: 1; transform: translate(-50%, 0); }
+.ai-radar-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; pointer-events: none; }

@@ -35,35 +35,89 @@
   }
   applySubState();
 
+  var BAD_DOMAINS = {
+    'mailinator.com': 1, 'tempmail.com': 1, '10minutemail.com': 1, 'guerrillamail.com': 1,
+    'yopmail.com': 1, 'throwawaymail.com': 1, 'sharklasers.com': 1, 'trashmail.com': 1,
+    'getnada.com': 1, 'dispostable.com': 1, 'maildrop.cc': 1, 'tmpmail.org': 1
+  };
+  function isValidEmail(email) {
+    if (!email || email.length > 254) return false;
+    var m = /^[A-Za-z0-9.!#$%&'*+\/=?^_`{|}~-]+@([A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?(?:\.[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?)+)$/.exec(email);
+    if (!m) return false;
+    if (/\.\./.test(email)) return false;
+    var tld = m[1].split('.').pop().toLowerCase();
+    if (!/^[a-z]{2,}$/.test(tld)) return false;
+    if (BAD_DOMAINS[m[1].toLowerCase()]) return false;
+    return true;
+  }
+  function domainHasMail(domain) {
+    if (!window.fetch) return Promise.resolve(true);
+    var timer;
+    var timeout = new Promise(function (resolve) { timer = setTimeout(function () { resolve(true); }, 4000); });
+    var lookup = fetch('https://cloudflare-dns.com/dns-query?name=' + encodeURIComponent(domain) + '&type=MX', {
+      headers: { accept: 'application/dns-json' }
+    }).then(function (r) { return r.json(); }).then(function (d) {
+      if (!d || typeof d.Status !== 'number') return true;
+      if (d.Status !== 0) return false;
+      var ans = d.Answer || [];
+      return ans.some(function (a) { return a.type === 15 || a.type === 1; });
+    }).catch(function () { return true; });
+    return Promise.race([lookup, timeout]).then(function (ok) { clearTimeout(timer); return ok; });
+  }
+  function showFormError(msg, input, text) {
+    if (msg) { msg.textContent = text; msg.classList.add('is-error'); msg.style.display = ''; }
+    if (input) input.focus();
+  }
+
   document.addEventListener('submit', function (e) {
     var form = e.target && e.target.closest ? e.target.closest('[data-ar-subscribe-form]') : null;
     if (!form) return;
     e.preventDefault();
-    var input = form.querySelector('input[type="email"]');
+    if (form.getAttribute('data-busy') === '1') return;
+    var input = form.querySelector('input[name="email"]');
+    var input2 = form.querySelector('input[name="email2"]');
+    var hp = form.querySelector('input[name="website"]');
     var email = (input && input.value || '').trim();
+    var email2 = (input2 && input2.value || '').trim();
     var holder = form.parentNode;
     var msg = holder ? holder.querySelector('[data-ar-form-msg]') : null;
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-      if (msg) { msg.textContent = '請輸入正確的 Email 格式。'; msg.classList.add('is-error'); msg.style.display = ''; }
-      if (input) input.focus();
+    if (hp && hp.value) return;
+    if (!isValidEmail(email)) {
+      showFormError(msg, input, '請輸入有效的 Email，例如 name@example.com（不能亂填或使用拋棄式信箱）。');
       return;
     }
-    try { localStorage.setItem(SUB_KEY, JSON.stringify({ email: email, at: Date.now() })); } catch (err) {}
-    applySubState();
-    var mailto = 'mailto:ai5888@muse.ai?subject=' + encodeURIComponent('訂閱 AI 實戰情報站每日精選') +
-      '&body=' + encodeURIComponent('請把我的 Email 加入 AI 實戰情報站每日精選電子報名單：\n' + email + '\n\n（由 AI 實戰情報站網頁帶入）');
-    try { window.location.href = mailto; } catch (err) {}
-    if (msg) { msg.textContent = '訂閱完成！全文已解鎖。已幫你開好寄給 ai5888@muse.ai 的訂閱信，按送出即可。'; msg.classList.remove('is-error'); msg.style.display = ''; }
-    var toast = document.querySelector('[data-ar-toast]');
-    if (!toast) {
-      toast = document.createElement('div');
-      toast.className = 'ai-radar-toast';
-      toast.setAttribute('data-ar-toast', '');
-      document.body.appendChild(toast);
+    if (email.toLowerCase() !== email2.toLowerCase()) {
+      showFormError(msg, input2, '兩次輸入的 Email 不一樣，請再確認一次。');
+      return;
     }
-    toast.textContent = '已解鎖全文！已幫你打開寄給 ai5888@muse.ai 的訂閱信，按「送出」就完成訂閱。';
-    toast.classList.add('is-show');
-    setTimeout(function () { toast.classList.remove('is-show'); }, 10000);
+    var domain = email.split('@').pop().toLowerCase();
+    var btn = form.querySelector('button[type="submit"]');
+    form.setAttribute('data-busy', '1');
+    if (btn) { btn.disabled = true; btn.textContent = '檢查中…'; }
+    domainHasMail(domain).then(function (ok) {
+      form.removeAttribute('data-busy');
+      if (btn) { btn.disabled = false; btn.textContent = '免費訂閱電子報'; }
+      if (!ok) {
+        showFormError(msg, input, '這個 Email 的網域找不到郵件主機，請檢查是不是打錯了。');
+        return;
+      }
+      try { localStorage.setItem(SUB_KEY, JSON.stringify({ email: email, at: Date.now() })); } catch (err) {}
+      applySubState();
+      var mailto = 'mailto:ai5888@muse.ai?subject=' + encodeURIComponent('訂閱 AI 實戰情報站每日精選') +
+        '&body=' + encodeURIComponent('請把我的 Email 加入 AI 實戰情報站每日精選電子報名單：\n' + email + '\n\n（由 AI 實戰情報站網頁帶入）');
+      try { window.location.href = mailto; } catch (err) {}
+      if (msg) { msg.textContent = '訂閱完成！全文已解鎖。已幫你開好寄給 ai5888@muse.ai 的訂閱信，按送出即可。'; msg.classList.remove('is-error'); msg.style.display = ''; }
+      var toast = document.querySelector('[data-ar-toast]');
+      if (!toast) {
+        toast = document.createElement('div');
+        toast.className = 'ai-radar-toast';
+        toast.setAttribute('data-ar-toast', '');
+        document.body.appendChild(toast);
+      }
+      toast.textContent = '已解鎖全文！已幫你打開寄給 ai5888@muse.ai 的訂閱信，按「送出」就完成訂閱。';
+      toast.classList.add('is-show');
+      setTimeout(function () { toast.classList.remove('is-show'); }, 10000);
+    });
   });
 
   document.addEventListener('click', function (e) {
