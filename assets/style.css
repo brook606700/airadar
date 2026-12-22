@@ -1028,3 +1028,13 @@ html.theme-dark .ai-radar-sidebar {
   .ai-radar-card, .ai-radar-btn, .ai-radar-taskcard, .ai-radar-toolcard, .ai-radar-learncard, .ai-radar-packcard, .ai-radar-prompt-card, .ai-radar-diffcard { transition: none; }
   .ai-radar-card:hover, .ai-radar-btn:hover, .ai-radar-taskcard:hover, .ai-radar-packcard:hover, a.ai-radar-learncard:hover, .ai-radar-prompt-card:hover { transform: none; }
 }
+
+
+/* 小字可讀性微調 */
+.ai-radar-hero-kicker { font-size: 12px; letter-spacing: 0.12em; }
+.ai-radar-taskcard-kicker { font-size: 12px; color: var(--ar-text-2); }
+.ai-radar-taskcard-blurb { font-size: 12.5px; }
+.ai-radar-section-sub, .ai-radar-catcard-count, .ai-radar-toolcard-cats,
+.ai-radar-prompt-card-top, .ai-radar-prompt-card-date, .ai-radar-bm-note,
+.ai-radar-toolcard-foot, .ai-radar-packcard-meta, .ai-radar-rank-latest-item span { color: var(--ar-text-2); }
+.ai-radar-section-sub { font-size: 12.5px; }
