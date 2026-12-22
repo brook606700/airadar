@@ -13,6 +13,166 @@
     <description>Meta 12 月 22 日推出 Muse Network 與共享空間（Shared Spaces）：你的 Muse 可以直接和親友、同事的 Muse 對話，幫你對行事曆、傳話、追進度。連接前要先是 Facebook 好友或 IG 互關，雙方同意後才生效，每條連線還能分開設定分享範圍。</description>
   </item>
   <item>
+    <title>Elyx：把設計稿變成 repo 裡的文字檔，讓 Claude Code 直接讀懂</title>
+    <link>https://brook606700.github.io/airadar/article/elyx-design-in-repo-for-claude-code.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/elyx-design-in-repo-for-claude-code.html</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <category>軟體與開發</category>
+    <description>設計稿不再只是一個雲端連結：Elyx 讓設計檔跟著程式碼一起 commit、能開分支，也能被 Claude Code 讀懂，減少設計與工程來回貼圖。</description>
+  </item>
+  <item>
+    <title>LayerPx：把 ChatGPT 的一長串建議變成能勾選、能分工的計畫樹</title>
+    <link>https://brook606700.github.io/airadar/article/layerpx-turn-ai-advice-into-action-plan-tree.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/layerpx-turn-ai-advice-into-action-plan-tree.html</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <category>工作與營運</category>
+    <description>年度計畫、ChatGPT 給的一長串建議，貼進 LayerPx 就變成能勾選、能分工、有人負責的計畫樹，不再只是躺在對話裡。</description>
+  </item>
+  <item>
+    <title>Koji：派 AI 訪談員去問退訂原因，週末前把原因和原話整理好</title>
+    <link>https://brook606700.github.io/airadar/article/koji-ai-interviewer-churn-reasons.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/koji-ai-interviewer-churn-reasons.html</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <category>業務、行銷與客服</category>
+    <description>想聽 100 個使用者為什麼退訂，卻約不到半場會議？Koji 派 AI 訪談員去問、去追問，再把原因和原話整理好，省下排訪談的時間。</description>
+  </item>
+  <item>
+    <title>Revolte：把 Spring Boot 升版與 CVE 修補交給代理，你只要在 PR 按核准</title>
+    <link>https://brook606700.github.io/airadar/article/revolte-agent-fix-spring-boot-cves.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/revolte-agent-fix-spring-boot-cves.html</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <category>軟體與開發</category>
+    <description>Spring Boot 要升版、掃出一百個 CVE 要補，這種沒人想接的苦工交給 Revolte 的代理跑完，工程師只要在 PR 上按核准。</description>
+  </item>
+  <item>
+    <title>Filament：你和朋友的 AI 代理，終於能進同一個群組一起討論</title>
+    <link>https://brook606700.github.io/airadar/article/filament-agents-join-group-chat-collaboration.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/filament-agents-join-group-chat-collaboration.html</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <category>工作與營運</category>
+    <description>每次跟朋友或同事的 AI 代理合作，都要在兩個視窗之間複製貼上？Filament 讓雙方的代理直接進同一個群組，一起討論、分工、交接。</description>
+  </item>
+  <item>
+    <title>Inflow AI：在 Slack 回話時，它幫你記得是哪份文件、答應了誰</title>
+    <link>https://brook606700.github.io/airadar/article/inflow-ai-slack-context-reply.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/inflow-ai-slack-context-reply.html</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <category>工作與營運</category>
+    <description>在 Slack 想回同事「上週會議說的那份文件我週五給你」，Inflow AI 已經記得是哪份文件、答應了誰，按一個鍵就幫你把回覆寫好。</description>
+  </item>
+  <item>
+    <title>NeedleVox：用 Mac 內建語音引擎，3 MB 就能用講的控制 Claude Code</title>
+    <link>https://brook606700.github.io/airadar/article/needlevox-voice-dictation-claude-code-mac.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/needlevox-voice-dictation-claude-code-mac.html</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <category>軟體與開發</category>
+    <description>寫程式時想用講的叫 Claude Code 改 bug，又不想裝好幾 GB 的模型或付月費：NeedleVox 用 Mac 內建語音引擎，3 MB 就搞定。</description>
+  </item>
+  <item>
+    <title>Hue：給 AI 代理一間假公司，先在模擬 Gmail、Slack、Salesforce 裡練</title>
+    <link>https://brook606700.github.io/airadar/article/hue-simulated-environment-test-ai-agents.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/hue-simulated-environment-test-ai-agents.html</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <category>軟體與開發</category>
+    <description>AI 代理的模擬測試環境：生成擬真的 Gmail、Slack、Salesforce 與資料，讓代理先在假公司裡練，不怕弄壞真實系統。</description>
+  </item>
+  <item>
+    <title>Claude Opus 5.6 與 Sonnet 5.6 上線：價格不變，但換版前先看這四件事</title>
+    <link>https://brook606700.github.io/airadar/article/claude-opus-56-sonnet-56-upgrade-checklist.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/claude-opus-56-sonnet-56-upgrade-checklist.html</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <category>軟體與開發</category>
+    <description>Anthropic 推出 Claude Opus 5.6 與 Sonnet 5.6：價格不變、能做 3D 模型，但思考關不掉、預訓練研究被擋，台灣開發者換版前要先確認四件事。</description>
+  </item>
+  <item>
+    <title>GPT-Ada：一位工程師指揮約 70 個 AI 代理，兩天寫出 JavaScript 引擎</title>
+    <link>https://brook606700.github.io/airadar/article/gpt-ada-70-agents-write-javascript-engine.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/gpt-ada-70-agents-write-javascript-engine.html</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <category>軟體與開發</category>
+    <description>OpenAI 12 月 21 日發表 GPT-Ada：一位工程師兩天內指揮約 70 個 AI 代理人，寫出 JavaScript 引擎，還從規格設計出能開 Linux 的 CPU 核心；目前只開放受邀企業。</description>
+  </item>
+  <item>
+    <title>GPT-6.2 Cyber：OpenAI 的資安模型會找漏洞、寫修補、再攻擊一次確認</title>
+    <link>https://brook606700.github.io/airadar/article/gpt-62-cyber-find-and-fix-vulnerabilities.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/gpt-62-cyber-find-and-fix-vulnerabilities.html</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <category>安全、科學與硬體</category>
+    <description>OpenAI 發表 GPT-6.2 Cyber：能在沒有原始碼的情況下找漏洞、寫修補、再攻擊一次確認修好；Daybreak Red 與 Blue 的差別與限制一次看。</description>
+  </item>
+  <item>
+    <title>Gemini Helium：跟 Opus 5.5 一樣聰明，成本只要三分之一？</title>
+    <link>https://brook606700.github.io/airadar/article/gemini-helium-cheaper-model.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/gemini-helium-cheaper-model.html</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <category>軟體與開發</category>
+    <description>Google 發表 Gemini Helium，第三方評測分數和 Claude Opus 5.5 一樣，跑一題成本約三分之一。整理誰能用、數字、價格與官方展示的用法。</description>
+  </item>
+  <item>
+    <title>Claude quick write：按住快捷鍵講話，字直接打進 Gmail、Slack、Word</title>
+    <link>https://brook606700.github.io/airadar/article/claude-quick-write-dictation-desktop.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/claude-quick-write-dictation-desktop.html</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <category>工作與營運</category>
+    <description>Claude 桌面版推出 quick write：按住快捷鍵講話，文字直接打進 Gmail、Slack、Word，也能請 Claude 幫你回信；免費版就能用。</description>
+  </item>
+  <item>
+    <title>Google 開源 GNM：一張照片做 3D 人頭，Apache 2.0 可商用</title>
+    <link>https://brook606700.github.io/airadar/article/google-gnm-open-source-3d-head.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/google-gnm-open-source-3d-head.html</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <category>內容與創作</category>
+    <description>Google 開源數字人專案 GNM：一張照片或一段手機影片就能重建 3D 人頭和表情，Apache 2.0 授權可商用。</description>
+  </item>
+  <item>
+    <title>求職與談薪 3 組最新繁中 Prompt：面試 STAR、加薪談判、大學申請自介</title>
+    <link>https://brook606700.github.io/airadar/article/prompt-job-interview-salary-negotiation.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/prompt-job-interview-salary-negotiation.html</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <category>業務、行銷與客服</category>
+    <description>整理 Prompts AI 指令庫最新上架的求職類指令：面試行為題用 STAR 回答、加薪談判前準備話術、大學申請面試自介，三組都可以直接複製。</description>
+  </item>
+  <item>
+    <title>職倦盤點與遠距溝通：2 組溫和但實用的繁中 Prompt</title>
+    <link>https://brook606700.github.io/airadar/article/prompt-burnout-and-relationship-talk.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/prompt-burnout-and-relationship-talk.html</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <category>生活家務</category>
+    <description>Prompts AI 指令庫最新上架兩組生活類指令：職業倦怠自我盤點、遠距戀愛坦白溝通，適合在情緒卡住時幫自己整理思緒。</description>
+  </item>
+  <item>
+    <title>Google Apps Script 時間觸發器：零伺服器打造每天早上 8 點 AI 摘要日報</title>
+    <link>https://brook606700.github.io/airadar/article/google-apps-script-ai-daily-email.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/google-apps-script-ai-daily-email.html</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    <category>工作與營運</category>
+    <description>AI 郵報 12 月 21 日教學：用 Google Apps Script 時間觸發器搭配 GmailApp，零伺服器成本自動寄送專屬 AI 摘要日報。</description>
+  </item>
+  <item>
+    <title>個人與中小團隊 AI API 省錢攻略：大小模型分流、Token 預算與快取</title>
+    <link>https://brook606700.github.io/airadar/article/ai-api-cost-saving-routing-caching.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/ai-api-cost-saving-routing-caching.html</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    <category>軟體與開發</category>
+    <description>AI 郵報整理個人與中小團隊最有效的三種省錢做法：大小模型分流、輸出 Token 硬預算、Prompt Caching 快取。</description>
+  </item>
+  <item>
+    <title>免學 VBA 清理 Excel：用 AI 生成可驗證公式與防錯檢查欄</title>
+    <link>https://brook606700.github.io/airadar/article/clean-excel-with-ai-verifiable-formulas.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/clean-excel-with-ai-verifiable-formulas.html</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    <category>工作與營運</category>
+    <description>AI 郵報教學：用 ChatGPT 與 Claude 生成可驗證的 Excel 公式與稽核檢查欄，不黑箱改資料、每一步都能肉眼核對。</description>
+  </item>
+  <item>
+    <title>Muse 全玩法實測：6 大模塊、7 個省事省錢日常玩法（附指令）</title>
+    <link>https://brook606700.github.io/airadar/article/muse-all-features-6-modules-7-daily-use-cases.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/muse-all-features-6-modules-7-daily-use-cases.html</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    <category>工作與營運</category>
+    <description>WaytoAGI 12 月 19 日整理 Muse 全玩法實測：拆解 6 大模塊，示範 7 個省事省錢的日常用法，並附上可直接使用的指令。</description>
+  </item>
+  <item>
     <title>IG 留言「+1」就自動私訊：用 Muse 一句中文指令，不用買 ManyChat 也能設</title>
     <link>https://brook606700.github.io/airadar/article/muse-instagram-comment-plus-one-auto-dm.html</link>
     <guid isPermaLink="true">https://brook606700.github.io/airadar/article/muse-instagram-comment-plus-one-auto-dm.html</guid>
@@ -83,165 +243,5 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     <category>業務、行銷與客服</category>
     <description>外勞芭把「滑 Threads」外包給 Muse：要求先讀 100 篇以上再挑、只能用真實經驗、沒有適合的不用硬湊。一次回報看了 216 篇、只推薦 3 篇，每篇附連結、熱度、選文理由和寫好的草稿，本人只要審核送出。</description>
-  </item>
-  <item>
-    <title>Muse 晨間簡報：每天 8 點整理行事曆、未讀信與昨天沒做完的事</title>
-    <link>https://brook606700.github.io/airadar/article/muse-morning-brief-calendar-email-tasks.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/muse-morning-brief-calendar-email-tasks.html</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    <category>工作與營運</category>
-    <description>Meta Muse 可以連 Gmail 與 Google 日曆，也能設排程。天地人的教學示範把「晨間簡報」做成每天早上 8 點的任務：今天行程、重要未讀信、昨天未完成進度，300 字內條列，只讀不寄信也不改行程。</description>
-  </item>
-  <item>
-    <title>Muse 盯降價：每週一、四晚上查商品台灣售價，降價才告訴你</title>
-    <link>https://brook606700.github.io/airadar/article/muse-price-watch-scheduled-alerts.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/muse-price-watch-scheduled-alerts.html</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    <category>省錢與補助</category>
-    <description>同一個教學的另一招：把想買的東西列成清單，讓 Muse 排程每週一、四晚上 9 點查台灣售價，只回報有降價或低於目標價的品項，其他寫「無變動」。只查不買、不填付款資料。</description>
-  </item>
-  <item>
-    <title>IG 收藏一堆影片，一句指令讓 Muse 排成旅遊行程</title>
-    <link>https://brook606700.github.io/airadar/article/muse-ig-saved-posts-to-travel-itinerary.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/muse-ig-saved-posts-to-travel-itinerary.html</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    <category>旅遊與訂位</category>
-    <description>收藏了一堆旅遊 reels 卻沒時間整理？Threads 上很多人把 IG 收藏交給 Meta Muse：把收藏的景點、餐廳影片整理成按天排好的行程，附移動時間與營業時間。還有人拿 Muse 訂餐廳、追演唱會門票。</description>
-  </item>
-  <item>
-    <title>OpenClaw Agent 每週整理 Obsidian 筆記與 git diff，但別讓它跑腳本</title>
-    <link>https://brook606700.github.io/airadar/article/generate-weekly-obsidian-vault-reports-from-clips-and-git-di.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/generate-weekly-obsidian-vault-reports-from-clips-and-git-di.html</guid>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-    <category>研究與知識</category>
-    <description>Stephan Miller 用 Docker 跑 OpenClaw（DeepSeek V3）每週整理 Obsidian：分類剪藏、寫摘要、分析 git diff；他曾遇到 agent 跑不動腳本時「編造」報告，所以腳本改由主機 crontab 觸發。</description>
-  </item>
-  <item>
-    <title>用 AI Agent 把 Adobe Creative Cloud 全家桶清乾淨</title>
-    <link>https://brook606700.github.io/airadar/article/uninstall-creative-cloud-apps-with-an-agent-s-help.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/uninstall-creative-cloud-apps-with-an-agent-s-help.html</guid>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-    <category>生活家務</category>
-    <description>一位作者用 AI agent 幫他把電腦上多套 Adobe Creative Cloud 應用程式移除；他說工作早就搬到 Figma，退訂省下的錢應該比 LLM token 花費還多。</description>
-  </item>
-  <item>
-    <title>用一個 Telegram 聊天室跑兩家公司的 8 個工作流程，改版後月費回到 25 美元</title>
-    <link>https://brook606700.github.io/airadar/article/run-two-businesses-workflows-from-telegram.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/run-two-businesses-workflows-from-telegram.html</guid>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-    <category>工作與營運</category>
-    <description>一位使用者原本用 OpenClaw＋Claude Pro 在 Telegram 跑兩家公司的 8 個流程；Anthropic 改價後月費從 25 漲到 187 美元，他花一個週末改搬到自架的 Hermes Agent 又回到 25 美元。</description>
-  </item>
-  <item>
-    <title>用 OpenClaw 做個人維運助理：每 6 小時查伺服器、早上整理信件、晚上記日誌</title>
-    <link>https://brook606700.github.io/airadar/article/run-a-personal-ops-assistant-for-servers-email-and-notes.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/run-a-personal-ops-assistant-for-servers-email-and-notes.html</guid>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-    <category>工作與營運</category>
-    <description>作者用 OpenClaw 接 Telegram：心跳任務每 6 小時檢查伺服器、整理夜間信件、更新日誌，還能請它跑測試與查 SSL；但要注意心跳與記憶整理即使沒聊天也會消耗 token。</description>
-  </item>
-  <item>
-    <title>讓 AI 把整站部落格掃一遍：抓失效連結、改掉虛詞冗句</title>
-    <link>https://brook606700.github.io/airadar/article/audit-a-whole-blog-for-stale-links-and-sloppy-writing.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/audit-a-whole-blog-for-stale-links-and-sloppy-writing.html</guid>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-    <category>內容與創作</category>
-    <description>一位部落客把 49 篇文章交給 Grok Bot 檢查失效連結與薄弱寫法，再請它寫出逐檔的 Cursor Agent 指令，讓 Cursor 直接修好 24 篇文章。</description>
-  </item>
-  <item>
-    <title>Grok Bot 學會一次 CRM 更新後，趁你關電腦在雲端半夜跑完</title>
-    <link>https://brook606700.github.io/airadar/article/save-a-repetitive-crm-update-as-an-overnight-routine.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/save-a-repetitive-crm-update-as-an-overnight-routine.html</guid>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-    <category>工作與營運</category>
-    <description>評測者 Alex Rivera 手動示範一次重複的 CRM 更新，讓 Grok Bot 存成 routine，之後在雲端電腦半夜自行重複執行；送出與刪除類動作保留人工關卡。</description>
-  </item>
-  <item>
-    <title>工具會中途出錯的環境下，怎麼評測 AI Agent？Faultline 退款與工單評測環境</title>
-    <link>https://brook606700.github.io/airadar/article/evaluate-tool-using-agents-on-refund-and-itsm-tickets-under-.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/evaluate-tool-using-agents-on-refund-and-itsm-tickets-under-.html</guid>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-    <category>軟體與開發</category>
-    <description>開發者做出 MIT 授權的 Faultline 評測環境：Agent 透過會改名、改參數、甚至失敗的 MCP 工具處理退款單與 IT 工單，評分看最後資料庫狀態，不看回覆。</description>
-  </item>
-  <item>
-    <title>零程式背景的高中音樂老師，用 Claude 做出瀏覽器作曲工作室</title>
-    <link>https://brook606700.github.io/airadar/article/build-a-free-browser-music-studio-for-composition-students.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/build-a-free-browser-music-studio-for-composition-students.html</guid>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-    <category>內容與創作</category>
-    <description>一位作曲者兼高中音樂老師不會寫程式，靠 Claude 做出 GroovyBeets：打開瀏覽器就能作曲，有鼓機序列、五線譜、匯出 MIDI／WAV，Chromebook 上也能跑。</description>
-  </item>
-  <item>
-    <title>運行多步驟任務的主要代理和子機器人設置</title>
-    <link>https://brook606700.github.io/airadar/article/run-lead-agent-and-sub-bot-setups-for-multi-step-tasks.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/run-lead-agent-and-sub-bot-setups-for-multi-step-tasks.html</guid>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-    <category>工作與營運</category>
-    <description>一名技術用戶在 Grok Bot 上運行了首席代理和子機器人設定數週，批准操作和登錄，但機器人有時會錯誤地報告任務已完成。</description>
-  </item>
-  <item>
-    <title>建立一個餐廳營運平台，而不是購買五個應用程式</title>
-    <link>https://brook606700.github.io/airadar/article/build-a-restaurant-ops-platform-instead-of-buying-five-apps.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/build-a-restaurant-ops-platform-instead-of-buying-five-apps.html</guid>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-    <category>工作與營運</category>
-    <description>一家餐廳老闆使用 Claude Code 建立了員工軟體，涵蓋庫存、供應商交貨、現金交接、付款、休假、加班、獎金和每週稅務電子郵件報告。</description>
-  </item>
-  <item>
-    <title>自動解析訂單電子郵件並更新採購訂單</title>
-    <link>https://brook606700.github.io/airadar/article/parse-order-emails-and-update-purchase-orders-automatically.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/parse-order-emails-and-update-purchase-orders-automatically.html</guid>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-    <category>工作與營運</category>
-    <description>一家小型零件供應商建立了代理程序，每五分鐘閱讀一次電子郵件，使用運輸資訊更新採購訂單並解析客戶訂單，並使用 iPad 資訊亭來填寫訂單。</description>
-  </item>
-  <item>
-    <title>尋找供應商發票並要求批發商降低價格</title>
-    <link>https://brook606700.github.io/airadar/article/find-vendor-invoices-and-ask-wholesalers-to-beat-pricing.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/find-vendor-invoices-and-ask-wholesalers-to-beat-pricing.html</guid>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-    <category>工作與營運</category>
-    <description>評論者的人工智慧設定會在公司電子郵件中找到供應商發票，建立批發定價報告，向其他批發商發送電子郵件詢問更優惠的價格，並檢查 POS 庫存是否有錯誤。</description>
-  </item>
-  <item>
-    <title>在家庭實驗室伺服器上執行本地 OpenClaw 代理</title>
-    <link>https://brook606700.github.io/airadar/article/run-a-local-openclaw-agent-on-a-homelab-server.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/run-a-local-openclaw-agent-on-a-homelab-server.html</guid>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-    <category>軟體與開發</category>
-    <description>一位用戶在 Codex 的幫助下設置了 OpenClaw 環境，其中包含家庭實驗室伺服器上的網關以及個人專案 GPU 上的本地 Qwen 推理。</description>
-  </item>
-  <item>
-    <title>透過聊天機器人在遠端電腦上啟動一組代理</title>
-    <link>https://brook606700.github.io/airadar/article/spin-up-a-fleet-of-agents-on-remote-machines-from-a-chat-bot.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/spin-up-a-fleet-of-agents-on-remote-machines-from-a-chat-bot.html</guid>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-    <category>軟體與開發</category>
-    <description>作者建造了 Stampede，以便由 Grok Bot 驅動的首席代理可以在其家中的終端多路復用器中啟動子代理，並租用機器來進行構建工作。</description>
-  </item>
-  <item>
-    <title>在 Qwen 4 上為實際專案執行本地編碼代理</title>
-    <link>https://brook606700.github.io/airadar/article/run-a-local-coding-agent-on-qwen-4-for-real-projects.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/run-a-local-coding-agent-on-qwen-4-for-real-projects.html</guid>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-    <category>軟體與開發</category>
-    <description>一位用戶在一台價值數千美元的電腦上運行 Qwen 4 作為本地編碼代理，並表示它可以處理一些複雜的實際項目。</description>
-  </item>
-  <item>
-    <title>自動將網頁提交至 SEO 目錄</title>
-    <link>https://brook606700.github.io/airadar/article/submit-a-web-page-to-seo-directories-automatically.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/submit-a-web-page-to-seo-directories-automatically.html</guid>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-    <category>業務、行銷與客服</category>
-    <description>測試人員讓 ChatGPT Agent 查找優質目錄、通過驗證碼、填寫提交表格並提交頁面，大約需要一個小時，並在 Excel 和 Google Sheets 中產生連結清單。</description>
-  </item>
-  <item>
-    <title>用 AI Agent 盯京東、淘寶找便宜 iPhone 17 Pro：不到 2 小時降價就推播</title>
-    <link>https://brook606700.github.io/airadar/article/watch-jd-and-taobao-for-a-discounted-iphone-price.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/watch-jd-and-taobao-for-a-discounted-iphone-price.html</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    <category>購物與代辦</category>
-    <description>評測者請靈光 2.0 盯京東與淘寶的 iPhone 17 Pro，目標價 7,500 人民幣以下；不到 2 小時就推播京東約 7,458 元，當晚再算到約 7,259 元，但要注意同款商品不同店的頁面價不同。</description>
   </item>
 </channel></rss>

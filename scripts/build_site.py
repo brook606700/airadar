@@ -88,7 +88,7 @@ AGENTS = {
     'perplexity-comet': 'Perplexity Comet', 'dots': 'Dots', 'claude-in-chrome': 'Claude in Chrome',
     'devin': 'Devin', 'github-copilot': 'GitHub Copilot', 'operator': 'Operator', 'make': 'Make',
     'lindy': 'Lindy', 'zapier-agents': 'Zapier Agents', 'claude-computer-use': 'Claude computer use',
-    'alexa-plus': 'Alexa+', 'microsoft-scout': 'Microsoft Scout', 'other': '其他自訂 Agent',
+    'alexa-plus': 'Alexa+', 'microsoft-scout': 'Microsoft Scout', 'elyx': 'Elyx', 'layerpx': 'LayerPx', 'koji': 'Koji', 'revolte': 'Revolte', 'filament': 'Filament', 'inflow-ai': 'Inflow AI', 'needlevox': 'NeedleVox', 'hue': 'Hue', 'other': '其他自訂 Agent',
 }
 
 # 分類代表圖示（inline SVG，24x24，stroke 用 currentColor）

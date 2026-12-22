@@ -1,11 +1,16 @@
 [
  {
   "issueDate": "2026-12-22",
-  "title": "Muse 最新 3 招：跟別人的 Muse 協作、多分身分攤額度、IG 留言 +1 自動私訊",
-  "intro": "整理 12 月 10 日台灣開放後 Threads 與 IG 上最新的 Muse 玩法：Meta 剛推出的 Muse Network 可以跟朋友、同事的 Muse 直接喬時間與對接專案；多個 Muse 帳號加 Slack 可以分工、把每週額度分散使用；創作者則開始用 Muse 設定 IG 留言「+1」自動私訊，取代另外付費的自動化工具。",
+  "title": "12 月 22 日 AI 雷達：Muse 全玩法、Claude 5.6、GPT-Ada 與 8 個最新工具",
+  "intro": "今天的精選整理自 TheAI 學院、WaytoAGI、Prompts AI 指令庫與 AI 郵報的最新公開內容：Muse 6 大模塊與 7 個日常玩法、Claude Opus 5.6 / Sonnet 5.6 換版重點、GPT-Ada 多代理寫 JavaScript 引擎的案例，以及 Elyx、Filament、Koji 等最新工具。每一則都附原文出處與可複製 Prompt。",
   "slugs": [
    "muse-network-friends-colleagues-collaborate",
-   "multiple-muse-agents-share-quota-slack-handoff",
+   "muse-all-features-6-modules-7-daily-use-cases",
+   "claude-opus-56-sonnet-56-upgrade-checklist",
+   "gpt-ada-70-agents-write-javascript-engine",
+   "elyx-design-in-repo-for-claude-code",
+   "filament-agents-join-group-chat-collaboration",
+   "koji-ai-interviewer-churn-reasons",
    "muse-instagram-comment-plus-one-auto-dm"
   ]
  },
