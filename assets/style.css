@@ -773,3 +773,53 @@ html[data-ar-subscribed="1"] .ai-radar-prompt-gate { display: none; }
 @media (max-width: 560px) {
   .ai-radar-taskgrid { grid-template-columns: 1fr; }
 }
+
+
+/* ===== 首頁捷徑、工具目錄、排行榜、Prompt 產生器 ===== */
+.ai-radar-shortcuts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 14px 0 4px; }
+.ai-radar-shortcut {
+  display: flex; flex-direction: column; gap: 3px; padding: 14px 15px;
+  border: 1px solid var(--ar-border); border-radius: 12px; text-decoration: none;
+  color: var(--ar-text); background: var(--ar-bg); transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.ai-radar-shortcut:hover { border-color: var(--ar-border-strong); transform: translateY(-1px); }
+.ai-radar-shortcut strong { font-size: 14px; }
+.ai-radar-shortcut span { font-size: 12px; color: var(--ar-text-2); line-height: 1.55; }
+
+.ai-radar-toolgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
+.ai-radar-toolcard { border: 1px solid var(--ar-border); border-radius: 14px; padding: 15px 16px; background: var(--ar-bg); display: flex; flex-direction: column; gap: 8px; }
+.ai-radar-toolcard-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+.ai-radar-toolcard-name { margin: 0; font-size: 17px; line-height: 1.35; }
+.ai-radar-toolcard-name a { color: var(--ar-text); text-decoration: none; }
+.ai-radar-toolcard-name a:hover { color: var(--ar-accent); }
+.ai-radar-toolcard-count { font-family: var(--ar-font-mono); font-size: 11.5px; color: var(--ar-accent); white-space: nowrap; }
+.ai-radar-toolcard-cats { margin: 0; font-size: 12px; color: var(--ar-text-3); }
+.ai-radar-toolcard-links { display: flex; flex-direction: column; gap: 5px; padding: 9px 0; border-top: 1px dashed var(--ar-border); border-bottom: 1px dashed var(--ar-border); }
+.ai-radar-toolcard-link { font-size: 12.5px; color: var(--ar-text-2); text-decoration: none; line-height: 1.5; }
+.ai-radar-toolcard-link:hover { color: var(--ar-accent); }
+.ai-radar-toolcard-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; font-size: 11.5px; color: var(--ar-text-3); }
+.ai-radar-toolcard-more { color: var(--ar-accent); text-decoration: none; font-weight: 600; font-size: 12px; }
+
+.ai-radar-rank-num { font-family: var(--ar-font-mono); color: var(--ar-text-3); width: 34px; }
+.ai-radar-rank-link { color: var(--ar-accent); text-decoration: none; font-weight: 700; }
+.ai-radar-rank-table td, .ai-radar-rank-table th { white-space: nowrap; }
+.ai-radar-rank-table td:nth-child(4) { white-space: normal; }
+.ai-radar-rank-latest { list-style: none; margin: 0; padding: 0; border: 1px solid var(--ar-border); border-radius: 12px; overflow: hidden; background: var(--ar-bg); }
+.ai-radar-rank-latest-item { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 11px 14px; border-bottom: 1px solid var(--ar-border); flex-wrap: wrap; }
+.ai-radar-rank-latest-item:last-child { border-bottom: 0; }
+.ai-radar-rank-latest-item a { color: var(--ar-text); text-decoration: none; font-weight: 600; font-size: 13.5px; }
+.ai-radar-rank-latest-item a:hover { color: var(--ar-accent); }
+.ai-radar-rank-latest-item span { font-size: 11.5px; color: var(--ar-text-3); white-space: nowrap; }
+
+.ai-radar-gen-form { border: 1px solid var(--ar-border); border-radius: 14px; padding: 18px; background: var(--ar-surface); margin: 18px 0; }
+.ai-radar-gen-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+.ai-radar-gen-field { display: flex; flex-direction: column; gap: 5px; font-size: 12.5px; font-weight: 700; color: var(--ar-text-2); }
+.ai-radar-gen-field .ai-radar-search-input, .ai-radar-gen-field .ai-radar-select { width: 100%; font-weight: 400; }
+.ai-radar-gen-result { border: 1px solid var(--ar-border); border-radius: 12px; overflow: hidden; margin: 18px 0; }
+.ai-radar-gen-result .ai-radar-prompt-head { background: var(--ar-surface); }
+
+@media (max-width: 900px) {
+  .ai-radar-shortcuts { grid-template-columns: 1fr; }
+  .ai-radar-gen-grid { grid-template-columns: 1fr; }
+  .ai-radar-toolgrid { grid-template-columns: 1fr; }
+}

@@ -172,6 +172,60 @@
     filterPrompts();
   })();
 
+  (function () {
+    var input = document.getElementById('arToolSearch');
+    if (!input) return;
+    var cards = document.querySelectorAll('[data-ar-tool-card]');
+    var count = document.getElementById('arToolCount');
+    var empty = document.getElementById('arToolEmpty');
+    function filterTools() {
+      var q = input.value.trim().toLowerCase();
+      var n = 0;
+      for (var i = 0; i < cards.length; i++) {
+        var hay = cards[i].getAttribute('data-search') || '';
+        var show = !q || hay.indexOf(q) !== -1;
+        cards[i].style.display = show ? '' : 'none';
+        if (show) n++;
+      }
+      if (count) count.textContent = q ? ('找到 ' + n + ' 種工具') : ('共 ' + cards.length + ' 種工具');
+      if (empty) empty.style.display = n ? 'none' : 'block';
+    }
+    input.addEventListener('input', filterTools);
+    filterTools();
+  })();
+
+  (function () {
+    var form = document.getElementById('arPromptGen');
+    if (!form) return;
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var role = (document.getElementById('genRole') || {}).value || '使用者';
+      var goal = ((document.getElementById('genGoal') || {}).value || '').trim();
+      var audience = ((document.getElementById('genAudience') || {}).value || '').trim();
+      var tone = (document.getElementById('genTone') || {}).value || '清楚、好讀';
+      var format = (document.getElementById('genFormat') || {}).value || '清單';
+      var limit = ((document.getElementById('genLimit') || {}).value || '').trim();
+      if (!goal) return;
+      var lines = [];
+      lines.push('你是一位專門協助『' + role + '』的 AI 助手。');
+      lines.push('【目標】' + goal);
+      if (audience) lines.push('【對象】' + audience);
+      lines.push('【語氣】' + tone);
+      lines.push('【輸出格式】用「' + format + '」呈現，先給結論再補說明。');
+      if (limit) lines.push('【限制】' + limit);
+      lines.push('【要求】');
+      lines.push('1. 用台灣繁體中文，避免中國用語與空泛的形容詞。');
+      lines.push('2. 內容要具體、可以馬上執行；不確定的資訊要標示，不要編造。');
+      lines.push('3. 最後列出 3 個下一步建議，讓我之後可以延伸。');
+      var out = lines.join('\n');
+      var result = document.getElementById('arGenResult');
+      var pre = document.getElementById('arPromptOut');
+      if (pre) pre.textContent = out;
+      if (result) result.style.display = '';
+      if (result && result.scrollIntoView) result.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+  })();
+
   var dataEl = document.getElementById('articles-data');
   if (!dataEl || !document.getElementById('arGrid')) return;
   var articles = [];

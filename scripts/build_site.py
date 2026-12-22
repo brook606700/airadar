@@ -299,6 +299,158 @@ def prompts_main(articles):
     )
 
 
+def tools_main(articles):
+    counts = {}
+    for a in articles:
+        k = a.get('agent', 'other')
+        counts.setdefault(k, []).append(a)
+    items = sorted(counts.items(), key=lambda kv: (-len(kv[1]), kv[0]))
+    cards = []
+    for k, arr in items:
+        arr_sorted = sorted(arr, key=lambda a: (a.get('date', ''), 1 if is_featured(a) else 0), reverse=True)
+        label = agent_label(k)
+        cats = []
+        for a in arr:
+            cl = cat_of(a.get('category'))['label']
+            if cl not in cats:
+                cats.append(cl)
+        links = ''.join(
+            '<a class="ai-radar-toolcard-link" href="article/' + a['slug'] + '.html">' + esc(clip(a.get('title', ''), 46)) + '</a>'
+            for a in arr_sorted[:3]
+        )
+        latest = max([a.get('date', '') for a in arr] or [''])
+        hay = re.sub(r'\s+', ' ', (label + ' ' + ' '.join(cats) + ' ' + ' '.join(a.get('title', '') for a in arr)).lower())
+        cards.append(
+            '<article class="ai-radar-toolcard" data-ar-tool-card data-search="' + esc(hay) + '">'
+            '<div class="ai-radar-toolcard-head"><h2 class="ai-radar-toolcard-name"><a href="agent/' + k + '.html">' + esc(label) + '</a></h2>'
+            '<span class="ai-radar-toolcard-count">' + str(len(arr)) + ' 則案例</span></div>'
+            '<p class="ai-radar-toolcard-cats">' + esc('、'.join(cats[:4])) + '</p>'
+            '<div class="ai-radar-toolcard-links">' + links + '</div>'
+            '<div class="ai-radar-toolcard-foot"><span>最近更新：' + esc(fmt_date(latest)) + '</span>'
+            '<a class="ai-radar-toolcard-more" href="agent/' + k + '.html">看全部 ' + esc(label) + ' 案例 →</a></div>'
+            '</article>'
+        )
+    return (
+        '<div class="ai-radar-main-inner">'
+        '<header class="ai-radar-page-head">'
+        '<div class="ai-radar-section-kicker">AI TOOL DIRECTORY</div>'
+        '<h1 class="ai-radar-h1">AI 工具目錄</h1>'
+        '<p class="ai-radar-lead">不是工具規格表，而是「每個工具真的被拿來做什麼」：整理站內所有實戰案例，照工具分類，看得到做法、結果與可複製的 Prompt。</p>'
+        '<div class="ai-radar-stats"><span class="ai-radar-stat"><strong>' + str(len(items)) + '</strong> 種工具</span><span class="ai-radar-stat"><strong>' + str(len(articles)) + '</strong> 則案例</span><span class="ai-radar-stat">每日更新</span></div>'
+        '</header>'
+        '<div class="ai-radar-prompt-toolbar"><input class="ai-radar-search-input" id="arToolSearch" type="search" placeholder="搜尋工具、用途或案例，例如「Muse」「客服」「簡報」"></div>'
+        '<div class="ai-radar-result-line" id="arToolCount">共 ' + str(len(items)) + ' 種工具</div>'
+        '<div class="ai-radar-toolgrid" id="arToolList">' + ''.join(cards) + '</div>'
+        '<div class="ai-radar-empty" id="arToolEmpty" style="display:none"><div class="ai-radar-empty-title">找不到符合的工具</div><p>換個關鍵字試試。</p></div>'
+        '<footer class="ai-radar-foot">每一則都附原文出處與完整做法。每日自動更新。</footer>'
+        '</div>'
+    )
+
+
+def ranking_main(articles):
+    tool_counts = {}
+    cat_counts = {}
+    for a in articles:
+        k = a.get('agent', 'other')
+        tool_counts.setdefault(k, []).append(a)
+        ck = a.get('category', 'other')
+        cat_counts.setdefault(ck, []).append(a)
+    tool_rows = []
+    for i, (k, arr) in enumerate(sorted(tool_counts.items(), key=lambda kv: (-len(kv[1]), kv[0])), 1):
+        latest = max([a.get('date', '') for a in arr] or [''])
+        top_cat = cat_of(sorted(arr, key=lambda a: a.get('date', ''), reverse=True)[0].get('category')).get('label', '其他')
+        tool_rows.append(
+            '<tr><td class="ai-radar-rank-num">' + str(i) + '</td>'
+            '<td><a class="ai-radar-rank-link" href="agent/' + k + '.html">' + esc(agent_label(k)) + '</a></td>'
+            '<td>' + str(len(arr)) + ' 則</td><td>' + esc(top_cat) + '</td><td>' + esc(fmt_date(latest)) + '</td></tr>'
+        )
+    cat_rows = []
+    for i, (k, arr) in enumerate(sorted(cat_counts.items(), key=lambda kv: (-len(kv[1]), kv[0])), 1):
+        c = cat_of(k)
+        latest = max([a.get('date', '') for a in arr] or [''])
+        cat_rows.append(
+            '<tr><td class="ai-radar-rank-num">' + str(i) + '</td>'
+            '<td><a class="ai-radar-rank-link" href="category/' + c['key'] + '.html">' + esc(c['label']) + '</a></td>'
+            '<td>' + str(len(arr)) + ' 則</td><td>' + esc(c['blurb']) + '</td><td>' + esc(fmt_date(latest)) + '</td></tr>'
+        )
+    latest = sorted(articles, key=lambda a: a.get('date', ''), reverse=True)[:12]
+    latest_items = ''.join(
+        '<li class="ai-radar-rank-latest-item"><a href="article/' + a['slug'] + '.html">' + esc(a.get('title', '')) + '</a>'
+        '<span>' + esc(fmt_date(a.get('date', ''))) + ' · ' + esc(agent_label(a.get('agent'))) + '</span></li>'
+        for a in latest
+    )
+    return (
+        '<div class="ai-radar-main-inner">'
+        '<header class="ai-radar-page-head">'
+        '<div class="ai-radar-section-kicker">RANKING</div>'
+        '<h1 class="ai-radar-h1">排行榜</h1>'
+        '<p class="ai-radar-lead">用站內收錄的實戰案例數排序，看哪些工具與用途最多人拿來實戰。不是流量排行，而是內容收錄排行。</p>'
+        '</header>'
+        '<section class="ai-radar-bm-section">'
+        '<div class="ai-radar-section-head"><h2 class="ai-radar-h2">工具收錄排行</h2><span class="ai-radar-section-sub">依案例數</span></div>'
+        '<div class="ai-radar-bm-table-wrap"><table class="ai-radar-bm-table ai-radar-rank-table">'
+        '<thead><tr><th>#</th><th>工具</th><th>案例數</th><th>近期主題</th><th>最近更新</th></tr></thead>'
+        '<tbody>' + ''.join(tool_rows) + '</tbody></table></div>'
+        '</section>'
+        '<section class="ai-radar-bm-section">'
+        '<div class="ai-radar-section-head"><h2 class="ai-radar-h2">主題收錄排行</h2><span class="ai-radar-section-sub">依案例數</span></div>'
+        '<div class="ai-radar-bm-table-wrap"><table class="ai-radar-bm-table ai-radar-rank-table">'
+        '<thead><tr><th>#</th><th>主題</th><th>案例數</th><th>用途</th><th>最近更新</th></tr></thead>'
+        '<tbody>' + ''.join(cat_rows) + '</tbody></table></div>'
+        '</section>'
+        '<section class="ai-radar-bm-section">'
+        '<div class="ai-radar-section-head"><h2 class="ai-radar-h2">最新上架</h2><span class="ai-radar-section-sub">最近 12 則</span></div>'
+        '<ul class="ai-radar-rank-latest">' + latest_items + '</ul>'
+        '</section>'
+        '<footer class="ai-radar-foot">排行依站內收錄案例數計算，每日更新。</footer>'
+        '</div>'
+    )
+
+
+def generator_main(articles):
+    return r"""
+<div class="ai-radar-main-inner ai-radar-generator">
+<header class="ai-radar-page-head">
+<div class="ai-radar-section-kicker">PROMPT GENERATOR</div>
+<h1 class="ai-radar-h1">Prompt 產生器</h1>
+<p class="ai-radar-lead">不知道怎麼開口叫 AI 做事？選好身分、目標、語氣與輸出格式，這裡幫你組出一組可以直接複製的繁中 Prompt。想更進階，再回去看實戰案例的做法。</p>
+</header>
+<form class="ai-radar-gen-form" id="arPromptGen">
+<div class="ai-radar-gen-grid">
+<label class="ai-radar-gen-field"><span>你是誰</span>
+<select class="ai-radar-select" id="genRole">
+<option>行銷小編</option><option>電商老闆</option><option>上班族</option><option>自媒體創作者</option><option>客服人員</option><option>接案者</option><option>老師</option><option>學生</option><option>工程師</option><option>其他</option>
+</select></label>
+<label class="ai-radar-gen-field"><span>目標</span>
+<input class="ai-radar-search-input" id="genGoal" type="text" placeholder="例：寫 5 則 IG 貼文推廣新品" required></label>
+<label class="ai-radar-gen-field"><span>給誰看</span>
+<input class="ai-radar-search-input" id="genAudience" type="text" placeholder="例：25-35 歲台灣上班族"></label>
+<label class="ai-radar-gen-field"><span>語氣</span>
+<select class="ai-radar-select" id="genTone">
+<option>親切、像朋友聊天</option><option>專業、條理清楚</option><option>直接、講重點</option><option>幽默、有記憶點</option><option>簡潔、少廢話</option>
+</select></label>
+<label class="ai-radar-gen-field"><span>輸出格式</span>
+<select class="ai-radar-select" id="genFormat">
+<option>清單</option><option>步驟教學</option><option>表格</option><option>社群貼文</option><option>Email</option><option>短影音腳本</option><option>程式碼</option>
+</select></label>
+<label class="ai-radar-gen-field"><span>限制或補充</span>
+<input class="ai-radar-search-input" id="genLimit" type="text" placeholder="例：不要超過 300 字、不要用行話"></label>
+</div>
+<button class="ai-radar-btn ai-radar-btn-primary ai-radar-btn-lg" type="submit">產生我的 Prompt</button>
+</form>
+<section class="ai-radar-gen-result" id="arGenResult" style="display:none">
+<div class="ai-radar-prompt-head"><span class="ai-radar-prompt-label">你的 Prompt</span><button type="button" class="ai-radar-copy-btn" data-ar-copy="arPromptOut">複製 Prompt</button></div>
+<pre class="ai-radar-prompt-body" id="arPromptOut"></pre>
+</section>
+<section class="ai-radar-bm-section">
+<div class="ai-radar-section-head"><h2 class="ai-radar-h2">想直接抄成功做法？</h2><span class="ai-radar-section-sub">從真實案例開始</span></div>
+<div class="ai-radar-bm-callout"><p>這個產生器幫你起步；如果你想知道「真的有人怎麼做、做到什麼結果」，去看 Prompt 技能庫與每日精選，每一組 Prompt 都綁定一篇有來源的實戰案例。</p></div>
+<div class="ai-radar-bm-cta-actions"><a class="ai-radar-btn ai-radar-btn-primary" href="prompts.html">看 Prompt 技能庫</a><a class="ai-radar-btn ai-radar-btn-ghost" href="daily.html">看每日精選</a></div>
+</section>
+</div>
+"""
+
+
 def cover_style(category):
     c = cat_of(category)
     return f'background:linear-gradient(135deg, {c["c1"]}, {c["c2"]})'
@@ -377,6 +529,9 @@ def sidebar_html(rel, active, articles):
         f'<a class="ai-radar-nav-item{" is-active" if active == "home" else ""}" href="{rel}index.html">全部實戰案例</a>'
         f'<a class="ai-radar-nav-item{" is-active" if active == "daily" else ""}" href="{rel}daily.html">每日精選</a>'
         f'<a class="ai-radar-nav-item{" is-active" if active == "prompts" else ""}" href="{rel}prompts.html">Prompt 技能庫</a>'
+        f'<a class="ai-radar-nav-item{" is-active" if active == "generator" else ""}" href="{rel}generator.html">Prompt 產生器</a>'
+        f'<a class="ai-radar-nav-item{" is-active" if active == "tools" else ""}" href="{rel}tools.html">AI 工具目錄</a>'
+        f'<a class="ai-radar-nav-item{" is-active" if active == "ranking" else ""}" href="{rel}ranking.html">排行榜</a>'
         f'<a class="ai-radar-nav-item{" is-active" if active == "benchmark" else ""}" href="{rel}benchmark.html">對標與差異化</a>'
         f'<a class="ai-radar-nav-item{" is-active" if active == "subscribe" else ""}" href="{rel}subscribe.html">免費訂閱</a>'
         f'</nav>',
@@ -569,6 +724,13 @@ def build():
         '<a class="ai-radar-btn ai-radar-btn-ghost" href="benchmark.html">看完整對標與差異化 →</a>'
         '</section>'
     )
+    shortcuts = (
+        '<section class="ai-radar-shortcuts">'
+        '<a class="ai-radar-shortcut" href="tools.html"><strong>AI 工具目錄</strong><span>' + str(used_agents) + ' 種工具，看每個工具真的被拿來做什麼</span></a>'
+        '<a class="ai-radar-shortcut" href="ranking.html"><strong>排行榜</strong><span>工具與主題收錄排行、最新上架</span></a>'
+        '<a class="ai-radar-shortcut" href="generator.html"><strong>Prompt 產生器</strong><span>選身分與目標，組出可直接用的 Prompt</span></a>'
+        '</section>'
+    )
     hero_art = (
         '<div class="ai-radar-hero-art" aria-hidden="true">'
         f'<span class="ai-radar-hero-chip ai-radar-hero-chip-a" style="background:linear-gradient(135deg, {cat_of("money")["c1"]}, {cat_of("money")["c2"]})">{cat_icon("money", "ai-radar-hero-glyph")}</span>'
@@ -598,6 +760,7 @@ def build():
 </header>
 {banner}
 {taskgrid}
+{shortcuts}
 {featured_block}
 {bench_teaser}
 {catgrid}
@@ -821,6 +984,21 @@ def build():
                                 '我們對標 TheAI 學院、WaytoAGI、Prompts AI 指令庫與國外 AI Agent 目錄，說明差異化定位、來源策略與成長路線。',
                                 '', benchmark_main(articles), 'benchmark', articles))
 
+    # ---- AI 工具目錄 ----
+    write('tools.html', page(f'AI 工具目錄｜{SITE_NAME}',
+                            '照工具整理站內 AI 實戰案例：看每個工具真的被拿來做什麼、做到什麼程度、有哪些可複製的 Prompt。',
+                            '', tools_main(articles), 'tools', articles))
+
+    # ---- 排行榜 ----
+    write('ranking.html', page(f'排行榜｜{SITE_NAME}',
+                              '依站內收錄案例數排序的 AI 工具與主題排行榜，還有最新上架案例。',
+                              '', ranking_main(articles), 'ranking', articles))
+
+    # ---- Prompt 產生器 ----
+    write('generator.html', page(f'Prompt 產生器｜{SITE_NAME}',
+                                '選身分、目標、語氣與輸出格式，產生可直接複製的繁體中文 Prompt。',
+                                '', generator_main(articles), 'generator', articles))
+
     # ---- 免費訂閱電子報 ----
     sub_main = f'''
 <div class="ai-radar-main-inner">
@@ -875,7 +1053,7 @@ def build():
     write('feed.xml', feed)
 
     # ---- sitemap.xml ----
-    urls = [f'{SITE_URL}/', f'{SITE_URL}/daily.html', f'{SITE_URL}/prompts.html', f'{SITE_URL}/benchmark.html', f'{SITE_URL}/subscribe.html']
+    urls = [f'{SITE_URL}/', f'{SITE_URL}/daily.html', f'{SITE_URL}/prompts.html', f'{SITE_URL}/generator.html', f'{SITE_URL}/tools.html', f'{SITE_URL}/ranking.html', f'{SITE_URL}/benchmark.html', f'{SITE_URL}/subscribe.html']
     urls += [f'{SITE_URL}/category/{k}.html' for k, *_ in CATEGORIES]
     urls += [f'{SITE_URL}/agent/{k}.html' for k in agent_keys]
     urls += [f'{SITE_URL}/article/{a["slug"]}.html' for a in articles_sorted]
