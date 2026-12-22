@@ -8,7 +8,7 @@
   "date": "2026-12-07",
   "sourceName": "HN",
   "sourceUrl": "https://news.ycombinator.com/item?id=50796676",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "run-two-businesses-workflows-from-telegram",
@@ -19,7 +19,7 @@
   "date": "2026-12-07",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/CreatorsAI/comments/1twsz5p/i_ran_two_businesses_on_openclaw_for_25_a_month",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "run-a-personal-ops-assistant-for-servers-email-and-notes",
@@ -30,7 +30,7 @@
   "date": "2026-12-07",
   "sourceName": "部落格",
   "sourceUrl": "https://dev.to/jim_l_efc70c3a738e9f4baa7/i-set-up-openclaw-in-30-minutes-heres-the-guide-i-wish-i-had-4bf1",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "generate-weekly-obsidian-vault-reports-from-clips-and-git-di",
@@ -41,7 +41,7 @@
   "date": "2026-12-07",
   "sourceName": "部落格",
   "sourceUrl": "https://www.stephanmiller.com/my-home-ai-agent-kept-making-shit-up/",
-  "featured": true
+  "featured": 1
  },
  {
   "slug": "save-a-repetitive-crm-update-as-an-overnight-routine",
@@ -52,7 +52,7 @@
   "date": "2026-12-06",
   "sourceName": "部落格",
   "sourceUrl": "https://deeperinsights.com/ai-review/grok-bot-review/",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "evaluate-tool-using-agents-on-refund-and-itsm-tickets-under-",
@@ -63,7 +63,7 @@
   "date": "2026-12-06",
   "sourceName": "HN",
   "sourceUrl": "https://news.ycombinator.com/item?id=50781749",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "build-a-free-browser-music-studio-for-composition-students",
@@ -74,7 +74,7 @@
   "date": "2026-12-06",
   "sourceName": "HN",
   "sourceUrl": "https://news.ycombinator.com/item?id=50783471",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "audit-a-whole-blog-for-stale-links-and-sloppy-writing",
@@ -85,7 +85,7 @@
   "date": "2026-12-06",
   "sourceName": "部落格",
   "sourceUrl": "https://revthat.com/using-grok-bot-to-review-this-entire-blog/",
-  "featured": true
+  "featured": 1
  },
  {
   "slug": "watch-jd-and-taobao-for-a-discounted-iphone-price",
@@ -96,7 +96,7 @@
   "date": "2026-12-05",
   "sourceName": "部落格",
   "sourceUrl": "https://www.tmtpost.com/8196807.html",
-  "featured": true
+  "featured": 1
  },
  {
   "slug": "draft-and-schedule-client-social-posts-through-a-chatbot-wit",
@@ -107,7 +107,7 @@
   "date": "2026-12-03",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/SocialMediaManagers/comments/1yb7vj2/anyone_publishingscheduling_content_through_ai",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "build-an-interactive-product-fit-checker-for-an-e-commerce-s",
@@ -118,7 +118,7 @@
   "date": "2026-12-02",
   "sourceName": "HN",
   "sourceUrl": "https://news.ycombinator.com/item?id=50734337",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "run-qa-tests-linkedin-replies-and-documentation-with-an-agen",
@@ -129,7 +129,7 @@
   "date": "2025-08-16",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/ChatGPT/comments/1mrorfn/chatgpt_agent_mode_impressed_but_hit_the_usage",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "find-nearby-hiking-trails-with-an-agent",
@@ -140,7 +140,7 @@
   "date": "2025-07-31",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/ChatGPT/comments/1mfpmv7",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "handle-website-customer-support-conversations-with-an-ai-age",
@@ -151,7 +151,7 @@
   "date": "2025-03-01",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/SaaS/comments/1refjxb/client_was_about_to_hire_a_support_person_we_set",
-  "featured": true
+  "featured": 1
  },
  {
   "slug": "run-lead-agent-and-sub-bot-setups-for-multi-step-tasks",
@@ -162,7 +162,7 @@
   "date": "2026-12-06",
   "sourceName": "部落格",
   "sourceUrl": "https://zenaegis.com/grok-bot-review/",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "source-and-schedule-candidates-with-an-ai-recruiting-tool",
@@ -173,7 +173,7 @@
   "date": "2026-03-31",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/SaaS/comments/1s8s08x/spent_40k_on_agency_recruiters_last_year_this",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "build-a-restaurant-ops-platform-instead-of-buying-five-apps",
@@ -184,7 +184,7 @@
   "date": "2026-12-06",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/ClaudeAI/comments/1xqquzu/i_built_my_restaurants_whole_ops_platform_with",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "parse-order-emails-and-update-purchase-orders-automatically",
@@ -195,7 +195,7 @@
   "date": "2026-12-06",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/ClaudeAI/comments/1y0nwcv/small_business_owners",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "find-vendor-invoices-and-ask-wholesalers-to-beat-pricing",
@@ -206,7 +206,7 @@
   "date": "2026-12-06",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/smallbusiness/comments/1y0z8fl/removed",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "run-a-local-openclaw-agent-on-a-homelab-server",
@@ -217,7 +217,7 @@
   "date": "2026-12-06",
   "sourceName": "HN",
   "sourceUrl": "https://news.ycombinator.com/item?id=50788396",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "spin-up-a-fleet-of-agents-on-remote-machines-from-a-chat-bot",
@@ -228,7 +228,7 @@
   "date": "2026-12-06",
   "sourceName": "HN",
   "sourceUrl": "https://news.ycombinator.com/item?id=50787208",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "run-a-local-coding-agent-on-qwen-4-for-real-projects",
@@ -239,7 +239,7 @@
   "date": "2026-12-06",
   "sourceName": "Bluesky",
   "sourceUrl": "https://bsky.app/profile/bobbby.online/post/3n3zip5dmq22b",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "submit-a-web-page-to-seo-directories-automatically",
@@ -250,7 +250,7 @@
   "date": "2026-12-06",
   "sourceName": "部落格",
   "sourceUrl": "https://www.futura-sciences.com/en/this-chatgpt-agent-can-act-on-your-behalf-and-what-it-does-will-surprise-you_19688/",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "sweep-a-large-reddit-dataset-with-parallel-research-agents",
@@ -261,7 +261,7 @@
   "date": "2026-09-01",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/AI_Agents/comments/1vp2vmd/i_ran_11_research_agents_in_parallel_for_one_day",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "feed-live-app-context-to-agents-for-research-and-posting",
@@ -272,7 +272,7 @@
   "date": "2026-05-01",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/AI_Agents/comments/1snagk0/how_are_you_actually_using_ai_agents_in_real",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "run-a-shopify-store-autonomously-from-design-to-fulfillment",
@@ -283,7 +283,7 @@
   "date": "2026-02-01",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1rpo1nt/i_built_an_aipowered_platform_that_manages_my",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "import-and-enrich-ecommerce-product-listings-with-agents",
@@ -294,7 +294,7 @@
   "date": "2025-02-01",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/AI_Agents/comments/1qvrabg/anyone_using_ai_agents_on_ecommerce_sites_real",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "turn-repo-change-requests-into-branches-and-pull-requests",
@@ -305,7 +305,7 @@
   "date": "2026-11-01",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/GrokBot/comments/1xpzx77/grokbot_local_coding_removed",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "coordinate-multiple-ai-chat-threads-from-one-workspace",
@@ -316,7 +316,7 @@
   "date": "2026-10-01",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/grok/comments/1wn1m6s/i_put_grok_47_in_charge_of_chatgpt_claude_and",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "run-project-work-through-hermes-agent-with-mcp-connectors",
@@ -327,7 +327,7 @@
   "date": "2026-12-03",
   "sourceName": "HN",
   "sourceUrl": "https://news.ycombinator.com/item?id=50751468",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "run-business-finances-and-renewals-through-claude-via-mcp",
@@ -338,7 +338,7 @@
   "date": "2026-12-05",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/buildinpublic/comments/1tjvcsd/month_2_of_running_my_business_finances_entirely",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "migrate-team-chat-channels-from-matrix-to-zulip",
@@ -349,7 +349,7 @@
   "date": "2026-11-19",
   "sourceName": "HN",
   "sourceUrl": "https://news.ycombinator.com/item?id=50559266",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "file-a-small-claims-lawsuit-with-an-ai-agent",
@@ -360,7 +360,7 @@
   "date": "2026-12-05",
   "sourceName": "部落格",
   "sourceUrl": "https://www.allthingsmuse.com/articles/muse-small-claims-lawsuit/",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "find-best-real-time-and-open-box-prices-while-shopping",
@@ -371,7 +371,7 @@
   "date": "2025-07-03",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/perplexity_ai/comments/1mdnc25/used_comet_to_shop_for_the_best_price",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "prepare-green-card-forms-with-an-ai-service-instead-of-a-law",
@@ -382,7 +382,7 @@
   "date": "2025-03-01",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/USCIS/comments/1ik0ctr",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "research-stocks-and-rebalance-portfolios-with-agents",
@@ -393,7 +393,7 @@
   "date": "2026-12-05",
   "sourceName": "部落格",
   "sourceUrl": "https://financewealthtools.com/ai-investing-agents-guide/",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "handle-inbox-and-calendar-work-through-one-mcp",
@@ -404,7 +404,7 @@
   "date": "2026-12-05",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/ClaudeAI/comments/1tq8zpc/gave_claude_code_my_inbox_calendar_through_one",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "analyze-de-identified-patient-data-to-find-care-gaps",
@@ -415,7 +415,7 @@
   "date": "2026-12-01",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/ClaudeAI/comments/1ya5cfs/fellow_physicians_how_are_you_using_claude",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "run-coding-agents-from-a-phone-via-a-vps-hosted-codex-and-he",
@@ -426,7 +426,7 @@
   "date": "2026-12-01",
   "sourceName": "HN",
   "sourceUrl": "https://news.ycombinator.com/item?id=50710846",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "extract-pdf-data-from-emails-into-a-crm-and-draft-replies",
@@ -437,7 +437,7 @@
   "date": "2025-07-01",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/n8n/comments/1u8egfs/built_an_ai_pipeline_that_reads_incoming_emails",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "classify-and-handle-email-across-six-accounts",
@@ -448,7 +448,7 @@
   "date": "2025-05-01",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/n8n/comments/1srgd3h/built_a_full_email_management_agent_in_n8n_over",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "route-emails-to-four-specialized-agents",
@@ -459,7 +459,7 @@
   "date": "2025-06-01",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/n8n/comments/1uehxy0/i_stopped_trying_to_build_one_ai_email_assistant",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "reply-to-project-status-emails-automatically",
@@ -470,7 +470,7 @@
   "date": "2024-11-01",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/n8n/comments/1nm12ah/made_my_first_n8n_workflow",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "answer-customer-emails-from-a-company-knowledge-base",
@@ -481,7 +481,7 @@
   "date": "2025-04-01",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/n8nbusinessautomation/comments/1saitcf/built_a_simple_ai_workflow_to_handle_customer",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "automate-marketing-content-uploads-to-clickup-and-dropbox",
@@ -492,7 +492,7 @@
   "date": "2026-08-04",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/Make/comments/1v7aqcb/how_to_automate_my_workflow",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "find-linkedin-prospects-for-waitlist-outreach",
@@ -503,7 +503,7 @@
   "date": "2025-07-24",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/nocode/comments/1m80y09",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "build-branching-content-automation-in-make",
@@ -514,7 +514,7 @@
   "date": "2026-05-01",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/Make/comments/1sjzpef/difficulty",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "summarize-calendars-and-run-recurring-tasks-with-lindy",
@@ -525,7 +525,7 @@
   "date": "2026-11-01",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/AiAutomations/comments/1y4o4o9/which_ai_workflow_builders_are_actually_reliable",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "let-claude-ai-edit-a-local-codebase-via-mcp-bridge",
@@ -536,7 +536,7 @@
   "date": "2026-12-04",
   "sourceName": "DEV",
   "sourceUrl": "https://dev.to/necoz/i-built-a-zero-knowledge-mcp-bridge-to-let-claudeai-edit-my-local-codebase-safely-580b",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "negotiate-out-the-door-car-prices-with-dealers-anonymously",
@@ -547,7 +547,7 @@
   "date": "2025-10-22",
   "sourceName": "部落格",
   "sourceUrl": "https://www.wtoc.com/2025/10/22/asked-answered-is-artificial-intelligence-changing-future-car-buying/",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "price-shop-a-camera-lens-across-10-retailers",
@@ -558,7 +558,7 @@
   "date": "2026-12-03",
   "sourceName": "部落格",
   "sourceUrl": "https://chadesheppard.com/videos/chatgpt-agent-mode-price-shopping",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "collect-valid-local-coupons-from-a-coupon-site",
@@ -569,7 +569,7 @@
   "date": "2026-12-03",
   "sourceName": "部落格",
   "sourceUrl": "https://www.stephenwthomas.com/artificial-intelligence/chatgpt-agent-mode-find-valid-coupons/",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "analyze-large-data-files-and-clean-up-spreadsheets",
@@ -580,7 +580,7 @@
   "date": "2025-12-23",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/codex/comments/1ptfj5t/anyone_here_use_codex_for_noncoding_tasks",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "check-unused-credit-card-benefits-monthly",
@@ -591,7 +591,7 @@
   "date": "2026-06-03",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/codex/comments/1tmpwm4/codex_use_outside_of_development",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "build-a-streamlining-app-with-ui-from-simple-prompts",
@@ -602,7 +602,7 @@
   "date": "2026-02-03",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/OpenAI/comments/1r7hbn6/codex_is_insane",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "create-blender-animations",
@@ -613,7 +613,7 @@
   "date": "2026-07-15",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/OpenAI/comments/1uwl20e/usage_limit_has_been_refreshed",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "find-contact-information-online",
@@ -624,7 +624,7 @@
   "date": "2026-01-03",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/codex/comments/1qhj3s4/can_i_use_codex_cli_for_non_coding_tasks",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "automate-web-page-tasks-in-the-browser",
@@ -635,7 +635,7 @@
   "date": "2025-07-22",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/perplexity_ai/comments/1m6eh1s/ive_got_comet-never-use-itshould_i_and_what_for",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "group-open-tabs-and-add-amazon-items-to-cart",
@@ -646,7 +646,7 @@
   "date": "2025-07-22",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/perplexity_ai/comments/1m6eh1s/ive-got-comet-never-use-itshould_i_and_what_for",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "edit-launch-videos-by-directing-an-agent",
@@ -657,7 +657,7 @@
   "date": "2026-12-03",
   "sourceName": "HN",
   "sourceUrl": "https://news.ycombinator.com/item?id=50744029",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "call-a-dentist-s-office-to-book-an-appointment",
@@ -668,7 +668,7 @@
   "date": "2026-10-17",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/MuseAgent/comments/1xb3tx5/funny_muse_call_with_my_dentists_office",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "book-an-airport-hotel-with-chatgpt-agent",
@@ -679,7 +679,7 @@
   "date": "2026-12-01",
   "sourceName": "部落格",
   "sourceUrl": "https://wow.pjh.is/journal/can-chatgpt-agent-book-hotel",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "book-a-restaurant-and-draft-a-reschedule-email-with-comet",
@@ -690,7 +690,7 @@
   "date": "2026-12-01",
   "sourceName": "部落格",
   "sourceUrl": "https://www.tomsguide.com/ai/i-just-put-perplexitys-ai-comet-browser-to-the-test-with-7-tasks-heres-my-verdict",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "phone-a-restaurant-in-thai-to-book-a-table",
@@ -701,7 +701,7 @@
   "date": "2026-10-11",
   "sourceName": "X",
   "sourceUrl": "https://x.com/thebowlboy/status/2107703379019575806?s=20",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "rebook-a-delayed-flight-connection-mid-flight",
@@ -712,7 +712,7 @@
   "date": "2026-10-03",
   "sourceName": "X",
   "sourceUrl": "https://x.com/literallydenis/status/2106193305914470567",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "call-the-dmv-to-schedule-an-appointment-with-a-voice-agent",
@@ -723,7 +723,7 @@
   "date": "2024-08-13",
   "sourceName": "X",
   "sourceUrl": "https://x.com/omooretweets/status/1823380097531093232",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "try-to-book-a-warsaw-to-london-trip-with-claude",
@@ -734,7 +734,7 @@
   "date": "2026-09-14",
   "sourceName": "Reddit",
   "sourceUrl": "https://www.reddit.com/r/ClaudeAI/comments/1wg6ubl/i_asked_claude_to_book_my_flight_hotel_it_took_6",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "prep-fantasy-football-drafts-with-parallel-research-agents",
@@ -745,7 +745,7 @@
   "date": "2026-11-18",
   "sourceName": "部落格",
   "sourceUrl": "https://blog.jasonhorne.org/blog/multi-ai-to-single-command-ff/",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "build-four-games-in-parallel-with-agents",
@@ -756,7 +756,7 @@
   "date": "2026-02-17",
   "sourceName": "X",
   "sourceUrl": "https://x.com/tetsuoai/status/2023889494139982319",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "play-a-button-clicking-game-via-a-browser-agent",
@@ -767,7 +767,7 @@
   "date": "2025-11-03",
   "sourceName": "部落格",
   "sourceUrl": "https://glaforge.dev/posts/2025/11/03/driving-a-web-browser-with-gemini-computer-use-model-in-java/",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "build-a-racing-game-from-a-single-prompt",
@@ -778,7 +778,7 @@
   "date": "2026-12-01",
   "sourceName": "部落格",
   "sourceUrl": "https://openai.com/index/introducing-the-codex-app/",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "code-a-3d-plane-game-in-the-browser",
@@ -789,7 +789,7 @@
   "date": "2026-12-01",
   "sourceName": "部落格",
   "sourceUrl": "https://www.scmp.com/tech/tech-trends/article/3301969/less-structure-more-intelligence-ai-agent-manus-draws-upbeat-reviews-nascent-system",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "compete-in-a-real-time-strategy-game",
@@ -800,7 +800,7 @@
   "date": "2026-02-25",
   "sourceName": "HN",
   "sourceUrl": "https://news.ycombinator.com/item?id=47149586",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "build-a-minigame-collection-in-a-day",
@@ -811,7 +811,7 @@
   "date": "2026-12-01",
   "sourceName": "部落格",
   "sourceUrl": "https://medium.com/@leung.alvin/how-i-built-a-complete-game-in-one-day-using-chatgpt-and-agent-mode-in-cursor-1c39b336134b",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "design-and-build-a-robotic-arm-with-no-cad-experience",
@@ -822,7 +822,7 @@
   "date": "2026-12-01",
   "sourceName": "部落格",
   "sourceUrl": "https://hiitzroman.com/blog/robotic-arm-with-claude-code-and-freecad",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "reverse-engineer-a-classic-game-rom-via-ghidra-mcp",
@@ -833,7 +833,7 @@
   "date": "2026-12-01",
   "sourceName": "部落格",
   "sourceUrl": "https://quesma.com/blog/ghidra-mcp-unlimited-lives/",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "hunt-for-unpatched-vulnerabilities-in-sqlite-commits",
@@ -844,7 +844,7 @@
   "date": "2026-12-01",
   "sourceName": "部落格",
   "sourceUrl": "https://www.scworld.com/news/googles-big-sleep-llm-agent-discovers-exploitable-bug-in-sqlite",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "generate-a-robot-arm-cad-model-from-one-prompt",
@@ -855,7 +855,7 @@
   "date": "2026-12-01",
   "sourceName": "部落格",
   "sourceUrl": "https://en.kocpc.com.tw/archives/279",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "drive-a-7-axis-robot-arm-with-natural-language",
@@ -866,7 +866,7 @@
   "date": "2026-12-01",
   "sourceName": "部落格",
   "sourceUrl": "https://www.hackster.io/agilexrobotics/controlling-the-nero-robotic-arm-with-openclaw-6f5b94",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "reverse-engineer-binaries-in-ghidra",
@@ -877,7 +877,7 @@
   "date": "2026-02-04",
   "sourceName": "HN",
   "sourceUrl": "https://news.ycombinator.com/item?id=46882389",
-  "featured": false
+  "featured": 0
  },
  {
   "slug": "hunt-business-logic-flaws-and-open-fix-prs",
@@ -888,6 +888,116 @@
   "date": "2026-12-01",
   "sourceName": "部落格",
   "sourceUrl": "https://cognition.com/blog/introducing-devin-security-swarm",
-  "featured": false
+  "featured": 0
+ },
+ {
+  "slug": "muse-soul-setup-turn-meta-muse-into-a-taiwan-assistant",
+  "title": "Muse 靈魂設定：先關掉 6 個隱私開關，再把它調成不廢話的台灣助理",
+  "summary": "Meta Muse 12 月 10 日在台灣開放後，Threads 上最多人問的就是「為什麼我的 Muse 用起來很亂」。先把模型訓練、權限這些開關關好，再用一段 Soul 人格卡把說話方式、回覆格式與對外動作的核准規則固定下來。",
+  "category": "software",
+  "agent": "meta-muse",
+  "date": "2026-12-11",
+  "sourceName": "Whoops SEO／天地人／Threads",
+  "sourceUrl": "https://seo.whoops.com.tw/meta-muse/",
+  "featured": 1
+ },
+ {
+  "slug": "muse-prompt-formula-goal-example-limit-checkpoint",
+  "title": "Muse 沒效果不是它笨：目標、範例、限制、檢查點四個講清楚",
+  "summary": "Threads 上一位使用者說，很多人用 Muse 覺得沒效果，「通常不是它笨，是你指令下錯了」。把目標、範例、限制、檢查點四個講完，它才知道怎麼做；最常犯的錯是只丟一句話就要它自己猜。",
+  "category": "operations",
+  "agent": "meta-muse",
+  "date": "2026-12-11",
+  "sourceName": "Threads @jhaninvest／天地人",
+  "sourceUrl": "https://www.threads.com/@jhaninvest/post/DgxGpsfkpE9/",
+  "featured": 0
+ },
+ {
+  "slug": "muse-patrol-threads-five-rounds-4-prompts",
+  "title": "讓 Muse 每天海巡 Threads：改了五輪才好用，附 4 段可複製指令",
+  "summary": "作者把 Threads 經營最花時間的事交給 Meta Muse：每天找值得回的熱門貼文、照自己的真實經驗擬回覆草稿，人審後才送出。前五輪踩到挑到 0 讚小帳、草稿全部同一個模板、編造經驗，最後整理出「只能用清單裡的經驗」的寫法與 4 段指令。",
+  "category": "growth",
+  "agent": "meta-muse",
+  "date": "2026-12-11",
+  "sourceName": "scarlett-chang.com",
+  "sourceUrl": "https://scarlett-chang.com/article-meta-muse-threads-patrol.html",
+  "featured": 1
+ },
+ {
+  "slug": "muse-threads-patrol-200-posts-human-review",
+  "title": "Muse 海巡工讀生：先看 100 篇再挑 3 篇，216 篇只推 3 篇",
+  "summary": "外勞芭把「滑 Threads」外包給 Muse：要求先讀 100 篇以上再挑、只能用真實經驗、沒有適合的不用硬湊。一次回報看了 216 篇、只推薦 3 篇，每篇附連結、熱度、選文理由和寫好的草稿，本人只要審核送出。",
+  "category": "growth",
+  "agent": "meta-muse",
+  "date": "2026-12-11",
+  "sourceName": "外勞芭文字藝術",
+  "sourceUrl": "https://meshthings.com/blog/muse-threads-patrol",
+  "featured": 0
+ },
+ {
+  "slug": "muse-morning-brief-calendar-email-tasks",
+  "title": "Muse 晨間簡報：每天 8 點整理行事曆、未讀信與昨天沒做完的事",
+  "summary": "Meta Muse 可以連 Gmail 與 Google 日曆，也能設排程。天地人的教學示範把「晨間簡報」做成每天早上 8 點的任務：今天行程、重要未讀信、昨天未完成進度，300 字內條列，只讀不寄信也不改行程。",
+  "category": "operations",
+  "agent": "meta-muse",
+  "date": "2026-12-11",
+  "sourceName": "天地人",
+  "sourceUrl": "https://www.tiandiren.tw/insights/meta-muse-taiwan-guide",
+  "featured": 0
+ },
+ {
+  "slug": "muse-price-watch-scheduled-alerts",
+  "title": "Muse 盯降價：每週一、四晚上查商品台灣售價，降價才告訴你",
+  "summary": "同一個教學的另一招：把想買的東西列成清單，讓 Muse 排程每週一、四晚上 9 點查台灣售價，只回報有降價或低於目標價的品項，其他寫「無變動」。只查不買、不填付款資料。",
+  "category": "money",
+  "agent": "meta-muse",
+  "date": "2026-12-11",
+  "sourceName": "天地人",
+  "sourceUrl": "https://www.tiandiren.tw/insights/meta-muse-taiwan-guide",
+  "featured": 0
+ },
+ {
+  "slug": "muse-ig-saved-posts-to-travel-itinerary",
+  "title": "IG 收藏一堆影片，一句指令讓 Muse 排成旅遊行程",
+  "summary": "收藏了一堆旅遊 reels 卻沒時間整理？Threads 上很多人把 IG 收藏交給 Meta Muse：把收藏的景點、餐廳影片整理成按天排好的行程，附移動時間與營業時間。還有人拿 Muse 訂餐廳、追演唱會門票。",
+  "category": "travel",
+  "agent": "meta-muse",
+  "date": "2026-12-11",
+  "sourceName": "Threads／天地人",
+  "sourceUrl": "https://www.tiandiren.tw/insights/meta-muse-taiwan-guide",
+  "featured": 0
+ },
+ {
+  "slug": "muse-newbie-guide-invite-token-skills-spaces",
+  "title": "Muse 新手上路：邀請碼 48 小時內換 10 億符元、Spaces 與 Skills 是什麼",
+  "summary": "Muse 台灣開放後新手最常踩的雷是載錯 App 與錯過 48 小時邀請碼。整理邀請碼規則、免費額度、Spaces 收藏整理與內建 Skills，還有商店裡兩個藍色 M 的坑。",
+  "category": "software",
+  "agent": "meta-muse",
+  "date": "2026-12-12",
+  "sourceName": "Whoops SEO／天地人",
+  "sourceUrl": "https://seo.whoops.com.tw/meta-muse/",
+  "featured": 0
+ },
+ {
+  "slug": "claude-code-reel-kit-one-line-video",
+  "title": "Threads 神人把 Claude Code 變成 Reel 製作機：一句話從寫稿到成片",
+  "summary": "Threads 上 @jasonxtsai 分享 Claude Code reel-kit 工具包：在 Claude Code 裡放一個資料夾，打一句話「做一支 reel，教新手用 AI 一天寫完一週的貼文」，它自己寫稿、錄旁白、做出每一幕動畫，最後輸出成影片。",
+  "category": "creative",
+  "agent": "claude-code",
+  "date": "2026-12-14",
+  "sourceName": "Threads @jasonxtsai",
+  "sourceUrl": "https://www.threads.com/@jasonxtsai/post/DgzTgt5gcmM/",
+  "featured": 1
+ },
+ {
+  "slug": "ex-claude-code-engineer-five-step-spec-html-prototype",
+  "title": "前 Claude Code 工程師的五步法：先寫規格、讓 AI 問你、做可點 HTML 原型",
+  "summary": "Threads 上 @isaac.startup 分享前 Claude Code 工程師 Thariq 的做法：接手大專案先寫詳細需求規格，讓模型反問你釐清需求，再做可互動的 HTML 原型邊點邊改，最後才讓 AI 動工。這個技巧靠近 100 萬人看過。",
+  "category": "software",
+  "agent": "claude-code",
+  "date": "2026-12-14",
+  "sourceName": "Threads @isaac.startup",
+  "sourceUrl": "https://www.threads.com/@isaac.startup/post/Dg7VCXNkfQo/",
+  "featured": 0
  }
 ]

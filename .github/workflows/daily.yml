@@ -1,8 +1,8 @@
-name: 每天早上 6 點自動更新 AI 實戰情報站
+name: 每日自動更新 AI 實戰情報站
 
 on:
   schedule:
-    # UTC 22:00 = 台北時間每天早上 6:00
+    # 每日自動執行（台北時間清晨）
     - cron: '0 22 * * *'
   workflow_dispatch:
 

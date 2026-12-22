@@ -18,7 +18,8 @@ from html import escape as esc
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE_NAME = 'AI 實戰情報站'
 SITE_URL = os.environ.get('SITE_URL', 'https://brook606700.github.io/ai-usecases-zh').rstrip('/')
-CUBE_URL = 'https://cubelv.com/p/airadar'
+CUBE_URL = 'https://app.cubelv.com/share/b26edf0d1b1fd806331decd1'
+SLOGAN = '每日進步 1%'
 
 CATEGORIES = [
     ('money', '省錢與補助', 'MONEY', '訂閱、帳單、補助與省錢', '#1F8A5B', '#145F3E', '財'),
@@ -46,6 +47,28 @@ AGENTS = {
     'lindy': 'Lindy', 'zapier-agents': 'Zapier Agents', 'claude-computer-use': 'Claude computer use',
     'alexa-plus': 'Alexa+', 'microsoft-scout': 'Microsoft Scout', 'other': '其他自訂 Agent',
 }
+
+# 分類代表圖示（inline SVG，24x24，stroke 用 currentColor）
+ICONS = {
+    'money': '<circle cx="12" cy="12" r="9"/><path d="M12 7v10"/><path d="M15 9.4c-.5-.9-1.5-1.4-3-1.4-1.7 0-3 .9-3 2.1 0 1.3 1.3 1.9 3 2.3 1.7.4 3 1 3 2.3 0 1.2-1.3 2.1-3 2.1-1.5 0-2.5-.5-3-1.4"/>',
+    'life': '<path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/>',
+    'shopping': '<path d="M6 8h12l1 13H5L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>',
+    'travel': '<path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/>',
+    'operations': '<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/>',
+    'growth': '<path d="M3 11v2l12 6V5L3 11z"/><path d="M15 8c2 0 4 1.5 4 4s-2 4-4 4"/><path d="M7 14v4"/>',
+    'research': '<path d="M12 6C10 4.5 7 4 4 4.5v14C7 18 10 18.5 12 20c2-1.5 5-2 8-1.5v-14C17 4 14 4.5 12 6z"/><path d="M12 6v14"/>',
+    'creative': '<path d="M12 3a9 9 0 1 0 0 18c1.5 0 2-1 2-2s-.5-1.8-.5-2.5c0-1 .8-1.5 2-1.5H18a3 3 0 0 0 3-3c0-5-4-9-9-9z"/><circle cx="8" cy="11" r="1"/><circle cx="12" cy="8" r="1"/><circle cx="16" cy="11" r="1"/>',
+    'software': '<path d="M8 8 4 12l4 4"/><path d="m16 8 4 4-4 4"/><path d="m13.5 6-3 12"/>',
+    'games': '<rect x="2" y="7" width="20" height="10" rx="5"/><path d="M7 10v4M5 12h4"/><circle cx="16" cy="11" r="1"/><circle cx="18.5" cy="13.5" r="1"/>',
+    'science': '<path d="M9 3h6"/><path d="M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3"/><path d="M7.5 15h9"/>',
+    'other': '<path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15z"/>',
+}
+
+
+def cat_icon(key, cls):
+    body = ICONS.get(key) or ICONS['other']
+    return (f'<svg class="{cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" '
+            f'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{body}</svg>')
 
 
 def cat_of(key):
@@ -81,14 +104,14 @@ def cover_style(category):
     return f'background:linear-gradient(135deg, {c["c1"]}, {c["c2"]})'
 
 
-def cover_html(a, size='', href=None, rel=''):
+def cover_html(a, size='', href=None, rel='', icon_only=False):
     c = cat_of(a.get('category'))
-    cls = 'ai-radar-cover' + (f' ai-radar-cover-{size}' if size else '')
+    cls = 'ai-radar-cover' + (f' ai-radar-cover-{size}' if size else '') + (' ai-radar-cover-icononly' if icon_only else '')
     inner = (
-        f'<span class="ai-radar-cover-mark" aria-hidden="true">{esc(c["mark"])}</span>'
+        f'<span class="ai-radar-cover-art" aria-hidden="true">{cat_icon(c["key"], "ai-radar-cover-glyph")}</span>'
         f'<div class="ai-radar-cover-top"><span class="ai-radar-cover-cat">{esc(c["en"])}</span>'
         f'<span class="ai-radar-cover-agent">{esc(agent_label(a.get("agent")))}</span></div>'
-        f'<div class="ai-radar-cover-title">{esc(a.get("title", ""))}</div>'
+        + ('' if icon_only else f'<div class="ai-radar-cover-title">{esc(a.get("title", ""))}</div>')
     )
     if href:
         return f'<a class="{cls}" style="{cover_style(a.get("category"))};text-decoration:none" href="{href}">{inner}</a>'
@@ -108,6 +131,21 @@ def card_html(a, rel=''):
     )
 
 
+def feature_html(a):
+    c = cat_of(a.get('category'))
+    return (
+        f'<a class="ai-radar-feature" href="article/{a["slug"]}.html">'
+        f'<div class="ai-radar-feature-cover">{cover_html(a, icon_only=True)}</div>'
+        f'<div class="ai-radar-feature-body">'
+        f'<div class="ai-radar-feature-kicker"><span class="ai-radar-feature-dot" style="background:{c["c1"]}"></span>'
+        f'{esc(c["label"])} · {esc(agent_label(a.get("agent")))}</div>'
+        f'<div class="ai-radar-feature-title">{esc(a.get("title", ""))}</div>'
+        f'<p class="ai-radar-feature-summary">{esc(a.get("summary", ""))}</p>'
+        f'<div class="ai-radar-feature-meta">{esc(fmt_date(a.get("date", "")))} · 看完整做法 →</div>'
+        f'</div></a>'
+    )
+
+
 def sidebar_html(rel, active, articles):
     cat_count = {}
     agent_count = {}
@@ -119,22 +157,22 @@ def sidebar_html(rel, active, articles):
         f'<aside class="ai-radar-sidebar">',
         f'<a class="ai-radar-brand" href="{rel}index.html"><span class="ai-radar-logo">AI</span>'
         f'<span class="ai-radar-brand-text"><span class="ai-radar-brand-name">{SITE_NAME}</span>'
-        f'<span class="ai-radar-brand-sub">每日精選 · 繁體中文</span></span></a>',
-        f'<p class="ai-radar-tagline">每天整理最新、別人真的跑過的 AI Agent 實戰案例</p>',
-        f'<div class="ai-radar-cta"><div class="ai-radar-cta-title">解鎖完整實戰</div>'
-        f'<p class="ai-radar-cta-text">訂閱後看得到每則案例的做法、結果、注意事項與可複製的 Prompt 範本。</p>'
-        f'<a class="ai-radar-btn ai-radar-btn-primary" href="{rel}subscribe.html">每月 8 點訂閱</a></div>',
+        f'<span class="ai-radar-brand-sub">{SLOGAN} · 繁體中文</span></span></a>',
+        f'<p class="ai-radar-tagline">{SLOGAN}：每天整理最新、別人真的跑過的 AI Agent 實戰案例</p>',
+        f'<div class="ai-radar-cta"><div class="ai-radar-cta-title">免費訂閱電子報</div>'
+        f'<p class="ai-radar-cta-text">每天一封，精選當日最值得看的 AI 實戰案例。全部內容免費看。</p>'
+        f'<a class="ai-radar-btn ai-radar-btn-primary" href="{rel}subscribe.html">免費訂閱</a></div>',
         f'<nav class="ai-radar-nav" aria-label="主要導覽">'
         f'<a class="ai-radar-nav-item{" is-active" if active == "home" else ""}" href="{rel}index.html">全部案例</a>'
         f'<a class="ai-radar-nav-item{" is-active" if active == "daily" else ""}" href="{rel}daily.html">每日精選</a>'
-        f'<a class="ai-radar-nav-item{" is-active" if active == "subscribe" else ""}" href="{rel}subscribe.html">訂閱方案</a>'
+        f'<a class="ai-radar-nav-item{" is-active" if active == "subscribe" else ""}" href="{rel}subscribe.html">免費訂閱</a>'
         f'</nav>',
         f'<div class="ai-radar-side-section"><div class="ai-radar-side-title">分類</div>',
     ]
     for k, l, e, b, c1, c2, mk in CATEGORIES:
         act = ' is-active' if active == f'category/{k}' else ''
         parts.append(
-            f'<a class="ai-radar-side-link{act}" href="{rel}category/{k}.html"><span>{esc(l)}</span>'
+            f'<a class="ai-radar-side-link{act}" href="{rel}category/{k}.html"><span class="ai-radar-side-label">{cat_icon(k, "ai-radar-side-glyph")}{esc(l)}</span>'
             f'<span class="ai-radar-count">{cat_count.get(k, 0)}</span></a>'
         )
     parts.append('</div>')
@@ -151,7 +189,7 @@ def sidebar_html(rel, active, articles):
     latest = max([a.get('date', '') for a in articles] or [''])
     if latest:
         updated = f' · 最近更新 {esc(fmt_date(latest))}'
-    parts.append(f'<div class="ai-radar-side-foot">每天早上 6 點自動更新{updated}<br>'
+    parts.append(f'<div class="ai-radar-side-foot">每日自動更新{updated}<br>'
                  f'<button class="ai-radar-topbar-btn" data-ar-theme-toggle style="margin-top:6px">深色模式</button></div>')
     parts.append('</aside>')
     return '\n'.join(parts)
@@ -295,7 +333,7 @@ def build():
     for k, l, e, b, c1, c2, mk in CATEGORIES:
         tiles.append(
             f'<a class="ai-radar-catcard" href="category/{k}.html">'
-            f'<span class="ai-radar-catcard-icon" style="background:linear-gradient(135deg, {c1}, {c2})">{esc(mk)}</span>'
+            f'<span class="ai-radar-catcard-icon" style="background:linear-gradient(135deg, {c1}, {c2})">{cat_icon(k, "ai-radar-catcard-glyph")}</span>'
             f'<span class="ai-radar-catcard-body"><span class="ai-radar-catcard-top">'
             f'<span class="ai-radar-catcard-name">{esc(l)}</span>'
             f'<span class="ai-radar-catcard-count">{cat_count.get(k, 0)} 則</span></span>'
@@ -306,15 +344,35 @@ def build():
         f'<span class="ai-radar-section-sub">{len(CATEGORIES)} 個分類 · 依用途整理</span></div>'
         f'<div class="ai-radar-catgrid">{"".join(tiles)}</div>'
     )
+    hero_art = (
+        '<div class="ai-radar-hero-art" aria-hidden="true">'
+        f'<span class="ai-radar-hero-chip ai-radar-hero-chip-a" style="background:linear-gradient(135deg, {cat_of("money")["c1"]}, {cat_of("money")["c2"]})">{cat_icon("money", "ai-radar-hero-glyph")}</span>'
+        f'<span class="ai-radar-hero-chip ai-radar-hero-chip-b" style="background:linear-gradient(135deg, {cat_of("creative")["c1"]}, {cat_of("creative")["c2"]})">{cat_icon("creative", "ai-radar-hero-glyph")}</span>'
+        f'<span class="ai-radar-hero-chip ai-radar-hero-chip-c" style="background:linear-gradient(135deg, {cat_of("software")["c1"]}, {cat_of("software")["c2"]})">{cat_icon("software", "ai-radar-hero-glyph")}</span>'
+        '</div>'
+    )
+    featured_picks = [a for a in articles_sorted if a.get('featured')][:3]
+    featured_block = ''
+    if featured_picks:
+        featured_block = (
+            '<section class="ai-radar-featured">'
+            '<div class="ai-radar-section-head"><h2 class="ai-radar-h2">精選焦點</h2>'
+            '<span class="ai-radar-section-sub">編輯推薦 · 看了就能跟著做</span></div>'
+            f'<div class="ai-radar-featured-grid">{"".join(feature_html(a) for a in featured_picks)}</div>'
+            '</section>'
+        )
     home_main = f'''
 <div class="ai-radar-main-inner">
 <header class="ai-radar-hero">
-<div class="ai-radar-hero-kicker">AI USE CASES · 每日早上 6 點更新</div>
+<div class="ai-radar-hero-kicker">AI USE CASES · 每日進步 1%</div>
 <h1 class="ai-radar-hero-title">{SITE_NAME}</h1>
-<p class="ai-radar-hero-lead">每天掃描公開分享的 AI Agent 實戰案例，整理成繁體中文：做了什麼、結果如何、要注意什麼，還有可以馬上跟著用的 Prompt 範本。</p>
-<div class="ai-radar-hero-stats"><span class="ai-radar-stat"><strong>{len(articles)}</strong> 則實戰案例</span><span class="ai-radar-stat"><strong>{cats_used}</strong> 個分類</span><span class="ai-radar-stat"><strong>{len(AGENTS)}</strong> 種工具</span><span class="ai-radar-stat"><strong>06:00</strong> 每天更新</span></div>
+<p class="ai-radar-hero-slogan">讓 AI 替你多做一點，<strong>每日進步 1%</strong></p>
+<p class="ai-radar-hero-lead">每天掃描公開分享的 AI Agent 實戰案例（含 Threads 上大家實測的 MUSE、Claude Code 玩法），整理成繁體中文：做了什麼、結果如何、要注意什麼，還有可以馬上跟著用的 Prompt 範本。全部免費看。</p>
+<div class="ai-radar-hero-stats"><span class="ai-radar-stat"><strong>{len(articles)}</strong> 則實戰案例</span><span class="ai-radar-stat"><strong>{cats_used}</strong> 個分類</span><span class="ai-radar-stat"><strong>{len(AGENTS)}</strong> 種工具</span><span class="ai-radar-stat"><strong>每日</strong>更新</span></div>
+{hero_art}
 </header>
 {banner}
+{featured_block}
 {catgrid}
 <div class="ai-radar-toolbar">
 <div class="ai-radar-search">
@@ -329,15 +387,15 @@ def build():
 <div class="ai-radar-result-line" id="arResult">共 {len(articles)} 則案例</div>
 <div class="ai-radar-grid" id="arGrid">{''.join(card_html(a) for a in articles_sorted)}</div>
 <div class="ai-radar-empty" id="arEmpty" style="display:none"><div class="ai-radar-empty-title">找不到符合的案例</div><p>換個關鍵字試試，或從上面的分類挑一個。</p></div>
-<footer class="ai-radar-foot">資料整理自公開分享的 AI Agent 案例，每篇都附原文連結。每天早上 6 點自動更新。</footer>
+<footer class="ai-radar-foot">資料整理自公開分享的 AI Agent 案例，每篇都附原文連結。每日自動更新。</footer>
 </div>'''
     embed_json = (
         '<script id="articles-data" type="application/json">'
         + json.dumps(articles_sorted, ensure_ascii=False).replace('</', '<\\/')
         + '</script>'
     )
-    write('index.html', page(f'{SITE_NAME}｜每天更新的 AI Agent 實戰案例',
-                             '每天整理公開分享的 AI Agent 實戰案例：做了什麼、結果如何、要注意什麼，附可直接複製的 Prompt。',
+    write('index.html', page(f'{SLOGAN}｜{SITE_NAME}｜每天更新的 AI 實戰案例',
+                             '每日進步 1%：每天整理公開分享的 AI Agent 實戰案例（MUSE、Claude Code 等）：做了什麼、結果如何、要注意什麼，附可直接複製的 Prompt，全部免費。',
                              '', home_main, 'home', articles, embed=embed_json))
 
     # ---- 文章頁 ----
@@ -369,17 +427,16 @@ def build():
 <p class="ai-radar-article-lead">{esc(a.get("summary", ""))}</p>
 {cover_html(a, size="lg")}
 <div class="ai-radar-locked">
-<div class="ai-radar-locked-badge">訂閱會員限定</div>
+<div class="ai-radar-locked-badge">完整版在 CubeLV</div>
 <h2 class="ai-radar-h2">完整做法、注意事項與 Prompt</h2>
-<p class="ai-radar-para">公開頁只看得到標題與摘要。訂閱後在 CubeLV 打開「AI 實戰情報站」，就能看到每一則案例的：</p>
+<p class="ai-radar-para">在 CubeLV 打開「{SITE_NAME}」就能免費看每一則案例的完整內容：做了什麼、結果如何、要注意什麼，還有可複製的 Prompt。</p>
 <ul class="ai-radar-locked-list">
 <li><strong>做了什麼</strong>：完整的操作過程與工具設定</li>
 <li><strong>結果如何</strong>：真的跑出什麼成果、花了多少時間或錢</li>
 <li><strong>要注意什麼</strong>：踩過的坑與限制</li>
 <li><strong>可複製的 Prompt</strong>：繁體中文版＋英文原文</li>
 </ul>
-<a class="ai-radar-btn ai-radar-btn-primary ai-radar-btn-lg" href="{CUBE_URL}" target="_blank" rel="noopener noreferrer">每月 8 點訂閱，解鎖全文</a>
-<p class="ai-radar-locked-note">已經訂閱了？到 CubeLV 市集訂閱「{SITE_NAME}」，在 App 裡打開就會自動解鎖。</p>
+<a class="ai-radar-btn ai-radar-btn-primary ai-radar-btn-lg" href="{CUBE_URL}" target="_blank" rel="noopener noreferrer">到 CubeLV 免費打開</a>
 </div>
 {related_html}
 <footer class="ai-radar-foot">想收到最新的 AI 教學與情報？<a href="{rel}subscribe.html">訂閱每日精選</a></footer>
@@ -392,7 +449,7 @@ def build():
     # ---- 分類頁 ----
     for k, l, e, b, c1, c2, mk in CATEGORIES:
         items = [a for a in articles_sorted if a.get('category') == k]
-        grid = ''.join(card_html(a, '../') for a in items) if items else '<div class="ai-radar-empty"><div class="ai-radar-empty-title">這個分類還沒有案例</div><p>每天早上 6 點會自動補上新的。</p></div>'
+        grid = ''.join(card_html(a, '../') for a in items) if items else '<div class="ai-radar-empty"><div class="ai-radar-empty-title">這個分類還沒有案例</div><p>每日更新會自動補上新的。</p></div>'
         main = f'''
 <div class="ai-radar-main-inner">
 <header class="ai-radar-cathero" style="background:linear-gradient(135deg, {c1}, {c2})">
@@ -403,7 +460,7 @@ def build():
 </header>
 <div class="ai-radar-result-line">共 {len(items)} 則案例</div>
 <div class="ai-radar-grid">{grid}</div>
-<footer class="ai-radar-foot">資料整理自公開分享的 AI Agent 案例。每天早上 6 點自動更新。</footer>
+<footer class="ai-radar-foot">資料整理自公開分享的 AI Agent 案例。每日自動更新。</footer>
 </div>'''
         write(f'category/{k}.html', page(f'{l}｜{SITE_NAME}', f'{b}：別人真的跑過的 AI Agent 實戰案例整理。', '../', main, f'category/{k}', articles))
 
@@ -423,7 +480,7 @@ def build():
 </header>
 <div class="ai-radar-result-line">共 {len(items)} 則案例</div>
 <div class="ai-radar-grid">{grid}</div>
-<footer class="ai-radar-foot">資料整理自公開分享的 AI Agent 案例。每天早上 6 點自動更新。</footer>
+<footer class="ai-radar-foot">資料整理自公開分享的 AI Agent 案例。每日自動更新。</footer>
 </div>'''
         write(f'agent/{k}.html', page(f'{label}｜{SITE_NAME}', f'用 {label} 做出來的 AI Agent 實戰案例整理。', '../', main, f'agent/{k}', articles))
 
@@ -442,7 +499,7 @@ def build():
 <div class="ai-radar-daily-kicker"><span class="ai-radar-daily-num">{i + 1:02d}</span><span>{esc(c["label"])}</span><span class="ai-radar-dot">·</span><span>{esc(agent_label(a.get("agent")))}</span><span class="ai-radar-dot">·</span><span>{esc(fmt_date(a.get("date", "")))}</span></div>
 <a class="ai-radar-daily-title" href="article/{a["slug"]}.html">{esc(a["title"])}</a>
 <p class="ai-radar-daily-summary">{esc(a.get("summary", ""))}</p>
-<a class="ai-radar-daily-more" href="article/{a["slug"]}.html">看摘要（完整做法限訂閱）→</a>
+<a class="ai-radar-daily-more" href="article/{a["slug"]}.html">看完整做法 →</a>
 </div>
 </div>''')
     archive = ''
@@ -461,7 +518,7 @@ def build():
 <h2 class="ai-radar-issue-title">{esc(digest.get("title", ""))}</h2>
 <p class="ai-radar-issue-intro">{esc(digest.get("intro", ""))}</p>
 </div>
-<div class="ai-radar-daily-locked"><span>公開頁只看得到標題與摘要。</span><a class="ai-radar-btn ai-radar-btn-primary ai-radar-btn-sm" href="{CUBE_URL}" target="_blank" rel="noopener noreferrer">每月 8 點訂閱看全文</a></div>
+<div class="ai-radar-daily-locked"><span>完整做法在 CubeLV 免費看。</span><a class="ai-radar-btn ai-radar-btn-primary ai-radar-btn-sm" href="{CUBE_URL}" target="_blank" rel="noopener noreferrer">到 CubeLV 免費打開</a></div>
 <div class="ai-radar-daily-list">{''.join(rows)}</div>'''
         daily_embed = (
             '<script id="digest-data" type="application/json">'
@@ -474,47 +531,42 @@ def build():
             + '</script>'
         )
     else:
-        issue_html = '<div class="ai-radar-empty"><div class="ai-radar-empty-title">今天還沒有新的精選</div><p>每天早上 6 點更新，先去看看全部的案例吧。</p></div>'
+        issue_html = '<div class="ai-radar-empty"><div class="ai-radar-empty-title">今天還沒有新的精選</div><p>每日更新，先去看看全部的案例吧。</p></div>'
         daily_embed = ''
     daily_main = f'''
 <div class="ai-radar-main-inner">
 <header class="ai-radar-page-head">
 <div class="ai-radar-section-kicker">DAILY PICKS</div>
 <h1 class="ai-radar-h1">每日精選</h1>
-<p class="ai-radar-lead">每天早上 6 點更新：從最新整理的案例裡挑出今天最值得看的幾則。每天花五分鐘看這一頁，就掌握最新的 AI 實戰做法。</p>
+<p class="ai-radar-lead">每日進步 1%：從最新整理的案例裡挑出今天最值得看的幾則。每天花五分鐘看這一頁，就掌握最新的 AI 實戰做法。</p>
 </header>
 {issue_html}
 {archive}
 <footer class="ai-radar-foot">想每天收到這份精選？<a href="subscribe.html">到訂閱頁看看</a></footer>
 </div>'''
-    write('daily.html', page(f'每日精選｜{SITE_NAME}', '每天早上 6 點更新：今天最值得看的 AI Agent 實戰案例。', '', daily_main, 'daily', articles, embed=daily_embed))
+    write('daily.html', page(f'每日精選｜{SITE_NAME}', '每日更新：今天最值得看的 AI Agent 實戰案例。', '', daily_main, 'daily', articles, embed=daily_embed))
 
-    # ---- 訂閱頁 ----
+    # ---- 免費訂閱電子報 ----
     sub_main = f'''
 <div class="ai-radar-main-inner">
 <header class="ai-radar-page-head">
-<div class="ai-radar-section-kicker">SUBSCRIPTION</div>
-<h1 class="ai-radar-h1">訂閱方案</h1>
-<p class="ai-radar-lead">公開頁看得到標題與摘要；訂閱後看得到每一則案例的完整做法、結果、注意事項與可複製的 Prompt 範本。</p>
+<div class="ai-radar-section-kicker">FREE NEWSLETTER</div>
+<h1 class="ai-radar-h1">免費訂閱電子報</h1>
+<p class="ai-radar-lead">{SLOGAN}：全站免費，每一則案例的完整做法、結果、注意事項與可複製的 Prompt 都看得到。留下 Email，每日精選整理好就寄給你。</p>
 </header>
 <div class="ai-radar-plans">
-<div class="ai-radar-plan">
-<div class="ai-radar-plan-name">免費瀏覽</div>
-<div class="ai-radar-plan-price">0 點</div>
-<ul class="ai-radar-plan-list"><li>每則案例的標題與摘要</li><li>每日精選的標題與摘要</li><li>分類、工具標籤與原文來源</li></ul>
-</div>
 <div class="ai-radar-plan ai-radar-plan-featured">
-<div class="ai-radar-plan-badge">推薦</div>
-<div class="ai-radar-plan-name">完整訂閱</div>
-<div class="ai-radar-plan-price">8 點<span class="ai-radar-plan-per">／月</span></div>
-<ul class="ai-radar-plan-list"><li>全部案例的完整內容：做了什麼、結果如何、要注意什麼</li><li>每一則的可複製 Prompt（繁體中文＋英文原文）</li><li>每天 6 點更新的每日精選，在 App 裡打開就能讀全文</li><li>不定期新增的分類與工具案例，一律解鎖</li></ul>
-<a class="ai-radar-btn ai-radar-btn-primary ai-radar-btn-lg" href="{CUBE_URL}" target="_blank" rel="noopener noreferrer">到 CubeLV 市集訂閱</a>
-<p class="ai-radar-plan-note">在 CubeLV 市集搜尋「{SITE_NAME}」，選每月訂閱即可。</p>
+<div class="ai-radar-plan-badge">免費</div>
+<div class="ai-radar-plan-name">每日精選電子報</div>
+<div class="ai-radar-plan-price">0 點</div>
+<ul class="ai-radar-plan-list"><li>每日精選：每天挑出最值得看的幾則實戰案例</li><li>新案例上線通知：MUSE、Claude Code 等工具的最新玩法</li><li>每一則都附可複製的 Prompt 範本</li><li>隨時可以退訂，不會寄廣告</li></ul>
+<a class="ai-radar-btn ai-radar-btn-primary ai-radar-btn-lg" href="{CUBE_URL}" target="_blank" rel="noopener noreferrer">到 CubeLV 免費訂閱電子報</a>
+<p class="ai-radar-plan-note">在 CubeLV 打開「{SITE_NAME}」的免費訂閱頁，留下 Email 就完成。</p>
 </div>
 </div>
-<footer class="ai-radar-foot">資料整理自公開分享的 AI Agent 案例，每篇都附原文連結。每天早上 6 點自動更新。</footer>
+<footer class="ai-radar-foot">資料整理自公開分享的 AI Agent 案例，每篇都附原文連結。每日自動更新。</footer>
 </div>'''
-    write('subscribe.html', page(f'訂閱方案｜{SITE_NAME}', '每月 8 點訂閱，解鎖每一則 AI 實戰案例的完整做法、注意事項與可複製的 Prompt。', '', sub_main, 'subscribe', articles))
+    write('subscribe.html', page(f'免費訂閱電子報｜{SITE_NAME}', '免費訂閱 AI 實戰情報站電子報：每日精選當天最值得看的 AI 實戰案例與可複製的 Prompt。', '', sub_main, 'subscribe', articles))
 
     # ---- feed.xml ----
     items_xml = []

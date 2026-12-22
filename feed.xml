@@ -5,6 +5,86 @@
   <description>每天更新、別人真的跑過的 AI Agent 實戰案例（繁體中文）</description>
   <language>zh-Hant</language>
   <item>
+    <title>Threads 神人把 Claude Code 變成 Reel 製作機：一句話從寫稿到成片</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/claude-code-reel-kit-one-line-video.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/claude-code-reel-kit-one-line-video.html</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <category>內容與創作</category>
+    <description>Threads 上 @jasonxtsai 分享 Claude Code reel-kit 工具包：在 Claude Code 裡放一個資料夾，打一句話「做一支 reel，教新手用 AI 一天寫完一週的貼文」，它自己寫稿、錄旁白、做出每一幕動畫，最後輸出成影片。</description>
+  </item>
+  <item>
+    <title>前 Claude Code 工程師的五步法：先寫規格、讓 AI 問你、做可點 HTML 原型</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/ex-claude-code-engineer-five-step-spec-html-prototype.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/ex-claude-code-engineer-five-step-spec-html-prototype.html</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <category>軟體與開發</category>
+    <description>Threads 上 @isaac.startup 分享前 Claude Code 工程師 Thariq 的做法：接手大專案先寫詳細需求規格，讓模型反問你釐清需求，再做可互動的 HTML 原型邊點邊改，最後才讓 AI 動工。這個技巧靠近 100 萬人看過。</description>
+  </item>
+  <item>
+    <title>Muse 新手上路：邀請碼 48 小時內換 10 億符元、Spaces 與 Skills 是什麼</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/muse-newbie-guide-invite-token-skills-spaces.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/muse-newbie-guide-invite-token-skills-spaces.html</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+    <category>軟體與開發</category>
+    <description>Muse 台灣開放後新手最常踩的雷是載錯 App 與錯過 48 小時邀請碼。整理邀請碼規則、免費額度、Spaces 收藏整理與內建 Skills，還有商店裡兩個藍色 M 的坑。</description>
+  </item>
+  <item>
+    <title>Muse 靈魂設定：先關掉 6 個隱私開關，再把它調成不廢話的台灣助理</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/muse-soul-setup-turn-meta-muse-into-a-taiwan-assistant.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/muse-soul-setup-turn-meta-muse-into-a-taiwan-assistant.html</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    <category>軟體與開發</category>
+    <description>Meta Muse 12 月 10 日在台灣開放後，Threads 上最多人問的就是「為什麼我的 Muse 用起來很亂」。先把模型訓練、權限這些開關關好，再用一段 Soul 人格卡把說話方式、回覆格式與對外動作的核准規則固定下來。</description>
+  </item>
+  <item>
+    <title>讓 Muse 每天海巡 Threads：改了五輪才好用，附 4 段可複製指令</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/muse-patrol-threads-five-rounds-4-prompts.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/muse-patrol-threads-five-rounds-4-prompts.html</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    <category>業務、行銷與客服</category>
+    <description>作者把 Threads 經營最花時間的事交給 Meta Muse：每天找值得回的熱門貼文、照自己的真實經驗擬回覆草稿，人審後才送出。前五輪踩到挑到 0 讚小帳、草稿全部同一個模板、編造經驗，最後整理出「只能用清單裡的經驗」的寫法與 4 段指令。</description>
+  </item>
+  <item>
+    <title>Muse 沒效果不是它笨：目標、範例、限制、檢查點四個講清楚</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/muse-prompt-formula-goal-example-limit-checkpoint.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/muse-prompt-formula-goal-example-limit-checkpoint.html</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    <category>工作與營運</category>
+    <description>Threads 上一位使用者說，很多人用 Muse 覺得沒效果，「通常不是它笨，是你指令下錯了」。把目標、範例、限制、檢查點四個講完，它才知道怎麼做；最常犯的錯是只丟一句話就要它自己猜。</description>
+  </item>
+  <item>
+    <title>Muse 海巡工讀生：先看 100 篇再挑 3 篇，216 篇只推 3 篇</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/muse-threads-patrol-200-posts-human-review.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/muse-threads-patrol-200-posts-human-review.html</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    <category>業務、行銷與客服</category>
+    <description>外勞芭把「滑 Threads」外包給 Muse：要求先讀 100 篇以上再挑、只能用真實經驗、沒有適合的不用硬湊。一次回報看了 216 篇、只推薦 3 篇，每篇附連結、熱度、選文理由和寫好的草稿，本人只要審核送出。</description>
+  </item>
+  <item>
+    <title>Muse 晨間簡報：每天 8 點整理行事曆、未讀信與昨天沒做完的事</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/muse-morning-brief-calendar-email-tasks.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/muse-morning-brief-calendar-email-tasks.html</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    <category>工作與營運</category>
+    <description>Meta Muse 可以連 Gmail 與 Google 日曆，也能設排程。天地人的教學示範把「晨間簡報」做成每天早上 8 點的任務：今天行程、重要未讀信、昨天未完成進度，300 字內條列，只讀不寄信也不改行程。</description>
+  </item>
+  <item>
+    <title>Muse 盯降價：每週一、四晚上查商品台灣售價，降價才告訴你</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/muse-price-watch-scheduled-alerts.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/muse-price-watch-scheduled-alerts.html</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    <category>省錢與補助</category>
+    <description>同一個教學的另一招：把想買的東西列成清單，讓 Muse 排程每週一、四晚上 9 點查台灣售價，只回報有降價或低於目標價的品項，其他寫「無變動」。只查不買、不填付款資料。</description>
+  </item>
+  <item>
+    <title>IG 收藏一堆影片，一句指令讓 Muse 排成旅遊行程</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/muse-ig-saved-posts-to-travel-itinerary.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/muse-ig-saved-posts-to-travel-itinerary.html</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    <category>旅遊與訂位</category>
+    <description>收藏了一堆旅遊 reels 卻沒時間整理？Threads 上很多人把 IG 收藏交給 Meta Muse：把收藏的景點、餐廳影片整理成按天排好的行程，附移動時間與營業時間。還有人拿 Muse 訂餐廳、追演唱會門票。</description>
+  </item>
+  <item>
     <title>OpenClaw Agent 每週整理 Obsidian 筆記與 git diff，但別讓它跑腳本</title>
     <link>https://brook606700.github.io/ai-usecases-zh/article/generate-weekly-obsidian-vault-reports-from-clips-and-git-di.html</link>
     <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/generate-weekly-obsidian-vault-reports-from-clips-and-git-di.html</guid>
@@ -163,85 +243,5 @@
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
     <category>省錢與補助</category>
     <description>作者使用 Perplexity Pro 和 FinChat 進行股票研究，並使用代理商在科技 ETF 超過 40% 時每週重新平衡，並在觀察清單上觀察 RSI。</description>
-  </item>
-  <item>
-    <title>透過一個 MCP 處理收件匣和日曆工作</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/handle-inbox-and-calendar-work-through-one-mcp.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/handle-inbox-and-calendar-work-through-one-mcp.html</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    <category>工作與營運</category>
-    <description>Poster 透過單一 MCP 伺服器將 Claude Code 連接到他們的收件匣和日曆，因此它可以完成工作而不僅僅是起草。</description>
-  </item>
-  <item>
-    <title>讓 Claude.ai 透過 MCP 橋編輯本地程式碼庫</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/let-claude-ai-edit-a-local-codebase-via-mcp-bridge.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/let-claude-ai-edit-a-local-codebase-via-mcp-bridge.html</guid>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-    <category>軟體與開發</category>
-    <description>開發人員建立了一個零知識 MCP 橋，以便瀏覽器中的 Claude.ai 可以安全地編輯其本機程式碼庫，避免複製貼上工作流程開銷。</description>
-  </item>
-  <item>
-    <title>用聊天機器人＋MCP 草擬並排程社群貼文，但發布前要人看過</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/draft-and-schedule-client-social-posts-through-a-chatbot-wit.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/draft-and-schedule-client-social-posts-through-a-chatbot-wit.html</guid>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    <category>內容與創作</category>
-    <description>一位留言者分享：聊天機器人本身不能直接發文，要透過 MCP 接上排程工具，把文章等素材轉成一週各平台的草稿，人確認過日曆後再排程。</description>
-  </item>
-  <item>
-    <title>透過帶有 MCP 連接器的 Hermes 代理程式運行專案工作</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/run-project-work-through-hermes-agent-with-mcp-connectors.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/run-project-work-through-hermes-agent-with-mcp-connectors.html</guid>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    <category>軟體與開發</category>
-    <description>使用者在專用盒子上運行帶有 MCP 連接器的 Hermes 來進行專案工作，包括在 Blender 中對裁縫劑進行裝配和重量繪製，並在螢幕截圖上提供驗證結果的提示。</description>
-  </item>
-  <item>
-    <title>在 10 家零售商購買相機鏡頭的價格</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/price-shop-a-camera-lens-across-10-retailers.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/price-shop-a-camera-lens-across-10-retailers.html</guid>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    <category>購物與代辦</category>
-    <description>ChatGPT Agent 對 10 個零售商的索尼鏡頭進行了優惠券和運輸比較，在大約 12 分鐘內返回排名表；亞馬遜封鎖了它。</description>
-  </item>
-  <item>
-    <title>從優惠券網站收集有效的本地優惠券</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/collect-valid-local-coupons-from-a-coupon-site.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/collect-valid-local-coupons-from-a-coupon-site.html</guid>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    <category>購物與代辦</category>
-    <description>ChatGPT Agent 抓取了奧斯汀 Great Clips 的優惠券鏈接，跳過了過期和重複的優惠券，並返回了大約 50 張有效優惠券。</description>
-  </item>
-  <item>
-    <title>透過指導代理編輯啟動視頻</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/edit-launch-videos-by-directing-an-agent.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/edit-launch-videos-by-directing-an-agent.html</guid>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    <category>內容與創作</category>
-    <description>一位創始人讓 Claude 編輯了一段發布視頻，然後構建了一個 Mac 應用程序，用戶可以連接自己的代理，根據轉錄的鏡頭起草編輯內容，並留下註釋以供修改。</description>
-  </item>
-  <item>
-    <title>賣雙筒望遠鏡的電商，用 ChatGPT＋Claude 做出「合不合用」互動檢查器</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/build-an-interactive-product-fit-checker-for-an-e-commerce-s.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/build-an-interactive-product-fit-checker-for-an-e-commerce-s.html</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    <category>業務、行銷與客服</category>
-    <description>品牌老闆先請 ChatGPT 整理所有望遠鏡型號與尺寸，再請 Claude 做成 Shopify 上的互動檢查頁：客人輸入自己的尺寸，立刻知道哪一款合用。</description>
-  </item>
-  <item>
-    <title>分析去識別化的病人資料以發現照護差距</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/analyze-de-identified-patient-data-to-find-care-gaps.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/analyze-de-identified-patient-data-to-find-care-gaps.html</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    <category>生活家務</category>
-    <description>一名醫生將剔除 PHI 的人口健康電子表格上傳給 Claude，以查找品質改進成果以及 A1c 超過 9 的患者因預約或缺少實驗室而發生的情況。</description>
-  </item>
-  <item>
-    <title>透過 VPS 託管的 Codex 和 Hermes 橋從手機運行編碼代理</title>
-    <link>https://brook606700.github.io/ai-usecases-zh/article/run-coding-agents-from-a-phone-via-a-vps-hosted-codex-and-he.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/run-coding-agents-from-a-phone-via-a-vps-hosted-codex-and-he.html</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    <category>軟體與開發</category>
-    <description>一位開發人員描述了在 VPS 上運行 Codex headless，透過語音從 ChatGPT Android 應用程式驅動，並透過與 Hermes 的橋樑來執行個人任務。</description>
   </item>
 </channel></rss>

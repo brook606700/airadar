@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-每天早上 6 點（台北）自動抄公開案例網站：
+每日自動抄公開案例網站：
 1. 讀 https://agentusecases.ai/feed.xml 看有哪些新案例
 2. 新案例抓下來，解析標題、摘要、分類、工具、日期與原文連結
 3. 用 Google 翻譯把標題與摘要翻成繁體中文
