@@ -1,0 +1,12 @@
+{
+ "issueDate": "2026-12-07",
+ "title": "每日精選：把 AI Agent 放進工作與生活的 4 個實戰",
+ "intro": "今天的精選從財務清理、部落格健檢、購物比價到客服自動化：每一則都是別人真的跑過的案例，附完整做法與可以直接複製的 Prompt。",
+ "slugs": [
+  "generate-weekly-obsidian-vault-reports-from-clips-and-git-di",
+  "audit-a-whole-blog-for-stale-links-and-sloppy-writing",
+  "watch-jd-and-taobao-for-a-discounted-iphone-price",
+  "handle-website-customer-support-conversations-with-an-ai-age"
+ ],
+ "updatedAt": 1797939938343
+}

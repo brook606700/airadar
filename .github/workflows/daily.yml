@@ -1,0 +1,34 @@
+name: 每天早上 6 點自動更新 AI 實戰情報站
+
+on:
+  schedule:
+    # UTC 22:00 = 台北時間每天早上 6:00
+    - cron: '0 22 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: 抓取公開案例、翻成繁體中文、更新每日精選
+        run: python3 scripts/update_from_source.py
+      - name: 重新產生網站
+        run: python3 scripts/build_site.py
+      - name: 提交變更
+        run: |
+          git config user.name "ai-radar-bot"
+          git config user.email "ai-radar-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "沒有新內容"
+          else
+            git commit -m "每日更新：$(date -u -d '+8 hours' '+%Y-%m-%d')"
+            git push
+          fi

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>分析去識別化的病人資料以發現照護差距｜AI 實戰情報站</title>
+<meta name="description" content="一名醫生將剔除 PHI 的人口健康電子表格上傳給 Claude，以查找品質改進成果以及 A1c 超過 9 的患者因預約或缺少實驗室而發生的情況。">
+<meta property="og:title" content="分析去識別化的病人資料以發現照護差距｜AI 實戰情報站">
+<meta property="og:description" content="一名醫生將剔除 PHI 的人口健康電子表格上傳給 Claude，以查找品質改進成果以及 A1c 超過 9 的患者因預約或缺少實驗室而發生的情況。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI 實戰情報站">
+<link rel="alternate" type="application/rss+xml" title="AI 實戰情報站" href="../feed.xml">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="canonical" href="https://brook606700.github.io/ai-usecases-zh/article/analyze-de-identified-patient-data-to-find-care-gaps.html">
+<meta property="og:image" content="https://brook606700.github.io/ai-usecases-zh/covers/analyze-de-identified-patient-data-to-find-care-gaps.svg">
+</head>
+<body>
+<div class="ai-radar-root">
+<div class="ai-radar-static-scroll">
+<div class="ai-radar-shell">
+<aside class="ai-radar-sidebar">
+<a class="ai-radar-brand" href="../index.html"><span class="ai-radar-logo">AI</span><span class="ai-radar-brand-text"><span class="ai-radar-brand-name">AI 實戰情報站</span><span class="ai-radar-brand-sub">每日精選 · 繁體中文</span></span></a>
+<p class="ai-radar-tagline">每天整理最新、別人真的跑過的 AI Agent 實戰案例</p>
+<div class="ai-radar-cta"><div class="ai-radar-cta-title">解鎖完整實戰</div><p class="ai-radar-cta-text">訂閱後看得到每則案例的做法、結果、注意事項與可複製的 Prompt。</p><a class="ai-radar-btn ai-radar-btn-primary" href="../subscribe.html">每月 8 點訂閱</a></div>
+<nav class="ai-radar-nav" aria-label="主要導覽"><a class="ai-radar-nav-item" href="../index.html">全部案例</a><a class="ai-radar-nav-item" href="../daily.html">每日精選</a><a class="ai-radar-nav-item" href="../subscribe.html">訂閱方案</a></nav>
+<div class="ai-radar-side-section"><div class="ai-radar-side-title">分類</div>
+<a class="ai-radar-side-link" href="../category/money.html"><span>省錢與補助</span><span class="ai-radar-count">3</span></a>
+<a class="ai-radar-side-link is-active" href="../category/life.html"><span>生活家務</span><span class="ai-radar-count">5</span></a>
+<a class="ai-radar-side-link" href="../category/shopping.html"><span>購物與代辦</span><span class="ai-radar-count">6</span></a>
+<a class="ai-radar-side-link" href="../category/travel.html"><span>旅遊與訂位</span><span class="ai-radar-count">7</span></a>
+<a class="ai-radar-side-link" href="../category/operations.html"><span>工作與營運</span><span class="ai-radar-count">20</span></a>
+<a class="ai-radar-side-link" href="../category/growth.html"><span>業務、行銷與客服</span><span class="ai-radar-count">7</span></a>
+<a class="ai-radar-side-link" href="../category/research.html"><span>研究與知識</span><span class="ai-radar-count">4</span></a>
+<a class="ai-radar-side-link" href="../category/creative.html"><span>內容與創作</span><span class="ai-radar-count">6</span></a>
+<a class="ai-radar-side-link" href="../category/software.html"><span>軟體與開發</span><span class="ai-radar-count">9</span></a>
+<a class="ai-radar-side-link" href="../category/games.html"><span>遊戲與模擬</span><span class="ai-radar-count">7</span></a>
+<a class="ai-radar-side-link" href="../category/science.html"><span>安全、科學與硬體</span><span class="ai-radar-count">7</span></a>
+</div>
+<div class="ai-radar-side-section"><div class="ai-radar-side-title">常用工具</div>
+<a class="ai-radar-side-link" href="../agent/other.html"><span>其他自訂 Agent</span><span class="ai-radar-count">18</span></a>
+<a class="ai-radar-side-link" href="../agent/codex.html"><span>Codex</span><span class="ai-radar-count">9</span></a>
+<a class="ai-radar-side-link" href="../agent/grok-bot.html"><span>Grok Bot</span><span class="ai-radar-count">7</span></a>
+<a class="ai-radar-side-link" href="../agent/claude.html"><span>Claude</span><span class="ai-radar-count">7</span></a>
+<a class="ai-radar-side-link" href="../agent/chatgpt-agent.html"><span>ChatGPT Agent</span><span class="ai-radar-count">6</span></a>
+<a class="ai-radar-side-link" href="../agent/n8n.html"><span>n8n</span><span class="ai-radar-count">5</span></a>
+<a class="ai-radar-side-link" href="../agent/openclaw.html"><span>OpenClaw</span><span class="ai-radar-count">4</span></a>
+<a class="ai-radar-side-link" href="../agent/chatgpt.html"><span>ChatGPT</span><span class="ai-radar-count">4</span></a>
+<a class="ai-radar-side-link" href="../agent/claude-code.html"><span>Claude Code</span><span class="ai-radar-count">4</span></a>
+<a class="ai-radar-side-link" href="../agent/perplexity-comet.html"><span>Perplexity Comet</span><span class="ai-radar-count">4</span></a>
+<a class="ai-radar-side-link" href="../agent/make.html"><span>Make</span><span class="ai-radar-count">3</span></a>
+<a class="ai-radar-side-link" href="../agent/meta-muse.html"><span>Meta Muse</span><span class="ai-radar-count">2</span></a>
+</div>
+<div class="ai-radar-side-foot">每天早上 6 點自動更新 · 最近更新 12 月 7 日<br><button class="ai-radar-topbar-btn" data-ar-theme-toggle style="margin-top:6px">深色模式</button></div>
+</aside>
+<main class="ai-radar-main">
+<div class="ai-radar-mobilebar"><a class="ai-radar-mobilebrand" href="../index.html">AI 實戰情報站</a><div class="ai-radar-mobilelinks"><a class="ai-radar-mobilelink" href="../daily.html">每日精選</a><a class="ai-radar-mobilelink" href="../subscribe.html">訂閱</a></div></div>
+
+<div class="ai-radar-main-inner ai-radar-article">
+<div class="ai-radar-article-top"><a class="ai-radar-back" href="../index.html">← 回全部案例</a></div>
+<div class="ai-radar-article-meta"><a class="ai-radar-tag-link" href="../category/life.html">生活家務</a><a class="ai-radar-tag-link" href="../agent/claude.html">Claude</a><span class="ai-radar-dot">·</span><span>12 月 1 日</span><span class="ai-radar-dot">·</span><span>整理自 Reddit</span></div>
+<h1 class="ai-radar-h1 ai-radar-article-title">分析去識別化的病人資料以發現照護差距</h1>
+<p class="ai-radar-article-lead">一名醫生將剔除 PHI 的人口健康電子表格上傳給 Claude，以查找品質改進成果以及 A1c 超過 9 的患者因預約或缺少實驗室而發生的情況。</p>
+<div class="ai-radar-cover ai-radar-cover-lg" style="background:linear-gradient(135deg, #C2572B, #8A3A1A)"><span class="ai-radar-cover-mark" aria-hidden="true">L</span><div class="ai-radar-cover-top"><span class="ai-radar-cover-cat">LIFE</span><span class="ai-radar-cover-agent">Claude</span></div><div class="ai-radar-cover-title">分析去識別化的病人資料以發現照護差距</div></div>
+<div class="ai-radar-locked">
+<div class="ai-radar-locked-badge">訂閱會員限定</div>
+<h2 class="ai-radar-h2">完整做法、注意事項與 Prompt</h2>
+<p class="ai-radar-para">公開頁只看得到標題與摘要。訂閱後在 CubeLV 打開「AI 實戰情報站」，就能看到每一則案例的：</p>
+<ul class="ai-radar-locked-list">
+<li><strong>做了什麼</strong>：完整的操作過程與工具設定</li>
+<li><strong>結果如何</strong>：真的跑出什麼成果、花了多少時間或錢</li>
+<li><strong>要注意什麼</strong>：踩過的坑與限制</li>
+<li><strong>可複製的 Prompt</strong>：繁體中文版＋英文原文</li>
+</ul>
+<a class="ai-radar-btn ai-radar-btn-primary ai-radar-btn-lg" href="https://cubelv.com/p/airadar" target="_blank" rel="noopener noreferrer">每月 8 點訂閱，解鎖全文</a>
+<p class="ai-radar-locked-note">已經訂閱了？到 CubeLV 市集訂閱「AI 實戰情報站」，在 App 裡打開就會自動解鎖。</p>
+</div>
+<section class="ai-radar-related"><div class="ai-radar-section-kicker">MORE LIKE THIS</div><h2 class="ai-radar-h2">相關案例</h2><div class="ai-radar-grid ai-radar-grid-related"><a class="ai-radar-card" href="../article/uninstall-creative-cloud-apps-with-an-agent-s-help.html"><div class="ai-radar-cover" style="background:linear-gradient(135deg, #C2572B, #8A3A1A)"><span class="ai-radar-cover-mark" aria-hidden="true">L</span><div class="ai-radar-cover-top"><span class="ai-radar-cover-cat">LIFE</span><span class="ai-radar-cover-agent">其他自訂 Agent</span></div><div class="ai-radar-cover-title">用 AI Agent 把 Adobe Creative Cloud 全家桶清乾淨</div></div><div class="ai-radar-card-body"><p class="ai-radar-card-summary">一位作者用 AI agent 幫他把電腦上多套 Adobe Creative Cloud 應用程式移除；他說工作早就搬到 Figma，退訂省下的錢應該比 LLM token 花費還多。</p><div class="ai-radar-card-meta"><span>其他自訂 Agent</span><span class="ai-radar-dot">·</span><span>12 月 7 日</span></div></div></a><a class="ai-radar-card" href="../article/build-a-free-browser-music-studio-for-composition-students.html"><div class="ai-radar-cover" style="background:linear-gradient(135deg, #C63F7E, #8C2957)"><span class="ai-radar-cover-mark" aria-hidden="true">C</span><div class="ai-radar-cover-top"><span class="ai-radar-cover-cat">CREATIVE</span><span class="ai-radar-cover-agent">Claude</span></div><div class="ai-radar-cover-title">零程式背景的高中音樂老師，用 Claude 做出瀏覽器作曲工作室</div></div><div class="ai-radar-card-body"><p class="ai-radar-card-summary">一位作曲者兼高中音樂老師不會寫程式，靠 Claude 做出 GroovyBeets：打開瀏覽器就能作曲，有鼓機序列、五線譜、匯出 MIDI／WAV，Chromebook 上也能跑。</p><div class="ai-radar-card-meta"><span>Claude</span><span class="ai-radar-dot">·</span><span>12 月 6 日</span></div></div></a><a class="ai-radar-card" href="../article/run-business-finances-and-renewals-through-claude-via-mcp.html"><div class="ai-radar-cover" style="background:linear-gradient(135deg, #1F8A5B, #145F3E)"><span class="ai-radar-cover-mark" aria-hidden="true">M</span><div class="ai-radar-cover-top"><span class="ai-radar-cover-cat">MONEY</span><span class="ai-radar-cover-agent">Claude</span></div><div class="ai-radar-cover-title">透過 Claude 透過 MCP 管理企業財務和續訂</div></div><div class="ai-radar-card-body"><p class="ai-radar-card-summary">一位企業主讓 Claude 透過 MCP 連接來處理財務業務，包括消費上限卡的續訂，並發現簿記是一個積極的驚喜。</p><div class="ai-radar-card-meta"><span>Claude</span><span class="ai-radar-dot">·</span><span>12 月 5 日</span></div></div></a><a class="ai-radar-card" href="../article/file-a-small-claims-lawsuit-with-an-ai-agent.html"><div class="ai-radar-cover" style="background:linear-gradient(135deg, #C2572B, #8A3A1A)"><span class="ai-radar-cover-mark" aria-hidden="true">L</span><div class="ai-radar-cover-top"><span class="ai-radar-cover-cat">LIFE</span><span class="ai-radar-cover-agent">Meta Muse</span></div><div class="ai-radar-cover-title">向人工智慧代理提起小額索賠訴訟</div></div><div class="ai-radar-card-body"><p class="ai-radar-card-summary">一名用戶要求 Muse 代理人提起小額索賠訴訟，兩天後棕櫚灘縣書記官發出傳票；該報告未經證實。</p><div class="ai-radar-card-meta"><span>Meta Muse</span><span class="ai-radar-dot">·</span><span>12 月 5 日</span></div></div></a></div></section>
+<footer class="ai-radar-foot">想收到最新的 AI 教學與情報？<a href="../subscribe.html">訂閱每日精選</a></footer>
+</div>
+</main>
+</div>
+</div>
+</div>
+<script src="../assets/app.js"></script>
+
+</body>
+</html>

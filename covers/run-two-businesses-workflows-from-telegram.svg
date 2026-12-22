@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="用一個 Telegram 聊天室跑兩家公司的 8 個工作流程，改版後月費回到 25 美元">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#3E5BC4"/>
+<stop offset="1" stop-color="#2A3F8C"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<text x="1010" y="650" font-family="ui-monospace, Menlo, monospace" font-size="470" font-weight="800" fill="#FFFFFF" fill-opacity="0.14">O</text>
+<text x="72" y="110" font-family="ui-monospace, Menlo, monospace" font-size="26" font-weight="700" letter-spacing="4" fill="#FFFFFF" fill-opacity="0.92">OPERATIONS</text>
+<rect x="948" y="76" width="180" height="46" rx="23" fill="#FFFFFF" fill-opacity="0.16" stroke="#FFFFFF" stroke-opacity="0.25"/>
+<text x="1038" y="107" text-anchor="middle" font-family="system-ui, 'PingFang TC', 'Noto Sans TC', sans-serif" font-size="24" font-weight="600" fill="#FFFFFF">OpenClaw</text>
+<text font-family="'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif" font-size="52" font-weight="800" fill="#FFFFFF"><tspan x="72" y="318">用一個 Telegram 聊天室跑兩家公司</tspan><tspan x="72" dy="68">的 8 個工作流程，改版後月費回到 2</tspan><tspan x="72" dy="68">5 美元</tspan></text>
+<text x="72" y="574" font-family="system-ui, 'PingFang TC', sans-serif" font-size="26" fill="#FFFFFF" fill-opacity="0.85">AI 實戰情報站 · 每天更新的 AI Agent 實戰案例</text>
+</svg>

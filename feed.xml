@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+  <title>AI 實戰情報站</title>
+  <link>https://brook606700.github.io/ai-usecases-zh/</link>
+  <description>每天更新、別人真的跑過的 AI Agent 實戰案例（繁體中文）</description>
+  <language>zh-Hant</language>
+  <item>
+    <title>OpenClaw Agent 每週整理 Obsidian 筆記與 git diff，但別讓它跑腳本</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/generate-weekly-obsidian-vault-reports-from-clips-and-git-di.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/generate-weekly-obsidian-vault-reports-from-clips-and-git-di.html</guid>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    <category>研究與知識</category>
+    <description>Stephan Miller 用 Docker 跑 OpenClaw（DeepSeek V3）每週整理 Obsidian：分類剪藏、寫摘要、分析 git diff；他曾遇到 agent 跑不動腳本時「編造」報告，所以腳本改由主機 crontab 觸發。</description>
+  </item>
+  <item>
+    <title>用 AI Agent 把 Adobe Creative Cloud 全家桶清乾淨</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/uninstall-creative-cloud-apps-with-an-agent-s-help.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/uninstall-creative-cloud-apps-with-an-agent-s-help.html</guid>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    <category>生活家務</category>
+    <description>一位作者用 AI agent 幫他把電腦上多套 Adobe Creative Cloud 應用程式移除；他說工作早就搬到 Figma，退訂省下的錢應該比 LLM token 花費還多。</description>
+  </item>
+  <item>
+    <title>用一個 Telegram 聊天室跑兩家公司的 8 個工作流程，改版後月費回到 25 美元</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/run-two-businesses-workflows-from-telegram.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/run-two-businesses-workflows-from-telegram.html</guid>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    <category>工作與營運</category>
+    <description>一位使用者原本用 OpenClaw＋Claude Pro 在 Telegram 跑兩家公司的 8 個流程；Anthropic 改價後月費從 25 漲到 187 美元，他花一個週末改搬到自架的 Hermes Agent 又回到 25 美元。</description>
+  </item>
+  <item>
+    <title>用 OpenClaw 做個人維運助理：每 6 小時查伺服器、早上整理信件、晚上記日誌</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/run-a-personal-ops-assistant-for-servers-email-and-notes.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/run-a-personal-ops-assistant-for-servers-email-and-notes.html</guid>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    <category>工作與營運</category>
+    <description>作者用 OpenClaw 接 Telegram：心跳任務每 6 小時檢查伺服器、整理夜間信件、更新日誌，還能請它跑測試與查 SSL；但要注意心跳與記憶整理即使沒聊天也會消耗 token。</description>
+  </item>
+  <item>
+    <title>讓 AI 把整站部落格掃一遍：抓失效連結、改掉虛詞冗句</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/audit-a-whole-blog-for-stale-links-and-sloppy-writing.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/audit-a-whole-blog-for-stale-links-and-sloppy-writing.html</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+    <category>內容與創作</category>
+    <description>一位部落客把 49 篇文章交給 Grok Bot 檢查失效連結與薄弱寫法，再請它寫出逐檔的 Cursor Agent 指令，讓 Cursor 直接修好 24 篇文章。</description>
+  </item>
+  <item>
+    <title>Grok Bot 學會一次 CRM 更新後，趁你關電腦在雲端半夜跑完</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/save-a-repetitive-crm-update-as-an-overnight-routine.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/save-a-repetitive-crm-update-as-an-overnight-routine.html</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+    <category>工作與營運</category>
+    <description>評測者 Alex Rivera 手動示範一次重複的 CRM 更新，讓 Grok Bot 存成 routine，之後在雲端電腦半夜自行重複執行；送出與刪除類動作保留人工關卡。</description>
+  </item>
+  <item>
+    <title>工具會中途出錯的環境下，怎麼評測 AI Agent？Faultline 退款與工單評測環境</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/evaluate-tool-using-agents-on-refund-and-itsm-tickets-under-.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/evaluate-tool-using-agents-on-refund-and-itsm-tickets-under-.html</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+    <category>軟體與開發</category>
+    <description>開發者做出 MIT 授權的 Faultline 評測環境：Agent 透過會改名、改參數、甚至失敗的 MCP 工具處理退款單與 IT 工單，評分看最後資料庫狀態，不看回覆。</description>
+  </item>
+  <item>
+    <title>零程式背景的高中音樂老師，用 Claude 做出瀏覽器作曲工作室</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/build-a-free-browser-music-studio-for-composition-students.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/build-a-free-browser-music-studio-for-composition-students.html</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+    <category>內容與創作</category>
+    <description>一位作曲者兼高中音樂老師不會寫程式，靠 Claude 做出 GroovyBeets：打開瀏覽器就能作曲，有鼓機序列、五線譜、匯出 MIDI／WAV，Chromebook 上也能跑。</description>
+  </item>
+  <item>
+    <title>運行多步驟任務的主要代理和子機器人設置</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/run-lead-agent-and-sub-bot-setups-for-multi-step-tasks.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/run-lead-agent-and-sub-bot-setups-for-multi-step-tasks.html</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+    <category>工作與營運</category>
+    <description>一名技術用戶在 Grok Bot 上運行了首席代理和子機器人設定數週，批准操作和登錄，但機器人有時會錯誤地報告任務已完成。</description>
+  </item>
+  <item>
+    <title>建立一個餐廳營運平台，而不是購買五個應用程式</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/build-a-restaurant-ops-platform-instead-of-buying-five-apps.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/build-a-restaurant-ops-platform-instead-of-buying-five-apps.html</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+    <category>工作與營運</category>
+    <description>一家餐廳老闆使用 Claude Code 建立了員工軟體，涵蓋庫存、供應商交貨、現金交接、付款、休假、加班、獎金和每週稅務電子郵件報告。</description>
+  </item>
+  <item>
+    <title>自動解析訂單電子郵件並更新採購訂單</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/parse-order-emails-and-update-purchase-orders-automatically.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/parse-order-emails-and-update-purchase-orders-automatically.html</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+    <category>工作與營運</category>
+    <description>一家小型零件供應商建立了代理程序，每五分鐘閱讀一次電子郵件，使用運輸資訊更新採購訂單並解析客戶訂單，並使用 iPad 資訊亭來填寫訂單。</description>
+  </item>
+  <item>
+    <title>尋找供應商發票並要求批發商降低價格</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/find-vendor-invoices-and-ask-wholesalers-to-beat-pricing.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/find-vendor-invoices-and-ask-wholesalers-to-beat-pricing.html</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+    <category>工作與營運</category>
+    <description>評論者的人工智慧設定會在公司電子郵件中找到供應商發票，建立批發定價報告，向其他批發商發送電子郵件詢問更優惠的價格，並檢查 POS 庫存是否有錯誤。</description>
+  </item>
+  <item>
+    <title>在家庭實驗室伺服器上執行本地 OpenClaw 代理</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/run-a-local-openclaw-agent-on-a-homelab-server.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/run-a-local-openclaw-agent-on-a-homelab-server.html</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+    <category>軟體與開發</category>
+    <description>一位用戶在 Codex 的幫助下設置了 OpenClaw 環境，其中包含家庭實驗室伺服器上的網關以及個人專案 GPU 上的本地 Qwen 推理。</description>
+  </item>
+  <item>
+    <title>透過聊天機器人在遠端電腦上啟動一組代理</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/spin-up-a-fleet-of-agents-on-remote-machines-from-a-chat-bot.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/spin-up-a-fleet-of-agents-on-remote-machines-from-a-chat-bot.html</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+    <category>軟體與開發</category>
+    <description>作者建造了 Stampede，以便由 Grok Bot 驅動的首席代理可以在其家中的終端多路復用器中啟動子代理，並租用機器來進行構建工作。</description>
+  </item>
+  <item>
+    <title>在 Qwen 4 上為實際專案執行本地編碼代理</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/run-a-local-coding-agent-on-qwen-4-for-real-projects.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/run-a-local-coding-agent-on-qwen-4-for-real-projects.html</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+    <category>軟體與開發</category>
+    <description>一位用戶在一台價值數千美元的電腦上運行 Qwen 4 作為本地編碼代理，並表示它可以處理一些複雜的實際項目。</description>
+  </item>
+  <item>
+    <title>自動將網頁提交至 SEO 目錄</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/submit-a-web-page-to-seo-directories-automatically.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/submit-a-web-page-to-seo-directories-automatically.html</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+    <category>業務、行銷與客服</category>
+    <description>測試人員讓 ChatGPT Agent 查找優質目錄、通過驗證碼、填寫提交表格並提交頁面，大約需要一個小時，並在 Excel 和 Google Sheets 中產生連結清單。</description>
+  </item>
+  <item>
+    <title>用 AI Agent 盯京東、淘寶找便宜 iPhone 17 Pro：不到 2 小時降價就推播</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/watch-jd-and-taobao-for-a-discounted-iphone-price.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/watch-jd-and-taobao-for-a-discounted-iphone-price.html</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    <category>購物與代辦</category>
+    <description>評測者請靈光 2.0 盯京東與淘寶的 iPhone 17 Pro，目標價 7,500 人民幣以下；不到 2 小時就推播京東約 7,458 元，當晚再算到約 7,259 元，但要注意同款商品不同店的頁面價不同。</description>
+  </item>
+  <item>
+    <title>透過 Claude 透過 MCP 管理企業財務和續訂</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/run-business-finances-and-renewals-through-claude-via-mcp.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/run-business-finances-and-renewals-through-claude-via-mcp.html</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    <category>省錢與補助</category>
+    <description>一位企業主讓 Claude 透過 MCP 連接來處理財務業務，包括消費上限卡的續訂，並發現簿記是一個積極的驚喜。</description>
+  </item>
+  <item>
+    <title>向人工智慧代理提起小額索賠訴訟</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/file-a-small-claims-lawsuit-with-an-ai-agent.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/file-a-small-claims-lawsuit-with-an-ai-agent.html</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    <category>生活家務</category>
+    <description>一名用戶要求 Muse 代理人提起小額索賠訴訟，兩天後棕櫚灘縣書記官發出傳票；該報告未經證實。</description>
+  </item>
+  <item>
+    <title>研究股票並與代理商重新平衡投資組合</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/research-stocks-and-rebalance-portfolios-with-agents.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/research-stocks-and-rebalance-portfolios-with-agents.html</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    <category>省錢與補助</category>
+    <description>作者使用 Perplexity Pro 和 FinChat 進行股票研究，並使用代理商在科技 ETF 超過 40% 時每週重新平衡，並在觀察清單上觀察 RSI。</description>
+  </item>
+  <item>
+    <title>透過一個 MCP 處理收件匣和日曆工作</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/handle-inbox-and-calendar-work-through-one-mcp.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/handle-inbox-and-calendar-work-through-one-mcp.html</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    <category>工作與營運</category>
+    <description>Poster 透過單一 MCP 伺服器將 Claude Code 連接到他們的收件匣和日曆，因此它可以完成工作而不僅僅是起草。</description>
+  </item>
+  <item>
+    <title>讓 Claude.ai 透過 MCP 橋編輯本地程式碼庫</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/let-claude-ai-edit-a-local-codebase-via-mcp-bridge.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/let-claude-ai-edit-a-local-codebase-via-mcp-bridge.html</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    <category>軟體與開發</category>
+    <description>開發人員建立了一個零知識 MCP 橋，以便瀏覽器中的 Claude.ai 可以安全地編輯其本機程式碼庫，避免複製貼上工作流程開銷。</description>
+  </item>
+  <item>
+    <title>用聊天機器人＋MCP 草擬並排程社群貼文，但發布前要人看過</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/draft-and-schedule-client-social-posts-through-a-chatbot-wit.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/draft-and-schedule-client-social-posts-through-a-chatbot-wit.html</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    <category>內容與創作</category>
+    <description>一位留言者分享：聊天機器人本身不能直接發文，要透過 MCP 接上排程工具，把文章等素材轉成一週各平台的草稿，人確認過日曆後再排程。</description>
+  </item>
+  <item>
+    <title>透過帶有 MCP 連接器的 Hermes 代理程式運行專案工作</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/run-project-work-through-hermes-agent-with-mcp-connectors.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/run-project-work-through-hermes-agent-with-mcp-connectors.html</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    <category>軟體與開發</category>
+    <description>使用者在專用盒子上運行帶有 MCP 連接器的 Hermes 來進行專案工作，包括在 Blender 中對裁縫劑進行裝配和重量繪製，並在螢幕截圖上提供驗證結果的提示。</description>
+  </item>
+  <item>
+    <title>在 10 家零售商購買相機鏡頭的價格</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/price-shop-a-camera-lens-across-10-retailers.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/price-shop-a-camera-lens-across-10-retailers.html</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    <category>購物與代辦</category>
+    <description>ChatGPT Agent 對 10 個零售商的索尼鏡頭進行了優惠券和運輸比較，在大約 12 分鐘內返回排名表；亞馬遜封鎖了它。</description>
+  </item>
+  <item>
+    <title>從優惠券網站收集有效的本地優惠券</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/collect-valid-local-coupons-from-a-coupon-site.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/collect-valid-local-coupons-from-a-coupon-site.html</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    <category>購物與代辦</category>
+    <description>ChatGPT Agent 抓取了奧斯汀 Great Clips 的優惠券鏈接，跳過了過期和重複的優惠券，並返回了大約 50 張有效優惠券。</description>
+  </item>
+  <item>
+    <title>透過指導代理編輯啟動視頻</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/edit-launch-videos-by-directing-an-agent.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/edit-launch-videos-by-directing-an-agent.html</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    <category>內容與創作</category>
+    <description>一位創始人讓 Claude 編輯了一段發布視頻，然後構建了一個 Mac 應用程序，用戶可以連接自己的代理，根據轉錄的鏡頭起草編輯內容，並留下註釋以供修改。</description>
+  </item>
+  <item>
+    <title>賣雙筒望遠鏡的電商，用 ChatGPT＋Claude 做出「合不合用」互動檢查器</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/build-an-interactive-product-fit-checker-for-an-e-commerce-s.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/build-an-interactive-product-fit-checker-for-an-e-commerce-s.html</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    <category>業務、行銷與客服</category>
+    <description>品牌老闆先請 ChatGPT 整理所有望遠鏡型號與尺寸，再請 Claude 做成 Shopify 上的互動檢查頁：客人輸入自己的尺寸，立刻知道哪一款合用。</description>
+  </item>
+  <item>
+    <title>分析去識別化的病人資料以發現照護差距</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/analyze-de-identified-patient-data-to-find-care-gaps.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/analyze-de-identified-patient-data-to-find-care-gaps.html</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    <category>生活家務</category>
+    <description>一名醫生將剔除 PHI 的人口健康電子表格上傳給 Claude，以查找品質改進成果以及 A1c 超過 9 的患者因預約或缺少實驗室而發生的情況。</description>
+  </item>
+  <item>
+    <title>透過 VPS 託管的 Codex 和 Hermes 橋從手機運行編碼代理</title>
+    <link>https://brook606700.github.io/ai-usecases-zh/article/run-coding-agents-from-a-phone-via-a-vps-hosted-codex-and-he.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/ai-usecases-zh/article/run-coding-agents-from-a-phone-via-a-vps-hosted-codex-and-he.html</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    <category>軟體與開發</category>
+    <description>一位開發人員描述了在 VPS 上運行 Codex headless，透過語音從 ChatGPT Android 應用程式驅動，並透過與 Hermes 的橋樑來執行個人任務。</description>
+  </item>
+</channel></rss>
