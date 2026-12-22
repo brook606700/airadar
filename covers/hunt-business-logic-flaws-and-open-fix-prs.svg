@@ -1,12 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="尋找業務邏輯缺陷並開放修復 PR">
 <defs>
 <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-<stop offset="0" stop-color="#2E7D6B"/>
-<stop offset="1" stop-color="#1E5649"/>
+<stop offset="0" stop-color="#2A7358"/>
+<stop offset="1" stop-color="#1D523E"/>
 </linearGradient>
 </defs>
 <rect width="1200" height="630" fill="url(#g)"/>
-<text x="1010" y="650" font-family="ui-monospace, Menlo, monospace" font-size="470" font-weight="800" fill="#FFFFFF" fill-opacity="0.14">科</text>
+<path d="M760 630 L1200 140" stroke="#fff" stroke-opacity="0.10" stroke-width="3"/><path d="M860 630 L1200 250" stroke="#fff" stroke-opacity="0.10" stroke-width="3"/><path d="M960 630 L1200 360" stroke="#fff" stroke-opacity="0.10" stroke-width="3"/>
+<g transform="translate(820 300) scale(12.5)" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v6c0 4 3 7 7 9 4-2 7-5 7-9V6z"/><path d="m9 12 2 2 4-4"/></g>
 <text x="72" y="110" font-family="ui-monospace, Menlo, monospace" font-size="26" font-weight="700" letter-spacing="4" fill="#FFFFFF" fill-opacity="0.92">SCIENCE</text>
 <rect x="999" y="76" width="129" height="46" rx="23" fill="#FFFFFF" fill-opacity="0.16" stroke="#FFFFFF" stroke-opacity="0.25"/>
 <text x="1064" y="107" text-anchor="middle" font-family="system-ui, 'PingFang TC', 'Noto Sans TC', sans-serif" font-size="24" font-weight="600" fill="#FFFFFF">Devin</text>

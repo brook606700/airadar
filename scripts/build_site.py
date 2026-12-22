@@ -9,6 +9,7 @@ covers/*.svg、feed.xml、sitemap.xml、robots.txt。
 """
 import json
 import os
+import colorsys
 import re
 import sys
 import urllib.parse
@@ -108,6 +109,121 @@ ICONS = {
 }
 
 
+SYMBOLS = {
+    'spark': '<path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15z"/>',
+    'bot': '<rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 4v4"/><circle cx="9" cy="13" r="1"/><circle cx="15" cy="13" r="1"/><path d="M9 17h6"/>',
+    'social': '<rect x="5" y="5" width="14" height="14" rx="4"/><circle cx="12" cy="12" r="3"/><circle cx="17" cy="7" r="1"/>',
+    'chat': '<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/>',
+    'mail': '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>',
+    'code': '<path d="M8 8 4 12l4 4"/><path d="m16 8 4 4-4 4"/><path d="m13.5 6-3 12"/>',
+    'table': '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14h18M9 4v16M15 4v16"/>',
+    'shield': '<path d="M12 3 5 6v6c0 4 3 7 7 9 4-2 7-5 7-9V6z"/><path d="m9 12 2 2 4-4"/>',
+    'cube': '<path d="m12 3 8 4.5v9L12 21l-8-4.5v-9z"/><path d="m4 7.5 8 4.5 8-4.5M12 12v9"/>',
+    'voice': '<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>',
+    'plane': '<path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/>',
+    'cart': '<path d="M6 8h12l1 13H5L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>',
+    'game': '<rect x="2" y="7" width="20" height="10" rx="5"/><path d="M7 10v4M5 12h4"/><circle cx="16" cy="11" r="1"/><circle cx="18.5" cy="13.5" r="1"/>',
+    'video': '<rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/>',
+    'money': '<circle cx="12" cy="12" r="9"/><path d="M12 7v10M15 9.5c-.5-.8-1.5-1.2-3-1.2-1.7 0-3 .8-3 2s1.3 1.8 3 2.2 3 1 3 2.2-1.3 2-3 2c-1.5 0-2.5-.4-3-1.2"/>',
+    'data': '<path d="M4 19V5M4 19h16"/><path d="M8 15v-4M12 15V8M16 15v-6"/>',
+    'doc': '<path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/>',
+    'pen': '<path d="M4 20h4L20 8l-4-4L4 16z"/><path d="m13 7 4 4"/>',
+    'target': '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1"/>',
+    'gear': '<circle cx="12" cy="12" r="3"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6 7 7M17 17l1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4"/>',
+    'book': '<path d="M12 6C10 4.5 7 4 4 4.5v14C7 18 10 18.5 12 20c2-1.5 5-2 8-1.5v-14C17 4 14 4.5 12 6z"/><path d="M12 6v14"/>',
+}
+
+
+def stable_hash(text):
+    h = 0
+    for i, ch in enumerate(str(text)):
+        h = (h * 131 + ord(ch) + i * 17) % 1000003
+    return h
+
+
+def shift_hex(hexcolor, dh=0.0, ds=1.0, dv=1.0):
+    hx = hexcolor.lstrip('#')
+    r, g, b = (int(hx[i:i + 2], 16) / 255.0 for i in (0, 2, 4))
+    h, s, v = colorsys.rgb_to_hsv(r, g, b)
+    h = (h + dh) % 1.0
+    s = max(0.0, min(1.0, s * ds))
+    v = max(0.0, min(1.0, v * dv))
+    r, g, b = colorsys.hsv_to_rgb(h, s, v)
+    return '#%02X%02X%02X' % (round(r * 255), round(g * 255), round(b * 255))
+
+
+def palette_of(a):
+    c = cat_of(a.get('category'))
+    h = stable_hash((a.get('slug', '') or '') + '|' + (a.get('title', '') or ''))
+    dh = ((h % 7) - 3) * 0.012
+    dv = (-0.08, 0.0, 0.08)[(h // 7) % 3]
+    c1 = shift_hex(c['c1'], dh, 1.0, 1.0 + dv)
+    c2 = shift_hex(c['c2'], dh, 1.0, 1.0 + dv * 0.6)
+    return c1, c2
+
+
+def cover_style_for(a):
+    c1, c2 = palette_of(a)
+    return f'background:linear-gradient(135deg, {c1}, {c2})'
+
+
+def pick_symbol(a):
+    text = ' '.join(str(a.get(k, '')) for k in ('title', 'summary', 'slug', 'what', 'agent')).lower()
+    rules = [
+        (('漏洞', '資安', 'security', 'cve', '安全'), 'shield'),
+        (('excel', '表格', 'spreadsheet', '試算表', '報表', '資料清理', '清理'), 'table'),
+        (('ig', 'instagram', 'threads', '社群', '貼文', '自媒', 'reel', '短影音', '影音', '影片'), 'video'),
+        (('email', 'e-mail', 'gmail', '收件', '信件', '客服', 'inbox', '寄信', 'daily-email'), 'mail'),
+        (('3d', 'cad', '機械', 'blender', '人頭', '模型'), 'cube'),
+        (('語音', 'voice', 'dictation', '口述', '電話', 'call', 'phone'), 'voice'),
+        (('旅遊', '行程', '機票', '訂房', '旅行', 'hotel', 'flight', 'trip'), 'plane'),
+        (('購物', '比價', '降價', '商品', '購物車', 'price'), 'cart'),
+        (('遊戲', 'game', '賽車', 'fantasy'), 'game'),
+        (('錢', '理財', '補助', '信用卡', '訂閱', '省錢', '費用', '發票'), 'money'),
+        (('程式', 'code', 'repo', 'github', 'spring', '開發', '網站', 'app', 'api', 'mcp', 'claude code', '前端', '測試'), 'code'),
+        (('面試', '履歷', '簡報', '文件', '筆記', '報告', '申請', '自介'), 'doc'),
+        (('研究', '論文', '學習', '閱讀', '整理'), 'book'),
+        (('muse', 'agent', '代理', '自動化', 'workflow'), 'spark'),
+        (('設計', '寫作', '內容', '創作', '畫', '音樂'), 'pen'),
+        (('客戶', '行銷', '業務', '成長', '談判', '銷售'), 'target'),
+    ]
+    for keys, sym in rules:
+        if any(k in text for k in keys):
+            return sym
+    fallback = {'money': 'money', 'life': 'spark', 'shopping': 'cart', 'travel': 'plane', 'operations': 'gear',
+                'growth': 'target', 'research': 'book', 'creative': 'pen', 'software': 'code', 'games': 'game', 'science': 'shield'}
+    return fallback.get(a.get('category'), 'spark')
+
+
+def symbol_svg(key, cls='ai-radar-cover-symbol'):
+    body = SYMBOLS.get(key) or ICONS['other']
+    return (f'<svg class="{cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" '
+            f'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{body}</svg>')
+
+
+def pattern_svg(a, cls='ai-radar-cover-pattern'):
+    v = stable_hash((a.get('slug', '') or '') + 'pattern') % 6
+    if v == 0:
+        shapes = ''.join(f'<circle cx="330" cy="46" r="{r}" fill="none" stroke="currentColor" stroke-width="1.6"/>' for r in (36, 78, 122, 168))
+    elif v == 1:
+        shapes = ''.join(f'<path d="M{x} 0 L{x + 140} 240" stroke="currentColor" stroke-width="1.4"/>' for x in range(-20, 360, 46))
+    elif v == 2:
+        shapes = ''.join(f'<circle cx="{x}" cy="{y}" r="2.2" fill="currentColor"/>' for x in range(20, 400, 30) for y in range(20, 240, 30))
+    elif v == 3:
+        shapes = ''.join(f'<path d="M0 {y} C90 {y - 34}, 170 {y + 34}, 260 {y} S420 {y - 24}, 460 {y}" fill="none" stroke="currentColor" stroke-width="1.6"/>' for y in (42, 104, 166, 228))
+    elif v == 4:
+        shapes = ''.join(f'<rect x="{x}" y="{y}" width="74" height="74" rx="16" fill="currentColor" opacity="0.55"/>' for x, y in ((24, 24), (128, 92), (248, 18), (332, 132)))
+    else:
+        pts = [(30, 190), (110, 70), (210, 140), (300, 40), (372, 118), (260, 220)]
+        shapes = ''.join(f'<path d="M{pts[i][0]} {pts[i][1]} L{pts[i + 1][0]} {pts[i + 1][1]}" stroke="currentColor" stroke-width="1.4"/>' for i in range(len(pts) - 1))
+        shapes += ''.join(f'<circle cx="{x}" cy="{y}" r="4" fill="currentColor"/>' for x, y in pts)
+    return f'<svg class="{cls}" viewBox="0 0 400 240" preserveAspectRatio="none" aria-hidden="true">{shapes}</svg>'
+
+
+TASK_ICONS = {'content': 'pen', 'growth': 'target', 'ops': 'gear', 'shopping': 'cart', 'travel': 'plane', 'software': 'code', 'money': 'money', 'research': 'book'}
+PACK_ICONS = {'muse-start': 'spark', 'muse-growth': 'social', 'claude-code-builder': 'code', 'email-automation': 'mail'}
+
+
 def cat_icon(key, cls):
     body = ICONS.get(key) or ICONS['other']
     return (f'<svg class="{cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" '
@@ -201,7 +317,7 @@ def taskgrid_html(cat_count):
         n = cat_count.get(cat_key, 0)
         items.append(
             '<a class="ai-radar-taskcard" href="category/' + cat_key + '.html">'
-            '<span class="ai-radar-taskcard-icon" style="background:linear-gradient(135deg, ' + c["c1"] + ', ' + c["c2"] + ')">' + cat_icon(cat_key, "ai-radar-catcard-glyph") + '</span>'
+            '<span class="ai-radar-taskcard-icon" style="background:linear-gradient(135deg, ' + c["c1"] + ', ' + c["c2"] + ')">' + symbol_svg(TASK_ICONS.get(key, cat_key), "ai-radar-catcard-glyph") + '</span>'
             '<span class="ai-radar-taskcard-body"><span class="ai-radar-taskcard-kicker">' + str(n) + ' 則案例</span>'
             '<span class="ai-radar-taskcard-title">' + esc(title) + '</span>'
             '<span class="ai-radar-taskcard-blurb">' + esc(blurb) + '</span></span>'
@@ -561,8 +677,10 @@ def packs_main(articles):
     cards = []
     for pack in PACKS:
         valid = [by_slug[s] for s in pack['slugs'] if s in by_slug]
+        pc = cat_of('operations')
         cards.append(
             '<a class="ai-radar-packcard" href="pack/' + pack['slug'] + '.html">'
+            '<span class="ai-radar-packcard-icon" style="background:linear-gradient(135deg, ' + pc['c1'] + ', ' + pc['c2'] + ')">' + symbol_svg(PACK_ICONS.get(pack['slug'], 'spark'), 'ai-radar-packcard-glyph') + '</span>'
             '<div class="ai-radar-packcard-kicker">' + esc(pack['kicker']) + '</div>'
             '<h2>' + esc(pack['title']) + '</h2>'
             '<p>' + esc(pack['blurb']) + '</p>'
@@ -628,15 +746,17 @@ def cover_style(category):
 def cover_html(a, size='', href=None, rel='', icon_only=False):
     c = cat_of(a.get('category'))
     cls = 'ai-radar-cover' + (f' ai-radar-cover-{size}' if size else '') + (' ai-radar-cover-icononly' if icon_only else '')
+    sym = pick_symbol(a)
     inner = (
-        f'<span class="ai-radar-cover-art" aria-hidden="true">{cat_icon(c["key"], "ai-radar-cover-glyph")}</span>'
-        f'<div class="ai-radar-cover-top"><span class="ai-radar-cover-cat">{esc(c["en"])}</span>'
-        f'<span class="ai-radar-cover-agent">{esc(agent_label(a.get("agent")))}</span></div>'
+        pattern_svg(a)
+        + f'<span class="ai-radar-cover-art" aria-hidden="true">{symbol_svg(sym, "ai-radar-cover-symbol")}</span>'
+        + f'<div class="ai-radar-cover-top"><span class="ai-radar-cover-cat">{esc(c["en"])}</span>'
+        + f'<span class="ai-radar-cover-agent">{esc(agent_label(a.get("agent")))}</span></div>'
         + ('' if icon_only else f'<div class="ai-radar-cover-title">{esc(a.get("title", ""))}</div>')
     )
     if href:
-        return f'<a class="{cls}" style="{cover_style(a.get("category"))};text-decoration:none" href="{href}">{inner}</a>'
-    return f'<div class="{cls}" style="{cover_style(a.get("category"))}">{inner}</div>'
+        return f'<a class="{cls}" style="{cover_style_for(a)};text-decoration:none" href="{href}">{inner}</a>'
+    return f'<div class="{cls}" style="{cover_style_for(a)}">{inner}</div>'
 
 
 def card_html(a, rel=''):
@@ -818,6 +938,16 @@ def wrap_title(title, max_units=17.0, max_lines=3):
 
 def svg_cover(a):
     c = cat_of(a.get('category'))
+    c1, c2 = palette_of(a)
+    sym = pick_symbol(a)
+    sym_body = SYMBOLS.get(sym) or ICONS['other']
+    pv = stable_hash((a.get('slug', '') or '') + 'svg') % 3
+    if pv == 0:
+        deco = f'<circle cx="1010" cy="490" r="260" fill="none" stroke="#fff" stroke-opacity="0.10" stroke-width="3"/><circle cx="1010" cy="490" r="180" fill="none" stroke="#fff" stroke-opacity="0.10" stroke-width="3"/>'
+    elif pv == 1:
+        deco = '<path d="M760 630 L1200 140" stroke="#fff" stroke-opacity="0.10" stroke-width="3"/><path d="M860 630 L1200 250" stroke="#fff" stroke-opacity="0.10" stroke-width="3"/><path d="M960 630 L1200 360" stroke="#fff" stroke-opacity="0.10" stroke-width="3"/>'
+    else:
+        deco = ''.join(f'<circle cx="{x}" cy="{y}" r="3" fill="#fff" fill-opacity="0.22"/>' for x in range(760, 1180, 60) for y in range(90, 600, 60))
     title = a.get('title', '')
     lines = wrap_title(title, 17.0, 3)
     fs = 60 if len(lines) <= 2 else 52
@@ -830,12 +960,13 @@ def svg_cover(a):
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="{esc(title)}">
 <defs>
 <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-<stop offset="0" stop-color="{c['c1']}"/>
-<stop offset="1" stop-color="{c['c2']}"/>
+<stop offset="0" stop-color="{c1}"/>
+<stop offset="1" stop-color="{c2}"/>
 </linearGradient>
 </defs>
 <rect width="1200" height="630" fill="url(#g)"/>
-<text x="1010" y="650" font-family="ui-monospace, Menlo, monospace" font-size="470" font-weight="800" fill="#FFFFFF" fill-opacity="0.14">{esc(c['mark'])}</text>
+{deco}
+<g transform="translate(820 300) scale(12.5)" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">{sym_body}</g>
 <text x="72" y="110" font-family="ui-monospace, Menlo, monospace" font-size="26" font-weight="700" letter-spacing="4" fill="#FFFFFF" fill-opacity="0.92">{esc(c['en'])}</text>
 <rect x="{1200 - 72 - max(120, len(ag) * 17 + 44)}" y="76" width="{max(120, len(ag) * 17 + 44)}" height="46" rx="23" fill="#FFFFFF" fill-opacity="0.16" stroke="#FFFFFF" stroke-opacity="0.25"/>
 <text x="{1200 - 72 - max(120, len(ag) * 17 + 44) / 2:.0f}" y="107" text-anchor="middle" font-family="system-ui, 'PingFang TC', 'Noto Sans TC', sans-serif" font-size="24" font-weight="600" fill="#FFFFFF">{esc(ag)}</text>
