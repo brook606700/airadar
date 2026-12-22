@@ -170,7 +170,7 @@ def taskgrid_html(cat_count):
         items.append(
             '<a class="ai-radar-taskcard" href="category/' + cat_key + '.html">'
             '<span class="ai-radar-taskcard-icon" style="background:linear-gradient(135deg, ' + c["c1"] + ', ' + c["c2"] + ')">' + cat_icon(cat_key, "ai-radar-catcard-glyph") + '</span>'
-            '<span class="ai-radar-taskcard-body"><span class="ai-radar-taskcard-kicker">' + esc(c["label"]) + ' · ' + str(n) + ' 則案例</span>'
+            '<span class="ai-radar-taskcard-body"><span class="ai-radar-taskcard-kicker">' + str(n) + ' 則案例</span>'
             '<span class="ai-radar-taskcard-title">' + esc(title) + '</span>'
             '<span class="ai-radar-taskcard-blurb">' + esc(blurb) + '</span></span>'
             '<span class="ai-radar-taskcard-arrow" aria-hidden="true">→</span></a>'
