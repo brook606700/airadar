@@ -114,7 +114,7 @@ def parse_case(slug):
     am = re.search(r'<a[^>]+href="/agents/([^"]+)"', s)
     if am:
         agent = am.group(1)
-    sm = re.search(r'Source:\\s*([A-Za-z]+)\\s*·', txt(s))
+    sm = re.search(r'Source:\s*([A-Za-z]+)\s*·', txt(s))
     source_name = sm.group(1) if sm else ''
     if not source_name and citation:
         host = urllib.parse.urlparse(citation).netloc.lower()
@@ -135,8 +135,17 @@ def parse_case(slug):
                 break
     if agent not in KNOWN_AGENTS:
         agent = 'other'
+    def section(label):
+        m = re.search(label + r'</dt><dd[^>]*>(.*?)</dd>', s, re.S)
+        return txt(m.group(1)) if m else ''
+    what = section('What they did')
+    how = section('How it went')
+    worth = section('Worth knowing')
+    pm = re.search(r'<p class="mt-3 font-mono[^"]*"[^>]*>(.*?)</p>', s, re.S)
+    prompt_en = txt(pm.group(1)) if pm else ''
     return {
-        'slug': slug, 'title': title, 'summary': summary, 'date': date,
+        'slug': slug, 'title': title, 'summary': summary, 'what': what, 'how': how, 'worth': worth,
+        'prompt': '', 'promptEn': prompt_en, 'date': date,
         'category': cat, 'agent': agent, 'sourceName': source_name, 'sourceUrl': citation,
     }
 
@@ -171,12 +180,17 @@ def main():
                 'slug': c['slug'],
                 'title': title_zh or title_en,
                 'summary': summary_zh or summary_en,
+                'what': translate(c['what']),
+                'how': translate(c['how']),
+                'worth': translate(c['worth']),
+                'prompt': translate(c['promptEn']),
+                'promptEn': c['promptEn'],
                 'category': c['category'],
                 'agent': c['agent'],
                 'date': c['date'] or datetime.now(TAIPEI).strftime('%Y-%m-%d'),
                 'sourceName': c['sourceName'],
                 'sourceUrl': c['sourceUrl'],
-                'featured': True,
+                'featured': '1',
             }
             articles.append(rec)
             added.append(rec)
@@ -199,7 +213,7 @@ def main():
         digest = {
             'issueDate': issue,
             'title': f'每日精選：{now_tw.month} 月 {now_tw.day} 日最新 {len(added)} 則 AI 實戰',
-            'intro': '今天的每日精選整理自最新公開的 AI Agent 案例，涵蓋' + '、'.join(cats) + '。每一則都附原文連結；完整做法、注意事項與可複製的 Prompt 在 CubeLV「AI 實戰情報站」解鎖。',
+            'intro': '今天的每日精選整理自最新公開的 AI Agent 案例，涵蓋' + '、'.join(cats) + '。每一則都附原文連結；免費訂閱電子報，就能在網頁內閱讀完整做法、注意事項與可複製的 Prompt。',
             'slugs': slugs,
             'updatedAt': int(time.time() * 1000),
         }

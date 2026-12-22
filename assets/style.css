@@ -629,3 +629,49 @@ html, body { margin: 0; padding: 0; background: var(--ar-bg, #fff); }
 .ai-radar-foot a { color: var(--ar-accent); text-decoration: none; }
 .ai-radar-side-label { display: inline-flex; align-items: center; gap: 7px; min-width: 0; }
 .ai-radar-side-glyph { width: 15px; height: 15px; flex: 0 0 15px; opacity: 0.72; }
+
+/* ===== 免費訂閱解鎖全文 ===== */
+html:not([data-ar-subscribed="1"]) .ai-radar-full { display: none; }
+html[data-ar-subscribed="1"] .ai-radar-gate { display: none; }
+.ai-radar-gate {
+  margin: 8px 0 28px; padding: 22px 22px 20px; border-radius: 14px;
+  background: var(--ar-locked-bg); border: 1px solid var(--ar-locked-border);
+}
+.ai-radar-gate-facts { display: grid; gap: 8px; margin: 12px 0 14px; }
+.ai-radar-gate-fact {
+  display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap;
+  padding: 9px 12px; border-radius: 10px; background: var(--ar-bg); border: 1px solid var(--ar-border);
+  font-size: 13.5px; line-height: 1.6; color: var(--ar-text);
+}
+.ai-radar-gate-fact-label { flex: 0 0 auto; font-size: 12px; font-weight: 700; color: var(--ar-accent); }
+.ai-radar-unlocked-note {
+  margin: 4px 0 18px; padding: 9px 12px; border-radius: 10px; font-size: 13px;
+  background: var(--ar-ok-bg); color: var(--ar-ok-fg);
+}
+.ai-radar-full-sec { margin: 22px 0; }
+.ai-radar-copy-btn {
+  border: 1px solid var(--ar-border); background: var(--ar-bg); color: var(--ar-text-2);
+  border-radius: 8px; padding: 4px 10px; font-size: 12px; font-family: inherit; cursor: pointer;
+}
+.ai-radar-copy-btn:hover { border-color: var(--ar-border-strong); color: var(--ar-text); }
+.ai-radar-subscribed-box {
+  display: none; padding: 12px 14px; border-radius: 10px; font-size: 14px;
+  background: var(--ar-ok-bg); color: var(--ar-ok-fg); margin-bottom: 12px;
+}
+html[data-ar-subscribed="1"] .ai-radar-subscribed-box { display: block; }
+html[data-ar-subscribed="1"] .ai-radar-subscribe-wrap { display: none; }
+.ai-radar-card-what, .ai-radar-card-prompt {
+  margin: 0 0 6px; font-size: 12.5px; line-height: 1.65; color: var(--ar-text-2);
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.ai-radar-card-prompt { color: var(--ar-text); }
+.ai-radar-card-prompt-label {
+  display: inline-block; margin-right: 6px; padding: 1px 6px; border-radius: 5px;
+  font-size: 11px; font-weight: 700; color: var(--ar-accent);
+  background: var(--ar-surface); border: 1px solid var(--ar-border);
+}
+.ai-radar-feature-prompt {
+  margin: 0 0 8px; font-size: 12px; line-height: 1.55; color: var(--ar-text-2);
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.ai-radar-feature-prompt span { font-weight: 700; color: var(--ar-accent); margin-right: 5px; }

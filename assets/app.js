@@ -21,6 +21,62 @@
   });
   syncThemeLabels();
 
+  var SUB_KEY = 'ar-subscriber';
+  function isSubscribed() {
+    try {
+      var raw = localStorage.getItem(SUB_KEY);
+      if (!raw) return false;
+      var v = JSON.parse(raw);
+      return !!(v && v.email);
+    } catch (e) { return false; }
+  }
+  function applySubState() {
+    root.setAttribute('data-ar-subscribed', isSubscribed() ? '1' : '0');
+  }
+  applySubState();
+
+  document.addEventListener('submit', function (e) {
+    var form = e.target && e.target.closest ? e.target.closest('[data-ar-subscribe-form]') : null;
+    if (!form) return;
+    e.preventDefault();
+    var input = form.querySelector('input[type="email"]');
+    var email = (input && input.value || '').trim();
+    var holder = form.parentNode;
+    var msg = holder ? holder.querySelector('[data-ar-form-msg]') : null;
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      if (msg) { msg.textContent = '請輸入正確的 Email 格式。'; msg.classList.add('is-error'); msg.style.display = ''; }
+      if (input) input.focus();
+      return;
+    }
+    try { localStorage.setItem(SUB_KEY, JSON.stringify({ email: email, at: Date.now() })); } catch (err) {}
+    applySubState();
+    if (msg) { msg.textContent = '訂閱完成！全文已解鎖。'; msg.classList.remove('is-error'); msg.style.display = ''; }
+  });
+
+  document.addEventListener('click', function (e) {
+    var btn = e.target && e.target.closest ? e.target.closest('[data-ar-copy]') : null;
+    if (!btn) return;
+    var el = document.getElementById(btn.getAttribute('data-ar-copy') || '');
+    if (!el) return;
+    var text = el.textContent || '';
+    var label = btn.textContent;
+    function done() {
+      btn.textContent = '已複製 ✓';
+      setTimeout(function () { btn.textContent = label; }, 1600);
+    }
+    function fallback() {
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (err) {}
+      document.body.removeChild(ta);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, fallback);
+    } else { fallback(); }
+  });
+
   var CATS = {"money": {"label": "省錢與補助", "en": "MONEY"}, "life": {"label": "生活家務", "en": "LIFE"}, "shopping": {"label": "購物與代辦", "en": "SHOPPING"}, "travel": {"label": "旅遊與訂位", "en": "TRAVEL"}, "operations": {"label": "工作與營運", "en": "OPERATIONS"}, "growth": {"label": "業務、行銷與客服", "en": "GROWTH"}, "research": {"label": "研究與知識", "en": "RESEARCH"}, "creative": {"label": "內容與創作", "en": "CREATIVE"}, "software": {"label": "軟體與開發", "en": "SOFTWARE"}, "games": {"label": "遊戲與模擬", "en": "GAMES"}, "science": {"label": "安全、科學與硬體", "en": "SCIENCE"}, "other": {"label": "其他", "en": "OTHER"}};
   var AGENTS = {"grok-bot": "Grok Bot", "claude-code": "Claude Code", "claude": "Claude", "openclaw": "OpenClaw", "codex": "Codex", "chatgpt": "ChatGPT", "chatgpt-agent": "ChatGPT Agent", "claude-cowork": "Claude Cowork", "meta-muse": "Meta Muse", "gemini": "Gemini", "cursor": "Cursor", "hermes-agent": "Hermes Agent", "manus": "Manus", "replit-agent": "Replit Agent", "perplexity-comet": "Perplexity Comet", "dots": "Dots", "claude-in-chrome": "Claude in Chrome", "devin": "Devin", "github-copilot": "GitHub Copilot", "operator": "Operator", "make": "Make", "lindy": "Lindy", "zapier-agents": "Zapier Agents", "claude-computer-use": "Claude computer use", "alexa-plus": "Alexa+", "microsoft-scout": "Microsoft Scout", "other": "其他自訂 Agent"};
   var dataEl = document.getElementById('articles-data');
@@ -44,28 +100,36 @@
     var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(d || '');
     return m ? (parseInt(m[2], 10) + ' 月 ' + parseInt(m[3], 10) + ' 日') : (d || '');
   }
+  function clip(s, n) {
+    s = String(s == null ? '' : s).replace(/\s+/g, ' ').trim();
+    return s.length > n ? s.slice(0, n) + '…' : s;
+  }
+  function isFeat(a) { return a.featured === true || String(a.featured == null ? '' : a.featured) === '1'; }
   function card(a) {
     var cat = CATS[a.category] || CATS.other;
     var ag = AGENTS[a.agent] || a.agent || '其他自訂 Agent';
+    var extra = '';
+    if (a.what) extra += '<p class="ai-radar-card-what"><span class="ai-radar-card-prompt-label">做了什麼</span>' + esc(clip(a.what, 58)) + '</p>';
+    if (a.prompt) extra += '<p class="ai-radar-card-prompt"><span class="ai-radar-card-prompt-label">關鍵 Prompt</span>' + esc(clip(a.prompt, 46)) + '</p>';
     return '<a class="ai-radar-card" href="article/' + encodeURIComponent(a.slug) + '.html">' +
       '<div class="ai-radar-cover" style="background:linear-gradient(135deg, var(--ar-cat-' + (CATS[a.category] ? a.category : 'other') + '), var(--ar-cat-' + (CATS[a.category] ? a.category : 'other') + '-2))">' +
       '<span class="ai-radar-cover-mark" aria-hidden="true">' + esc(cat.en.slice(0, 1)) + '</span>' +
       '<div class="ai-radar-cover-top"><span class="ai-radar-cover-cat">' + esc(cat.en) + '</span><span class="ai-radar-cover-agent">' + esc(ag) + '</span></div>' +
       '<div class="ai-radar-cover-title">' + esc(a.title) + '</div></div>' +
-      '<div class="ai-radar-card-body"><p class="ai-radar-card-summary">' + esc(a.summary) + '</p>' +
+      '<div class="ai-radar-card-body"><p class="ai-radar-card-summary">' + esc(a.summary) + '</p>' + extra +
       '<div class="ai-radar-card-meta"><span>' + esc(ag) + '</span><span class="ai-radar-dot">·</span><span>' + esc(fmtDate(a.date)) + '</span>' +
-      (a.featured ? '<span class="ai-radar-pill">精選</span>' : '') + '</div></div></a>';
+      (isFeat(a) ? '<span class="ai-radar-pill">精選</span>' : '') + '</div></div></a>';
   }
   function render() {
     var q = state.q.trim().toLowerCase();
     var list = articles.filter(function (a) {
       if (!q) return true;
-      var hay = [a.title, a.summary, a.category, a.agent, (CATS[a.category] || {}).label || '', AGENTS[a.agent] || ''].join(' ').toLowerCase();
+      var hay = [a.title, a.summary, a.what, a.prompt, a.category, a.agent, (CATS[a.category] || {}).label || '', AGENTS[a.agent] || ''].join(' ').toLowerCase();
       return hay.indexOf(q) !== -1;
     });
     if (state.sort === 'top') {
       list = list.slice().sort(function (x, y) {
-        if (!!y.featured !== !!x.featured) return (y.featured ? 1 : 0) - (x.featured ? 1 : 0);
+        if (isFeat(y) !== isFeat(x)) return (isFeat(y) ? 1 : 0) - (isFeat(x) ? 1 : 0);
         return (y.date || '').localeCompare(x.date || '');
       });
     } else {
