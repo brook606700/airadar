@@ -5,6 +5,22 @@
   <description>每天更新、別人真的跑過的 AI Agent 實戰案例（繁體中文）</description>
   <language>zh-Hant</language>
   <item>
+    <title>Muse Network 上線：跟朋友、同事、伴侶的 Muse 直接對話，自動喬時間、對接專案</title>
+    <link>https://brook606700.github.io/airadar/article/muse-network-friends-colleagues-collaborate.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/muse-network-friends-colleagues-collaborate.html</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <category>工作與營運</category>
+    <description>Meta 12 月 22 日推出 Muse Network 與共享空間（Shared Spaces）：你的 Muse 可以直接和親友、同事的 Muse 對話，幫你對行事曆、傳話、追進度。連接前要先是 Facebook 好友或 IG 互關，雙方同意後才生效，每條連線還能分開設定分享範圍。</description>
+  </item>
+  <item>
+    <title>IG 留言「+1」就自動私訊：用 Muse 一句中文指令，不用買 ManyChat 也能設</title>
+    <link>https://brook606700.github.io/airadar/article/muse-instagram-comment-plus-one-auto-dm.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/muse-instagram-comment-plus-one-auto-dm.html</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    <category>業務、行銷與客服</category>
+    <description>IG 上大量創作者在用「留言 +1／留言『指令』就私訊你」衝互動，最新玩法是直接叫 Muse 設定。Threads 上有人分享用中文提示詞加上貼文連結，Muse 就會定時檢查新留言並自動回覆；另一位創作者說直接跟 Muse 說「只要有人在我的貼文底下留言，就自動發私訊給他」就設定完成，這次沒另外付 ManyChat 的月費。</description>
+  </item>
+  <item>
     <title>Threads 神人把 Claude Code 變成 Reel 製作機：一句話從寫稿到成片</title>
     <link>https://brook606700.github.io/airadar/article/claude-code-reel-kit-one-line-video.html</link>
     <guid isPermaLink="true">https://brook606700.github.io/airadar/article/claude-code-reel-kit-one-line-video.html</guid>
@@ -19,6 +35,14 @@
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     <category>軟體與開發</category>
     <description>Threads 上 @isaac.startup 分享前 Claude Code 工程師 Thariq 的做法：接手大專案先寫詳細需求規格，讓模型反問你釐清需求，再做可互動的 HTML 原型邊點邊改，最後才讓 AI 動工。這個技巧靠近 100 萬人看過。</description>
+  </item>
+  <item>
+    <title>多個 Muse 分身分工、分攤每週額度：Muse A 派工給 Muse B，Slack 當交接台</title>
+    <link>https://brook606700.github.io/airadar/article/multiple-muse-agents-share-quota-slack-handoff.html</link>
+    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/multiple-muse-agents-share-quota-slack-handoff.html</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+    <category>工作與營運</category>
+    <description>Threads 上網友分享把 Muse 當一組 Agent 團隊用：開多個 Muse 帳號（每個用獨立的 Chrome profile），全部接進同一個 Slack 頻道，再掛上 Dot、Claude、Grok 等 Bot 分工；選一個領導寫規則，某隻 Muse 週用量見底就交棒，等下一週額度刷新。也有人直接讓兩個 Muse 對話，由 Muse A 派工給 Muse B 分散額度。</description>
   </item>
   <item>
     <title>Muse 新手上路：邀請碼 48 小時內換 10 億符元、Spaces 與 Skills 是什麼</title>
@@ -219,29 +243,5 @@
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
     <category>購物與代辦</category>
     <description>評測者請靈光 2.0 盯京東與淘寶的 iPhone 17 Pro，目標價 7,500 人民幣以下；不到 2 小時就推播京東約 7,458 元，當晚再算到約 7,259 元，但要注意同款商品不同店的頁面價不同。</description>
-  </item>
-  <item>
-    <title>透過 Claude 透過 MCP 管理企業財務和續訂</title>
-    <link>https://brook606700.github.io/airadar/article/run-business-finances-and-renewals-through-claude-via-mcp.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/run-business-finances-and-renewals-through-claude-via-mcp.html</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    <category>省錢與補助</category>
-    <description>一位企業主讓 Claude 透過 MCP 連接來處理財務業務，包括消費上限卡的續訂，並發現簿記是一個積極的驚喜。</description>
-  </item>
-  <item>
-    <title>向人工智慧代理提起小額索賠訴訟</title>
-    <link>https://brook606700.github.io/airadar/article/file-a-small-claims-lawsuit-with-an-ai-agent.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/file-a-small-claims-lawsuit-with-an-ai-agent.html</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    <category>生活家務</category>
-    <description>一名用戶要求 Muse 代理人提起小額索賠訴訟，兩天後棕櫚灘縣書記官發出傳票；該報告未經證實。</description>
-  </item>
-  <item>
-    <title>研究股票並與代理商重新平衡投資組合</title>
-    <link>https://brook606700.github.io/airadar/article/research-stocks-and-rebalance-portfolios-with-agents.html</link>
-    <guid isPermaLink="true">https://brook606700.github.io/airadar/article/research-stocks-and-rebalance-portfolios-with-agents.html</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    <category>省錢與補助</category>
-    <description>作者使用 Perplexity Pro 和 FinChat 進行股票研究，並使用代理商在科技 ETF 超過 40% 時每週重新平衡，並在觀察清單上觀察 RSI。</description>
   </item>
 </channel></rss>

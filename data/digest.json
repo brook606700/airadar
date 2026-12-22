@@ -1,12 +1,11 @@
 {
  "issueDate": "2026-12-22",
- "title": "Muse 台灣開放第一週：Threads 上大家都在玩的 5 個 MUSE 與 Claude Code 玩法",
- "intro": "Meta 的 AI 助理 Muse 12 月 10 日在台灣開放，Threads 上立刻出現大量實測與指令包。這期精選 5 則：Muse 人格設定、每天海巡 Threads 的指令寫法、人審制海巡、用 Claude Code 一句話做 Reel，以及前 Claude Code 工程師的五步法。",
+ "title": "Muse 最新 3 招：跟別人的 Muse 協作、多分身分攤額度、IG 留言 +1 自動私訊",
+ "intro": "整理 12 月 10 日台灣開放後 Threads 與 IG 上最新的 Muse 玩法：Meta 剛推出的 Muse Network 可以跟朋友、同事的 Muse 直接喬時間與對接專案；多個 Muse 帳號加 Slack 可以分工、把每週額度分散使用；創作者則開始用 Muse 設定 IG 留言「+1」自動私訊，取代另外付費的自動化工具。",
  "slugs": [
-  "muse-patrol-threads-five-rounds-4-prompts",
-  "muse-threads-patrol-200-posts-human-review",
-  "muse-soul-setup-turn-meta-muse-into-a-taiwan-assistant",
-  "claude-code-reel-kit-one-line-video",
-  "ex-claude-code-engineer-five-step-spec-html-prototype"
- ]
+  "muse-network-friends-colleagues-collaborate",
+  "multiple-muse-agents-share-quota-slack-handoff",
+  "muse-instagram-comment-plus-one-auto-dm"
+ ],
+ "updatedAt": 1797950442992
 }

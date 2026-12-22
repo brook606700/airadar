@@ -1454,5 +1454,53 @@
   "sourceName": "Threads @isaac.startup",
   "sourceUrl": "https://www.threads.com/@isaac.startup/post/Dg7VCXNkfQo/",
   "featured": 0
+ },
+ {
+  "slug": "muse-network-friends-colleagues-collaborate",
+  "title": "Muse Network 上線：跟朋友、同事、伴侶的 Muse 直接對話，自動喬時間、對接專案",
+  "summary": "Meta 12 月 22 日推出 Muse Network 與共享空間（Shared Spaces）：你的 Muse 可以直接和親友、同事的 Muse 對話，幫你對行事曆、傳話、追進度。連接前要先是 Facebook 好友或 IG 互關，雙方同意後才生效，每條連線還能分開設定分享範圍。",
+  "what": "Meta 在 12 月 21 日至 22 日推出 Muse Network，讓每個人的 Muse 能和伴侶、家人、朋友、同事的 Muse 直接溝通。實際應用包含：跟另一半確認接送小孩的班表、跟朋友約週末出遊、跟同事對齊內容排期或客戶跟進。同步推出的「共享空間（Shared Spaces）」可以一起編輯旅遊行程、購物清單、活動追蹤表，受邀者不一定要在 Muse Network 的連線名單裡。",
+  "how": "1) 打開 Muse App 側邊選單的 Muse Network 分頁，或直接叫 Muse 幫你發邀請。2) 對方必須是 Facebook 好友，或在 Instagram 互相追蹤；邀請連結只能用一次，預設 7 天過期。3) 對方接受後會看到你的個人資料，你再確認是本人並批准。4) 第一次連線時設定這條連線的分享規則，例如伴侶的 Muse 可看完整日曆、同事的 Muse 只知道你有沒有空；可分享的內容包含日曆、檔案、目標與 Space。5) 之後直接吩咐「幫我跟某某的 Muse 約時間」，雙方 Muse 就會在背景交換資訊，你在連線頁可即時看到完整對話，任何一方都能隨時中斷。",
+  "worth": "很適合固定要跟同一群人喬時間、對進度的人，可以省下群組來回傳話。要注意：對方也要有 Muse 才能連線；Meta 的設計文件明文假設「對方的 Muse 或本人可能試圖誤導你的 Muse，而且有時會成功」，所以只連信任的人、先用保守的分享規則、偶爾翻一下對話紀錄；合約、醫療、財務這類敏感資料不要一次全部開放。分享共享空間前也要確認是私人還是公開。",
+  "prompt": "請幫我用 Muse Network 跟〔對象，例如太太／同事王小明〕的 Muse 約〔事件，例如下週四晚上吃飯／討論下週內容排期〕。先只分享我的空閒時段，不要分享日曆上的私人行程細節；等對方的 Muse 提出 2 到 3 個時間選項後列給我，我選好之前不要替我答應。若對方問到需要動用我的檔案或行事曆以外的事情，先停下來問我。",
+  "promptEn": "Use Muse Network to set up [event, e.g. dinner next Thursday / content sync next week] with my [wife/colleague's name]'s Muse. Share only my free/busy availability, not details of private calendar events. Give me 2–3 proposed time slots and do not confirm anything before I choose. If their Muse asks for anything beyond calendar availability, pause and ask me first.",
+  "category": "operations",
+  "agent": "meta-muse",
+  "date": "2026-12-22",
+  "sourceName": "電腦王阿達 / Penchan",
+  "sourceUrl": "https://www.kocpc.com.tw/archives/708335",
+  "featured": "1"
+ },
+ {
+  "slug": "multiple-muse-agents-share-quota-slack-handoff",
+  "title": "多個 Muse 分身分工、分攤每週額度：Muse A 派工給 Muse B，Slack 當交接台",
+  "summary": "Threads 上網友分享把 Muse 當一組 Agent 團隊用：開多個 Muse 帳號（每個用獨立的 Chrome profile），全部接進同一個 Slack 頻道，再掛上 Dot、Claude、Grok 等 Bot 分工；選一個領導寫規則，某隻 Muse 週用量見底就交棒，等下一週額度刷新。也有人直接讓兩個 Muse 對話，由 Muse A 派工給 Muse B 分散額度。",
+  "what": "Threads 使用者 hank.huang0516 分享把 Muse 當團隊用的玩法：因為 Muse 的週用量會免費刷新，所以可以開 N 個 Muse 帳號、每創一個新帳號就用一個新的 Chrome profile 避免登入狀態互相搶，再把全部 Muse 串進同一個 Slack（每隻各自申請 Slack Bot token 與 App-level token），連 Dot、Claude、Grok 的 Bot 也一起拉進來用 @ 互相對話。另一位使用者 tmparz 分享更精簡的版本：只讓兩個 Muse 聊起來，由 Muse A 派工給 Muse B 分散額度；efficiency_person 也提到 Muse 可以建立不同的 AI 工作團隊、跨聊天室溝通交接工作。",
+  "how": "簡化版步驟：1) 準備主 Muse A 與協作 Muse B（各自登入不同帳號與 Chrome profile）。2) 建一個共用交接台，最簡單是 Google Doc、Notion 或 Slack 頻道，固定寫「任務、目前進度、下一步、需要的檔案、期限」。3) 先叫 Muse A 把大任務拆成 3 包，指定 2 包由 Muse B 做，並約好回報格式。4) Muse A 把交接包貼到共用台，再叫 Muse B 只讀交接包開工。5) Muse B 做完照同一格式回報，Muse A 驗收彙整。進階 Slack 版就照網友做法：每隻 Muse 申請 Bot token、全部加進 Slack 頻道並給角色，挑一隻當領導寫規則，某隻用量見底就交棒給下一隻。",
+  "worth": "好處是把大任務拆開跑、每週額度分散，不會一隻 Muse 跑一半就卡住。要注意：Meta 官方沒有鼓勵多開帳號，多帳號或自動化操作可能踩到平台規範、遇到風控；多隻 AI 共用資料也容易把權限與機密一起放大，Slack token 要收好。另外分工不要切太細，Threads 上另一派使用者提醒：交接位置愈多、溝通損耗愈大，也容易兩個 AI 重複做事白燒 token，最好一個 AI 負責一件完整交付。",
+  "prompt": "你是 Muse A，負責拆解與驗收。我要完成〔大任務〕。請先把任務拆成 3 個可獨立交件的子任務，每個子任務寫成一份交接包，包含：目標、範圍、輸入資料、已完成事項、待辦步驟、輸出格式、驗收標準、期限。第 1 包你自己做；第 2、3 包寫給 Muse B 執行，並在每包最後附上請 Muse B 回覆的固定格式：完成內容、產出連結、未解問題、下一步建議。全部完成後你負責彙整成一份總報告，不要重複做 Muse B 已完成的內容。",
+  "promptEn": "You are Muse A, the coordinator. I need to finish [big task]. Split it into 3 independently deliverable subtasks and write each as a handoff pack with: goal, scope, inputs, done so far, next steps, output format, acceptance criteria, and deadline. Do subtask 1 yourself; write subtasks 2 and 3 for Muse B, each ending with a required reply format: what was done, output links, open questions, next steps. When everything is back, consolidate into one final report without redoing Muse B's work.",
+  "category": "operations",
+  "agent": "meta-muse",
+  "date": "2026-12-12",
+  "sourceName": "Threads",
+  "sourceUrl": "https://www.threads.com/@hank.huang0516/post/Dg2LCV0Ef-M/",
+  "featured": "1"
+ },
+ {
+  "slug": "muse-instagram-comment-plus-one-auto-dm",
+  "title": "IG 留言「+1」就自動私訊：用 Muse 一句中文指令，不用買 ManyChat 也能設",
+  "summary": "IG 上大量創作者在用「留言 +1／留言『指令』就私訊你」衝互動，最新玩法是直接叫 Muse 設定。Threads 上有人分享用中文提示詞加上貼文連結，Muse 就會定時檢查新留言並自動回覆；另一位創作者說直接跟 Muse 說「只要有人在我的貼文底下留言，就自動發私訊給他」就設定完成，這次沒另外付 ManyChat 的月費。",
+  "what": "IG 最近常見的導流方式是：貼文或 Reel 最後寫「留言 +1／留言『指令包』，我私訊你」，讓留言數衝高，再用自動回覆把指令包、連結或推薦碼送進私訊。以前多數人用 ManyChat 等工具（月費約 17 美元起），現在有使用者改叫 Meta Muse 做：Threads 使用者 career_noloss 分享提示詞「幫我回這篇 IG 貼文留言：『___』，當有人在這篇留言：『___』時，回覆：『___』」，貼上貼文連結、登入 IG 就設好；IG 創作者 sammy330218 也分享直接用中文叫 Muse「只要有人在我的貼文底下留言，就自動發私訊給他」，結果 Muse 幫她設定好，沒有另外花錢。",
+  "how": "設定步驟：1) 先準備要送出去的內容（Notion／雲端連結、指令包 PDF、推薦碼或私訊話術），確認 IG 已連到 Muse 且帳號是專業帳號（創作者／商業）。2) 先想好觸發關鍵字與要回什麼，例如留言含「+1」時公開回覆「已私訊你囉」，並私訊對應連結。3) 用中文把規則講清楚：「幫我顧這篇 IG 貼文〔貼網址〕。只要有人留言含『+1』或『指令』，先公開回覆『收到，已私訊你』，再私訊發〔內容＋連結〕；同一帳號只發一次，不要主動私訊沒留言的人，不確定的留言先列給我確認。」4) 請 Muse 先回報它設定了哪些規則、多久檢查一次；用你的小帳或請朋友留一次「+1」實測。5) 每 1-2 天上後台看有沒有漏回、被 IG 阻擋或話術太罐頭，隨時改規則。",
+  "worth": "優點：不用另外買 ManyChat，中文就能設定，還能順便用 Muse 草擬個人化回覆；留言「+1」也能拉高互動。要注意：IG 自動私訊有平台政策與頻率限制，短時間狂發很容易被限流或停權；送的內容要跟貼文一致，不要把「+1」當掛羊頭賣狗肉的話術；Muse 可能漏回、重複發或講錯，先人工抽查；涉及優惠碼、金流或個資的連結更要小心。",
+  "prompt": "請幫我設定這篇 IG 貼文的自動回覆：〔貼文網址〕。規則：1) 只要有人在留言區留「+1」或「指令」，先公開回覆「已私訊你～」，再私訊傳送〔你的指令包或連結〕；2) 同一個帳號只私訊一次，不要打擾沒留言的人；3) 留言內容看不懂或有疑問時，先截圖列給我，不要亂回；4) 每次回覆至少間隔〔例如 30 秒〕，避免太像機器人被限流；5) 設定好後先把你記下的規則與檢查頻率回覆給我，等我說開始再啟動。",
+  "promptEn": "Set up auto-replies for this Instagram post: [post URL]. Rules: 1) When someone comments '+1' or 'guide', publicly reply 'Sent you a DM!' and privately send [your guide/link]. 2) DM each account only once; never message people who did not comment. 3) If a comment is unclear, list it for me instead of replying. 4) Wait at least [30 seconds] between replies to avoid looking like spam. 5) After setup, show me the rules and how often you check; wait for my go-ahead before starting.",
+  "category": "growth",
+  "agent": "meta-muse",
+  "date": "2026-12-17",
+  "sourceName": "Threads / IG",
+  "sourceUrl": "https://www.threads.com/@career_noloss/post/DgzNHaro4Ub/",
+  "featured": "1"
  }
 ]
