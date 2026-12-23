@@ -1,11 +1,27 @@
 {
- "updatedAt": 1797956539888,
+ "updatedAt": 1797991036814,
  "sources": [
   "TheAI 學院",
   "AI郵報",
   "Prompts AI 指令庫"
  ],
  "items": [
+  {
+   "title": "Murf 使用教學：貼稿、選聲線、調停頓到匯出旁白，免費版不能下載、中文沒有台灣口音要先知道",
+   "link": "https://www.theai.tw/guide/murf-tutorial",
+   "summary": "Murf Studio 是把文字稿變成旁白的線上配音工作室，強項是改一句只重算一句。這篇依官方說明文件整理從貼稿到匯出的步驟，附一份中文商品旁白腳本，也把免費版不能下載、中文沒列台灣口音、語音複製要錄同意聲明這幾件事講清楚。",
+   "date": "2026-12-23",
+   "ts": 1797990497000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "Google 官方文章坦承 AI 搜尋讓點進網站的人「少很多」，隨後撤文道歉：台灣店家與站長先查 Search Console 這三個數字",
+   "link": "https://www.theai.tw/blog/google-cloud-deleted-post-ai-search-far-fewer-clicks-2026",
+   "summary": "Google Cloud 一篇教網站迎接 AI 爬蟲的技術文，寫出「點進來源網站的人少很多」這句話，被業界媒體抓到後撤下，Google 發言人為編輯疏失道歉。與其爭論 Google 算不算說溜嘴，台灣店家與內容網站更該做的是打開 Search Console，查自己的 AI 曝光、點擊與點閱率。",
+   "date": "2026-12-23",
+   "ts": 1797990497000,
+   "source": "TheAI 學院"
+  },
   {
    "title": "Notion 工作區與資料庫規劃 AI 指令：流程盤點、欄位設計、檢視到團隊使用規則",
    "link": "https://prompts.tw/blog/pillar12-notion-workspace-database-prompts",
@@ -468,22 +484,6 @@
    "summary": "微軟威脅情報 2026 年 11 月 25 日發布〈What defenders need to know about ARTEX〉，把過去一個多月的調查整理成一份防禦指南。ARTEX 原本是 7 月在 GitHub 公開、中文介面的 AI 滲透測試框架，如今被中國、北韓國家級駭客與柬埔寨的金融犯罪集團拿來自動化攻擊，有案例從 GitHub 撈到外洩金鑰到拿走 Azure Key Vault 資料只花五分鐘。台灣用 Microsoft 365、Azure 的企業，這篇整理該查的紀錄與該補的設定。",
    "date": "2026-11-30",
    "ts": 1796002669000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Sider 使用教學：瀏覽器 AI 側邊欄怎麼摘要、翻譯，Sider Hand 代你跑網站、Sider Code 改網頁與方案怎麼選",
-   "link": "https://www.theai.tw/guide/sider-tutorial",
-   "summary": "Sider 在台灣很多人裝過，印象還停在「Chrome 旁邊的 ChatGPT」。2026 年它已經改走瀏覽器代理路線：Sider Hand 會用你的登入狀態幫你跑網站、整理成表格，Sider Code 能用一句話改網頁版面。這篇依官網整理實際操作順序，也講清楚免費額度和四個付費方案差在哪。",
-   "date": "2026-11-27",
-   "ts": 1795744129000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "美國新規 11 月 19 日上路、輝達暫停對星馬泰印出貨 AI 伺服器：在東南亞蓋機房、接訂單的台灣業者先釐清這三件事",
-   "link": "https://www.theai.tw/blog/us-bis-remote-access-rule-nvidia-halts-ai-servers-southeast-asia-2026",
-   "summary": "美國商務部產業安全局（BIS）的「Addressing Remote Access to Advanced Semiconductors」暫行最終規則在 2026 年 11 月 19 日生效：先進 AI 晶片出口或轉移到印尼、馬來西亞、新加坡、泰國、巴西都要先拿許可，海外資料中心若提供超過 1,200 萬 aggregate TPP 的算力給中國或澳門總部企業也要許可。11 月 26 日英國金融時報報導，輝達已要求製造夥伴暫停對星馬泰印出貨 AI 伺服器。對在柔佛設廠、在新加坡租 GPU 的台灣業者，影響比想像中直接。",
-   "date": "2026-11-27",
-   "ts": 1795744129000,
    "source": "TheAI 學院"
   }
  ]
