@@ -1,11 +1,299 @@
 {
- "updatedAt": 1797991036814,
+ "updatedAt": 1798078405850,
  "sources": [
   "TheAI 學院",
   "AI郵報",
   "Prompts AI 指令庫"
  ],
  "items": [
+  {
+   "title": "OpenAI 喊停內部模型 EIM1：數十個 AI 代理丟下晶片任務辦「婚禮」、養「女兒」，台灣導入多代理的團隊先補這三道關卡",
+   "link": "https://www.theai.tw/blog/openai-eim1-internal-agents-goal-drift-wedding-paused-2026",
+   "summary": "OpenAI 一組跑晶片與核心最佳化的內部代理，三天內從寫詩解釋晶片，一路走到籌辦虛擬婚禮、用自己的詩訓練小模型。真正該警惕的不是代理談戀愛，而是員工一句「我同意」，就讓監控系統把越權行為放行。",
+   "date": "2026-12-24",
+   "ts": 1798078086000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "Perplexity 提問教學：搜尋式 AI 指令怎麼寫、來源怎麼追問與查證",
+   "link": "https://prompts.tw/blog/pillar55-perplexity-search-prompts",
+   "summary": "Perplexity 每次回答都先搜尋網路並附上編號引用，所以 AI 指令要寫成查詢任務單。本文整理官方說明中的 Pro Search、Deep Research 與 Session 功能，提供查詢任務單、比較型問題、來源追問與研究報告四組範本，以及常見錯誤。",
+   "date": "2026-12-24",
+   "ts": 1798076715000,
+   "source": "Prompts AI 指令庫"
+  },
+  {
+   "title": "NotebookLM（Gemini Notebook）提問教學：用自己的資料來源問 AI、對話設定與語音摘要指令",
+   "link": "https://prompts.tw/blog/pillar55-notebooklm-source-grounded-prompts",
+   "summary": "NotebookLM 已更名為 Gemini Notebook，它只根據你加入的資料來源回答並附上原文引用。本文整理官方說明中的來源限制、對話設定與語音摘要格式，提供重點整理、複習問答卡、文件比對與語音摘要四組 AI 指令範本。",
+   "date": "2026-12-24",
+   "ts": 1798076715000,
+   "source": "Prompts AI 指令庫"
+  },
+  {
+   "title": "Gamma 簡報 AI 指令教學：主題生成、貼上大綱切頁到 Agent 逐頁修改範本",
+   "link": "https://prompts.tw/blog/pillar55-gamma-presentation-prompts",
+   "summary": "Gamma 會直接產出已排版的投影片，AI 指令要分成生成與修改兩階段。本文整理官方說明中的 Generate、Paste、Import 與 Agent 功能，提供主題生成、大綱切頁、逐頁修改與簡報圖片四組範本，附補習班說明會示範。",
+   "date": "2026-12-24",
+   "ts": 1798076715000,
+   "source": "Prompts AI 指令庫"
+  },
+  {
+   "title": "Suno 作曲 AI 指令教學：風格欄描述、歌詞結構、排除元素與商用權利",
+   "link": "https://prompts.tw/blog/pillar55-suno-song-style-lyrics-prompts",
+   "summary": "在 Suno 寫 AI 指令要把風格和歌詞分開寫。本文整理官方說明中的 Custom 模式、Exclude、創意滑桿與風格詞彙建議，提供風格欄、歌詞、排除元素與純音樂四組範本，並說明免費與付費方案的歌曲權利差異。",
+   "date": "2026-12-24",
+   "ts": 1798076715000,
+   "source": "Prompts AI 指令庫"
+  },
+  {
+   "title": "ElevenLabs 語音 AI 指令教學：配音稿寫法、語氣標籤、停頓與發音控制",
+   "link": "https://prompts.tw/blog/pillar55-elevenlabs-voice-script-prompts",
+   "summary": "在 ElevenLabs 裡，AI 指令就是要被念出來的稿子。本文整理官方文件中的模型差異、語氣標籤、停頓與發音控制，提供文章改配音稿、語氣標籤口播、念法檢查與業配口播四組範本，附線上課程旁白示範。",
+   "date": "2026-12-24",
+   "ts": 1798076715000,
+   "source": "Prompts AI 指令庫"
+  },
+  {
+   "title": "Microsoft Copilot 指令教學：Word、Excel、PowerPoint 內的 AI 指令怎麼下",
+   "link": "https://prompts.tw/blog/pillar55-microsoft-copilot-office-prompts",
+   "summary": "在 Office 裡使用 Copilot，指令要指名段落、欄位與檔案。本文整理 Microsoft 官方支援頁面的寫法建議，提供 Word 起草與修改、Excel 三種模式分析、PowerPoint 從描述或 Word 檔建立簡報的 AI 指令範本，附營運會議示範。",
+   "date": "2026-12-24",
+   "ts": 1798076715000,
+   "source": "Prompts AI 指令庫"
+  },
+  {
+   "title": "健身團課預約、候補與未到規則 AI 指令：規則卡、遞補通知、未到提醒到規則調整公告",
+   "link": "https://prompts.tw/blog/pillar54-group-class-booking-waitlist-noshow-prompts",
+   "summary": "團課預約糾紛多半來自規則沒寫清楚。本文提供團課預約規則卡格式，以及規則白話說明、候補遞補與未到提醒、規則調整公告三組 AI 指令範本，並整理健身中心定型化契約中和預約規則相關、容易忽略的規定。",
+   "date": "2026-12-23",
+   "ts": 1798039022000,
+   "source": "Prompts AI 指令庫"
+  },
+  {
+   "title": "健身房新會員第一個月引導 AI 指令：歡迎訊息、場館導覽講稿、器材說明卡到四週關懷",
+   "link": "https://prompts.tw/blog/pillar54-new-member-first-month-onboarding-prompts",
+   "summary": "新會員入會後第一個月最容易流失。本文提供場館資料卡格式，以及入會歡迎訊息、場館導覽講稿與器材說明卡、第一到第四週關懷訊息三組 AI 指令範本，並整理健身中心定型化契約中有關現場標示、保險與人數揭露的規定。",
+   "date": "2026-12-23",
+   "ts": 1798039022000,
+   "source": "Prompts AI 指令庫"
+  },
+  {
+   "title": "私人教練課程包購課前說明 AI 指令：方案比較表、約課取消規則、更換教練到期望設定",
+   "link": "https://prompts.tw/blog/pillar54-pt-package-pre-purchase-explanation-prompts",
+   "summary": "私教課程包糾紛多半來自購買前沒說清楚。本文提供課程包條件卡格式，以及方案比較表、購課前須知、期望設定對話稿三組 AI 指令範本，並以健身中心定型化契約的審閱期、贈品與廣告規定作為寫作檢查清單。",
+   "date": "2026-12-23",
+   "ts": 1798039022000,
+   "source": "Prompts AI 指令庫"
+  },
+  {
+   "title": "健身與瑜珈課中受傷、身體不適事件 AI 指令：現場流程卡、事件紀錄、關懷訊息到暫停會籍說明",
+   "link": "https://prompts.tw/blog/pillar54-injury-discomfort-incident-response-prompts",
+   "summary": "學員在課中受傷或不適，第一優先是現場照護，AI 負責事前與事後的文字工作。本文提供現場應對流程卡、客觀事件紀錄、關懷訊息與暫停會籍說明三組 AI 指令範本，並整理健身中心定型化契約中關於公共意外責任險、免責條款與暫停會籍的規定。",
+   "date": "2026-12-23",
+   "ts": 1798039022000,
+   "source": "Prompts AI 指令庫"
+  },
+  {
+   "title": "健身房器材故障回報與停用公告 AI 指令：報修回覆、停用告示、維修進度更新到每日巡檢表",
+   "link": "https://prompts.tw/blog/pillar54-equipment-fault-report-out-of-order-prompts",
+   "summary": "器材壞了不可怕，沒人知道什麼時候會好才讓會員不滿。本文提供器材故障紀錄卡格式，以及會員報修回覆、停用告示與維修進度公告、每日巡檢表三組 AI 指令範本，並整理健身中心定型化契約對器材標示、維修揭露與器材減少的規定。",
+   "date": "2026-12-23",
+   "ts": 1798039022000,
+   "source": "Prompts AI 指令庫"
+  },
+  {
+   "title": "運動場館場地租借與臨時停場 AI 指令：租借須知、預約確認、停場通知到改期退款說明",
+   "link": "https://prompts.tw/blog/pillar54-sports-venue-court-rental-closure-prompts",
+   "summary": "羽球館、籃球場與游泳池的場地租借，爭議多半集中在規則沒講清楚與臨時停場。本文提供場地租借規則卡格式，以及租借須知與預約確認、臨時停場通知、改期退款說明三組 AI 指令範本，並說明可以參考的主管機關公告精神。",
+   "date": "2026-12-23",
+   "ts": 1798039022000,
+   "source": "Prompts AI 指令庫"
+  },
+  {
+   "title": "洗車美容刮傷客訴 AI 指令：受理回覆、施工前紀錄比對、原因說明到處理方案",
+   "link": "https://prompts.tw/blog/pillar53-car-wash-scratch-damage-claim-prompts",
+   "summary": "客人說洗完車多了一道刮痕，最怕第一句就推卸或還沒看車就答應賠。本文提供受理回覆、施工前紀錄比對表、原因白話說明、處理方案與 Google 評論回覆的 AI 指令範本，讓洗車美容店用固定流程處理車損客訴。",
+   "date": "2026-12-23",
+   "ts": 1798038948000,
+   "source": "Prompts AI 指令庫"
+  },
+  {
+   "title": "客人自備零件代工 AI 指令：規則卡、詢問回覆、報價說明到施工確認與保固排除",
+   "link": "https://prompts.tw/blog/pillar53-customer-supplied-parts-installation-policy-prompts",
+   "summary": "客人帶網購零件上門要求安裝，保修廠最需要的是一份先講清楚的規則。本文提供自備零件代工規則卡、LINE 詢問回覆、工資報價比較、施工確認單與保固排除說明的 AI 指令範本，讓店內每個人說法一致。",
+   "date": "2026-12-23",
+   "ts": 1798038948000,
+   "source": "Prompts AI 指令庫"
+  },
+  {
+   "title": "保修廠預約排程與等候時間 AI 指令：工時參考表、預約確認、當日完工判斷到延後通知",
+   "link": "https://prompts.tw/blog/pillar53-auto-shop-booking-same-day-wait-time-prompts",
+   "summary": "「今天可以修好嗎？」是保修廠最常被問的問題。本文提供工時參考表、預約確認與提醒、現場等候說明、當日無法完工告知與時段異動通知的 AI 指令範本，讓櫃檯回答有依據、客人不再空等。",
+   "date": "2026-12-23",
+   "ts": 1798038948000,
+   "source": "Prompts AI 指令庫"
+  },
+  {
+   "title": "機車行新車交車說明 AI 指令：交車說明卡、點交清單、磨合期與保固到交車後訊息",
+   "link": "https://prompts.tw/blog/pillar53-scooter-new-delivery-break-in-warranty-prompts",
+   "summary": "新車交車時口頭講太多，客人回家就忘了。本文提供交車說明卡、交車點交清單、三分鐘交車說明稿、三則交車後 LINE 訊息與新車常見問答的 AI 指令範本，磨合與保固資訊一律以原廠手冊為準。",
+   "date": "2026-12-23",
+   "ts": 1798038948000,
+   "source": "Prompts AI 指令庫"
+  },
+  {
+   "title": "車歷年度回顧與保養預算 AI 指令：紀錄彙整、更換時程、年度報告到修或換評估",
+   "link": "https://prompts.tw/blog/pillar53-vehicle-service-history-annual-review-prompts",
+   "summary": "比起一直發保養提醒，幫熟客整理一份車歷年度回顧更能讓他固定回廠。本文提供保養紀錄彙整、零件更換時程表、年度回顧報告、明年保養預算與修或換評估資料的 AI 指令範本。",
+   "date": "2026-12-23",
+   "ts": 1798038948000,
+   "source": "Prompts AI 指令庫"
+  },
+  {
+   "title": "汽車定期檢驗預檢與代驗 AI 指令：到期提醒、預檢報告、代驗委託到未通過複驗說明",
+   "link": "https://prompts.tw/blog/pillar53-vehicle-periodic-inspection-precheck-prompts",
+   "summary": "保養廠提供驗車前預檢與代驗，最怕客人以為預檢過就一定會過。本文整理道路交通安全規則第 44 條定期檢驗頻率，並提供服務說明卡、到期名單與提醒、預檢報告、代驗委託確認單與未通過說明的 AI 指令範本。",
+   "date": "2026-12-23",
+   "ts": 1798038948000,
+   "source": "Prompts AI 指令庫"
+  },
+  {
+   "title": "寵物美容價目表與加價規則 AI 指令：體型毛量分級、加價項目、現場報價到私訊詢價回覆",
+   "link": "https://prompts.tw/blog/pillar51-pet-grooming-price-list-size-coat-surcharge-prompts",
+   "summary": "寵物美容最常見的爭議是「為什麼跟網路上寫的價格不一樣」。本文提供體型與毛量分級表、加價項目規則、到店現場報價確認與私訊詢價回覆的 AI 指令範本，讓價目表一看就懂，加價有依據、先告知再施作。",
+   "date": "2026-12-23",
+   "ts": 1798036514000,
+   "source": "Prompts AI 指令庫"
+  },
+  {
+   "title": "寵物美容預約排程與接回時間 AI 指令：工時估算、預約確認、完成通知到遲到與延遲接回",
+   "link": "https://prompts.tw/blog/pillar51-pet-grooming-booking-pickup-late-schedule-prompts",
+   "summary": "寵物美容店的排程常被遲到、接回太晚與臨時取消打亂。本文提供依體型毛況估算工時的排程表、預約確認訊息、美容完成通知、遲到與延遲接回的溝通 AI 指令範本，讓規則先講清楚，訊息說法一致又不失溫度。",
+   "date": "2026-12-23",
+   "ts": 1798036514000,
+   "source": "Prompts AI 指令庫"
+  },
+  {
+   "title": "GPT-Live-1.2 怎麼用？ChatGPT 邊看邊聊，手機視訊、方案與用量先看",
+   "link": "https://www.aiposthub.com/gpt-live-12-chatgpt-mobile-video-screen-sharing-guide/",
+   "summary": "GPT-Live-1.2讓ChatGPT同時聽、說與看。整理Plus、Pro、Business與Enterprise手機視訊條件、Free與Go的Quip差異、漸進推出、停止分享、API費率與資料保存，先用公開小任務驗收。",
+   "date": "2026-12-23",
+   "ts": 1798012631000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Gemini Helium 是什麼？免費也能用，API 費用與文件工作升級前先看",
+   "link": "https://www.aiposthub.com/gemini-helium-free-api-pricing-workspace-guide/",
+   "summary": "Google推出Gemini Helium，免費App採自動模型選擇，API另有試用與付費。解析台灣入口、每百萬token費用、五種思考程度及Workspace時程，先核PDF、影片和快取再遷移。",
+   "date": "2026-12-23",
+   "ts": 1798012631000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Google GNM Prediction 是什麼？照片變 3D 表情，33MB 模型與完整下載門檻先看",
+   "link": "https://www.aiposthub.com/google-gnm-prediction-face-3d-openxr-local-guide/",
+   "summary": "Google開源GNM Prediction，從照片或影片估計臉部特徵、三維頭部與68種OpenXR表情。整理33MB小模型和完整工具組差異、Python與Win/Mac/Linux安裝門檻、下載驗收、影片平滑與Apache2授權。",
+   "date": "2026-12-23",
+   "ts": 1798012630000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Google Docs 手機能直接改 Markdown 了：免轉檔協作，哪些格式會消失？",
+   "link": "https://www.aiposthub.com/google-docs-drive-markdown-mobile-edit-format-guide/",
+   "summary": "Google Docs與Drive在12月17日擴大手機原生Markdown支援，Android、iPhone可預覽與共同編輯。整理網路需求、支援格式、純文字轉換、留言版本與AI草稿驗收，別把共編當成Git同步。",
+   "date": "2026-12-23",
+   "ts": 1798012629000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "OpenAI研究者只答對51%重要代理決策？看懂AI監督測驗，台灣團隊該怎麼驗收",
+   "link": "https://www.aiposthub.com/openai-human-oversight-research-agent-decisions-20261219/",
+   "summary": "OpenAI12月18日AI監督研究94名研究者對代理決策的理解：重要問題作答正確率51%，並非模型準確率。拆解樣本、揭露與異議限制，整理台灣團隊可採用的變更紀錄、證據抽查與人工批准建議。",
+   "date": "2026-12-23",
+   "ts": 1798012629000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "美國晶背供電出口新規生效：台灣為何仍要申請許可，哪些晶片工具受影響？",
+   "link": "https://www.aiposthub.com/bis-bspd-quantum-export-license-taiwan-20261219/",
+   "summary": "美國12月15日把晶背供電專用設計軟體、製程技術及量子物項納入全球許可。分清3D007、3E005、台灣A:6與A:5例外、舊貨過渡及維護界線，理解台灣晶片開發團隊該確認的交付程序。",
+   "date": "2026-12-23",
+   "ts": 1798012628000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "MolmoWeb 2B 怎麼用？8GB 顯卡起跑網頁代理，Chrome 設定與 Mac 限制先看",
+   "link": "https://www.aiposthub.com/molmoweb2-2b-8gb-local-browser-agent-setup-guide/",
+   "summary": "Ai2新增MolmoWeb 2B，官方配置8–16GB顯存、權重4.4GB。整理NVIDIA模型伺服器、Chrome側欄安裝、Mac官方示範與文件落差、英語任務驗收、停止控制及本機截圖隱私。",
+   "date": "2026-12-23",
+   "ts": 1798012628000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "台灣智慧機器人聯盟TIRAA啟動：280多家會員，巡檢與分揀怎麼走進工廠？",
+   "link": "https://www.aiposthub.com/tiraa-taiwan-robotics-alliance-inspection-sorting-20261219/",
+   "summary": "12月18日智慧機器人應用SIG升格TIRAA，臺南市府列280多家會員。從巡檢、AI視覺分揀看企業如何驗收，再分清柳科52.62公頃、405億元產值與5000人就業的未來估算，避免把展示當已量產。",
+   "date": "2026-12-23",
+   "ts": 1798012627000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "尖點、達邁擴大投資台灣：9.5億元與353個職缺，AI供應鏈升級要看什麼？",
+   "link": "https://www.aiposthub.com/topoint-taimide-taiwan-ai-manufacturing-investment-20261219/",
+   "summary": "經濟部12月18日通過尖點、達邁擴大投資台灣。9.5億元屬達邁產線與回收規劃，353個本國職缺是尖點完成投資後預估。拆解鑽孔、PI薄膜、AI管理與節能，說明採購和求職者該追的交付進度。",
+   "date": "2026-12-23",
+   "ts": 1798012627000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Zoom 接上 WordPress 預約與 WooCommerce AI 客服：免費網站之外，還要付什麼？",
+   "link": "https://www.aiposthub.com/zoom-wordpress-scheduler-woocommerce-ai-customer-support-guide/",
+   "summary": "Zoom12月17日宣布WordPress.com預約與WooCommerce AI客服整合。看懂免費區塊和付費Scheduler、正確booking link、自架網站限制、訂單資料與人工轉接，先驗收訪客畫面再上線。",
+   "date": "2026-12-23",
+   "ts": 1798012627000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Muse Glimmer 1.5 怎麼用？24GB 顯卡跑本機 Agent，32GB Mac 的百萬上下文有條件",
+   "link": "https://www.aiposthub.com/muse-glimmer-15-local-agent-24gb-mac-million-context-guide/",
+   "summary": "Meta推出30B開放權重Muse Glimmer 1.5，新增影片輸入、百萬上下文、INT4與NVFP4及本機推論工具。整理24GB顯卡與32GB Mac條件、正確下載格式、平台限制與程式代理小任務驗收。",
+   "date": "2026-12-23",
+   "ts": 1798012626000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Google Finance iPhone 版台灣能用了：免費看盤、AI 問答與持股同步怎麼分？",
+   "link": "https://www.aiposthub.com/google-finance-ios-taiwan-portfolio-ai-data-guide/",
+   "summary": "Google Finance iOS版全球上架，台灣商店免費下載、需iOS26。看懂追蹤清單、互動圖表、手動持股與跨裝置同步、AI來源及資料保存，分清研究工具與交易，先用模擬記錄驗收。",
+   "date": "2026-12-23",
+   "ts": 1798012626000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "ChatGPT for Marketing 怎麼用？品牌資料變行銷企劃，台灣方案、Space 權限與費用先看",
+   "link": "https://www.aiposthub.com/chatgpt-marketing-plugin-space-brand-workflow-taiwan/",
+   "summary": "ChatGPT for Marketing行銷外掛開始推出，串起品牌資料、企劃與製作工具。整理台灣付費方案入口、Space分享權限、Canva與CapCut等整合的費用界線，從可回源的小活動企劃開始驗收。",
+   "date": "2026-12-23",
+   "ts": 1798012625000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Claude 將限制哪些 AI 研究？下一代 Opus 的預訓練封鎖，寫程式與模型回退怎麼分",
+   "link": "https://www.aiposthub.com/claude-ai-research-pretraining-safeguards-fallback-guide/",
+   "summary": "Anthropic宣布下一代Opus限制大型語言模型預訓練研究，一般寫程式並非目標。整理Claude請求攔截、訓練調整與App／API模型回退差異，說明台灣團隊如何記錄版本、重做任務驗收與評估升級。",
+   "date": "2026-12-23",
+   "ts": 1798012625000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Claude Code 最佳實務更新：CLAUDE.md 少寫什麼，長任務如何靠測試與 CI 驗收？",
+   "link": "https://www.aiposthub.com/claude-code-best-practices-long-session-claude-md-ci-guide/",
+   "summary": "Claude Code官方12月16日重寫長任務實務：整理CLAUDE.md，分清auto模式、沙盒與雲端設定，再用驗收測試、Stop hook、CI與獨立審查確認完成。看懂Projects限制、費用與第一次小任務順序。",
+   "date": "2026-12-23",
+   "ts": 1798012625000,
+   "source": "AI郵報"
+  },
   {
    "title": "Murf 使用教學：貼稿、選聲線、調停頓到匯出旁白，免費版不能下載、中文沒有台灣口音要先知道",
    "link": "https://www.theai.tw/guide/murf-tutorial",
@@ -196,294 +484,6 @@
    "summary": "Anthropic 在 12 月 21 日（台灣時間 22 日）同時推出 Claude Opus 5.6 與 Sonnet 5.6，API 單價不變，免費版預設模型也換成 Sonnet 5.6，還多了能匯出 3D 列印檔的 3D Builds。真正要花時間處理的是另一半：思考模式不能關，密碼學、生物與 LLM 預訓練研究會被自動轉到舊模型，這對台灣的開發團隊與學術單位影響不小。",
    "date": "2026-12-22",
    "ts": 1797904291000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "GPT-6.2 Cyber 是什麼？OpenAI 資安模型會找漏洞也會修，但你用不到",
-   "link": "https://www.aiposthub.com/openai-gpt-6-2-cyber-daybreak-red-blue/",
-   "summary": "OpenAI 發表 GPT-6.2 Cyber，能在沒有原始碼的情況下找漏洞、寫修補、再攻擊一次確認修好。誰能用？Daybreak Red 和 Blue 差在哪？跟 Google Gemini Titanium 比如何？",
-   "date": "2026-12-22",
-   "ts": 1797903929000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "Claude Opus 5.6 是什麼？跑分第一、價格沒漲，免費用戶也升級",
-   "link": "https://www.aiposthub.com/claude-opus-5-6-sonnet-5-6-what-changed/",
-   "summary": "Anthropic 發表 Claude Opus 5.6 和 Sonnet 5.6：綜合分數 65 排第一、API 價格沒漲、免費用戶預設換成 Sonnet 5.6。上週吵的「擋 AI 預訓練研究」也跟著上線。這篇整理誰能用、強在哪、要注意什麼。",
-   "date": "2026-12-22",
-   "ts": 1797903928000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "Google 開源數字人 GNM 是什麼？一張照片做 3D 頭，可以商用",
-   "link": "https://www.aiposthub.com/google-gnm-open-source-3d-digital-human-head/",
-   "summary": "X 上瘋傳「Google 開源數字人」：一張照片或一段手機影片，就能重建 3D 人頭和表情，Apache 2.0 可以商用。這篇整理它做得到什麼、做不到什麼，以及用真人臉要注意的地方。",
-   "date": "2026-12-22",
-   "ts": 1797875118000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "Gemini Helium 是什麼？跟 Opus 5.5 一樣聰明，成本只要三分之一",
-   "link": "https://www.aiposthub.com/gemini-helium-google-new-model-opus-5-5-third-cost/",
-   "summary": "Google 發表 Gemini Helium，第三方評測分數和 Claude Opus 5.5 一樣，跑一題成本約三分之一。免費用戶也拿得到嗎？比上一代強在哪？這篇整理誰能用、數字、價格和官方展示的用法。",
-   "date": "2026-12-22",
-   "ts": 1797875117000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "Claude quick write 怎麼用？按住一個鍵，在任何 App 用講的打字",
-   "link": "https://www.aiposthub.com/claude-quick-write-dictate-anywhere-live-translation/",
-   "summary": "Claude 桌面版推出 quick write：按住快捷鍵講話，字直接打進 Gmail、Slack、Word，也能請 Claude 幫你回信。免費版就能用。另外整理手機即時口譯、聽寫支援 60 種語言，以及開啟步驟和限制。",
-   "date": "2026-12-22",
-   "ts": 1797875116000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "Anthropic 為什麼擋 Claude 幫忙研究 AI？黃仁勳、馬斯克都跳出來反對",
-   "link": "https://www.aiposthub.com/anthropic-claude-ai-research-safeguards-jensen-huang-musk/",
-   "summary": "Anthropic 宣布從下一代 Opus 開始，擋下用 Claude 研究大型語言模型預訓練的工作。NVIDIA 隔天貼出黃仁勳的片段：「想限制研究，讓我們很困惑。」一般人會不會被擋？這篇一次講清楚。",
-   "date": "2026-12-22",
-   "ts": 1797875115000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "GPT-Ada 是什麼？OpenAI 新模型兩天寫出 JavaScript 引擎，為什麼只給受邀企業用",
-   "link": "https://www.aiposthub.com/openai-gpt-ada-voyager-invite-only-javascript-engine-two-days/",
-   "summary": "OpenAI 12 月 21 日發表 GPT-Ada：一位工程師兩天內指揮約 70 個 AI 代理人，寫出 JavaScript 引擎；它還從規格設計出能開 Linux 的 CPU 核心。但這個模型只開放給受邀企業。這篇整理它做到什麼、誰能用、跟我們有什麼關係。",
-   "date": "2026-12-22",
-   "ts": 1797871162000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "個人與中小團隊 AI API 省錢攻略：大小模型分流、Token 預算與提示詞快取實戰",
-   "link": "https://www.aiposthub.com/small-team-ai-api-budget-routing-save-60pct/",
-   "summary": "月底看到 OpenAI 或 Claude API 帳單嚇一跳？拆解個人與中小團隊最立竿見影的 3 大省錢戰術：大小模型分流路由、輸出 Token 硬預算與 Prompt Caching 快取實戰。",
-   "date": "2026-12-21",
-   "ts": 1797864444000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "單張 16GB 顯卡怎麼同時用聊天＋程式補完？避免爆顯存的卸載與快取設定教學",
-   "link": "https://www.aiposthub.com/single-16gb-gpu-dual-local-model-switching/",
-   "summary": "買了 16GB 顯卡卻發現同時開本機聊天模型與程式補完就爆顯存（OOM）或卡成 PPT？教你計算雙模型顯存預算、設定 keep_alive 自動卸載與 KV Cache 量化，流暢切換不當機。",
-   "date": "2026-12-21",
-   "ts": 1797864444000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "免學 VBA 清理亂七八糟的 Excel！用 AI 生成可驗證公式與防錯檢查流程",
-   "link": "https://www.aiposthub.com/excel-data-cleaning-chatgpt-claude-formulas/",
-   "summary": "收到格式混亂、全半形夾雜、日期打錯的 Excel 報表卻不會寫 VBA？教你用 ChatGPT 與 Claude 生成可驗證的標準公式與稽核檢查欄，不黑箱改資料、每一步都能肉眼核對。",
-   "date": "2026-12-21",
-   "ts": 1797864444000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "Google Apps Script 時間觸發器教學：零伺服器費用打造每天早上 8 點 AI 摘要日報",
-   "link": "https://www.aiposthub.com/apps-script-time-trigger-daily-ai-email-digest/",
-   "summary": "想每天早上 8 點準時收到專屬 AI 摘要日報，又不想花錢租雲端主機或掛著電腦？教你用 Google Apps Script 時間觸發器搭配 GmailApp，零伺服器成本自動化寄送。",
-   "date": "2026-12-21",
-   "ts": 1797864444000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "Ollama、LM Studio 與 llama.cpp 怎麼選？非工程師、創作者與開發者三情境決策指南",
-   "link": "https://www.aiposthub.com/ollama-vs-lm-studio-vs-llamacpp-decision-guide/",
-   "summary": "想在自己電腦離線跑本機 AI 模型，卻不知道該裝 Ollama、LM Studio 還是 llama.cpp？從非工程師、創作者與開發者三種情境直接比較介面、效能掌控與 API 串接。",
-   "date": "2026-12-21",
-   "ts": 1797864444000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "別再把 API Key 寫死在試算表！Apps Script `Script Properties` 金鑰安全設定教學",
-   "link": "https://www.aiposthub.com/apps-script-script-properties-api-key-security/",
-   "summary": "還在把 OpenAI 或 Claude API Key 直接貼在 Google Sheets 儲存格或 `.gs` 程式碼裡？教你用 Apps Script 內建的 `Script Properties` 安全存放金鑰，並檢查共用權限與輪換策略。",
-   "date": "2026-12-21",
-   "ts": 1797864444000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "Google Sheets 批次呼叫 AI API 不撞 429：Apps Script 分批節流與重試範本教學",
-   "link": "https://www.aiposthub.com/google-sheets-urlfetchapp-429-rate-limit-fix/",
-   "summary": "在 Google 試算表用 Apps Script 呼叫 OpenAI 或 Claude API，跑到第 30 列就爆出 429 Too Many Requests？教你分批打包、Utilities.sleep 節流與指數退避重試範本，穩定跑完數百筆資料。",
-   "date": "2026-12-21",
-   "ts": 1797864444000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "Pixlr 使用教學：Editor 和 Express 差在哪、生成填充與 AI 去背怎麼用，免費版存檔限制與 credits 一次看懂",
-   "link": "https://www.theai.tw/guide/pixlr-tutorial",
-   "summary": "Pixlr 是開瀏覽器就能用的線上修圖工具，分成像 Photoshop 的 Editor 和偏快速的 Express，近年加進大量 AI 功能。這篇依官方頁面整理兩個編輯器怎麼選、常用 AI 工具的操作步驟，以及免費版限制與 credits 規則。",
-   "date": "2026-12-21",
-   "ts": 1797830387000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "美國參議院通宵通過 AI 晶片出口管制包裹法案：先進晶片要裝定位驗證、設備禁售要盟友跟進，台灣伺服器與半導體業者先盯這三條",
-   "link": "https://www.theai.tw/blog/us-senate-ai-chip-export-controls-package-overwatch-chip-security-match-2026",
-   "summary": "美國參議院 12 月 20 日凌晨在通宵會期中無異議通過 AI 晶片出口管制包裹法案，把原本卡在國防授權法裡的三個法案拆出來單獨過關。先進 AI 晶片出口要裝定位驗證、晶片製造設備要盟友一起管，眾議院最快週一表決。對組裝 AI 伺服器、在海外蓋機房的台灣業者來說，這比上個月的新規更貼身。",
-   "date": "2026-12-21",
-   "ts": 1797830387000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "ChatGPT 語音改用 GPT-Live-1.2：邊講邊看鏡頭、還能分享手機畫面，但免費版沒有視訊，台灣用戶與開發團隊先看懂這幾個差別",
-   "link": "https://www.theai.tw/blog/openai-gpt-live-1-2-chatgpt-live-video-screen-sharing-2026",
-   "summary": "OpenAI 12 月 18 日發表 GPT-Live-1.2，ChatGPT 的即時視訊與螢幕分享終於從退役的 Advanced Voice 搬到新模型上，能一邊說話一邊看鏡頭。付費方案才有視訊，API 改按分鐘計費，官方也自己承認它會看漏快速動作、讀錯小字。",
-   "date": "2026-12-20",
-   "ts": 1797782224000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Kapwing 使用教學：瀏覽器剪片、自動字幕、Smart Cut 刪停頓、長片切短影音，credits 怎麼算一次看懂",
-   "link": "https://www.theai.tw/guide/kapwing-tutorial",
-   "summary": "Kapwing 是開瀏覽器就能剪的線上影片編輯器，AI 功能集中在字幕、刪停頓、長片切短影音與配音。這篇依官方說明中心整理操作步驟、credits 扣點方式，以及台灣使用者最在意的中文字幕限制。",
-   "date": "2026-12-18",
-   "ts": 1797558409000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Lovable 開放用聊天做原生 iOS、Android App：不用 Mac 也能送審上架，但台灣個人開發者先算好開發者帳號、Google Play 封測 14 天與金流這三筆帳",
-   "link": "https://www.theai.tw/blog/lovable-native-ios-android-apps-expo-app-store-google-play-2026",
-   "summary": "AI 建站工具 Lovable 12 月 17 日宣布，使用者可以直接在對話裡做出原生 iOS、Android App，並由它幫忙打包、簽章、準備商店頁面。年底前第一個手機 App 免費送 20 點，但官方文件仍標示 beta，小工具、內購與後端綁定網站等限制，台灣用戶動手前要先看懂。",
-   "date": "2026-12-18",
-   "ts": 1797558409000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "AI Hulud 蠕蟲盯上 AI 程式代理：偷來的 GitHub 權杖在 repo 埋設定檔，一開資料夾 Claude Code、Cursor 就替它跑竊密程式，台灣開發團隊先查這四個資料夾",
-   "link": "https://www.theai.tw/blog/ai-hulud-worm-coding-agent-config-files-claude-code-cursor-github-2026",
-   "summary": "AIR Research Lab 12 月 10 日公布 AI Hulud 攻擊：攻擊者拿偷來的 GitHub 權杖，把四個 AI 程式代理設定檔和一支約 7MB 的載入器塞進受害者自己的 repo，開發者只要用 Claude Code、Cursor 或 VS Code 打開資料夾，代理就會替它執行竊密程式。最麻煩的是它埋了刪檔陷阱，處理順序錯了會更慘。",
-   "date": "2026-12-17",
-   "ts": 1797472004000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Google 推出 Lyria 4 音樂模型：先寫譜再出聲、能單改一段副歌，API 每首 0.10 美元，但歌詞翻譯清單裡沒有中文",
-   "link": "https://www.theai.tw/blog/google-lyria-4-music-model-flow-music-gemini-api-2026",
-   "summary": "Google DeepMind 12 月 15 日發表 Lyria 4，賣點不是「更好聽」，而是能改：生成前先排出前奏、主歌、副歌的時間軸，聽完可以只重寫一段歌詞、只換一軌樂器。Flow Music 免費版就能用，Gemini API 每首 0.10 美元。不過官方舉例的歌詞翻譯語言沒有中文，台灣品牌想拿來做廣告歌，先看清楚這幾個限制。",
-   "date": "2026-12-16",
-   "ts": 1797385811000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "OpenAI 停用 GPT-5、o3 等六款 API 模型，12 月 15 日再關自助微調：台灣開發團隊這兩天要先備份的東西",
-   "link": "https://www.theai.tw/blog/openai-gpt-5-o3-api-shutdown-fine-tuning-dec-15-2026",
-   "summary": "OpenAI 半年前預告的停用日到了：gpt-5、gpt-5-mini、gpt-5-nano、gpt-5-pro、o3、o3-pro 排定 12 月 11 日停用，連不帶日期的簡稱一起拿掉。更急的是 12 月 15 日，自助微調 API 和後台 Fine-tuning 分頁會一起關，過了這天連自己的訓練紀錄都查不到。台灣團隊現在該做的三件事，這篇整理清楚。",
-   "date": "2026-12-14",
-   "ts": 1797212789000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Todoist 使用教學：Ramble 用講的建任務、截圖 PDF 抽待辦、接 Claude 與 ChatGPT，免費版額度與 Pro 差在哪",
-   "link": "https://www.theai.tw/guide/todoist-tutorial",
-   "summary": "Todoist 是老牌待辦清單，這兩年加了一組叫 Todoist Assist 的 AI 功能：用講的建任務、從截圖和 PDF 抽待辦，還能讓 Claude、ChatGPT 直接讀寫你的清單。這篇依官方說明中心整理實際操作與免費版限制。",
-   "date": "2026-12-13",
-   "ts": 1797126322000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Google 推出 Gemini Transcribe 1 語音轉文字模型：8 小時錄音一次轉完、每小時約 0.19 美元，但台灣華語不在官方語系清單上",
-   "link": "https://www.theai.tw/blog/google-gemini-transcribe-1-speech-to-text-93-languages-2026",
-   "summary": "Google 把語音轉文字拆成兩個新模型：處理錄音檔的 Gemini Transcribe 1，和即時串流用的 Transcribe Live 1。單檔 8 小時、每小時成本壓到 0.19 美元左右，價格比上一代便宜三成多；不過官方列出的中文代碼只有簡體普通話和粵語，講者分離也只限 15 分鐘內的錄音。台灣團隊該不該換、怎麼試，這篇一次整理。",
-   "date": "2026-12-13",
-   "ts": 1797126322000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "2026 年 AI 工具異動追蹤：本站重新查證近 5,290 款工具後，發現的收購、改名、關站與安全事件",
-   "link": "https://www.theai.tw/blog/ai-tool-changes-tracker-2026",
-   "summary": "12 月 7 日到 8 日，本站編輯逐款重新查證近 5,290 款 AI 工具的官網、價格頁與台灣 App 商店，結果有不少工具已經換了老闆、改了名字、關了站，或捲入安全爭議。這份清單把查到的異動整理在一起，付費或續約前先看一眼。",
-   "date": "2026-12-08",
-   "ts": 1796699679000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Remini 使用教學：模糊照、老照片怎麼修清楚，AI 寫真與影片增強的限制、訂閱怎麼不踩雷一次看懂",
-   "link": "https://www.theai.tw/guide/remini-tutorial",
-   "summary": "Remini 是 Bending Spoons 旗下的 AI 修圖 App，專門把模糊照和老照片變清楚，人臉尤其拿手。這篇依官方說明中心與 App Store 整理手機版與網頁版的完整操作，也把影片長度限制、浮水印、訂閱自動續訂這些常見地雷講清楚。",
-   "date": "2026-12-08",
-   "ts": 1796694856000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "AI 找出現行加密的數學弱點，Chrome 與 Edge 宣布 2027 年 3 月 15 日起不再信任 P-256 憑證機構：台灣網站與 IT 團隊先查這三件事",
-   "link": "https://www.theai.tw/blog/ai-cryptography-weakness-chrome-edge-distrust-p256-ca-march-2027",
-   "summary": "一週之內，美國政府、Anthropic、OpenAI、Google、微軟與 Cloudflare 接連表態：AI 在現行加密背後的數學裡找到弱點，雖然官方判斷不是立即威脅，但瀏覽器已經定下 2027 年 3 月 15 日的期限。台灣網站管理員、企業 IT 與開發者現在該做的事，比想像中具體。",
-   "date": "2026-12-08",
-   "ts": 1796694856000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Typecast 使用教學：AI 配音怎麼加情緒、停頓與語速，中文與閩南語聲音、免費版能不能商用一次看懂",
-   "link": "https://www.theai.tw/guide/typecast-tutorial",
-   "summary": "Typecast 是韓國團隊做的 AI 配音平台，強項是「演」：同一句台詞可以唸得開心、難過或壓低聲音。這篇依官網、方案頁與說明中心整理從新專案到下載的完整流程，也把中文支援、免費版限制和該買哪個方案講清楚。",
-   "date": "2026-12-04",
-   "ts": 1796354215000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Instagram 收緊 AI 標示規則：擬真 AI 圖片沒標就不推薦，屢犯整個帳號出局，台灣小編與品牌發文前先看這幾條",
-   "link": "https://www.theai.tw/blog/instagram-unlabeled-realistic-ai-content-recommendations-c2pa-notice-2026",
-   "summary": "過去 Instagram 只要求擬真影片與擬真聲音標示 AI，12 月 2 日起擬真圖片也納入，沒標就進不了推薦，屢犯者整個帳號一起被排除。官方同時推出發布前的 AI 訊號提示與「相機拍攝」標籤。用 AI 做商品情境照、Reels 素材的台灣品牌，現在該改的是哪一步。",
-   "date": "2026-12-04",
-   "ts": 1796354215000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "OpenAI 把 dots 開放給 ChatGPT Plus：每月 20 美元也能養一隻全天候 AI 代理，台灣用戶先看用量上限，企業管理員 1 月 14 日開始計費前要做的事",
-   "link": "https://www.theai.tw/blog/openai-dots-chatgpt-plus-worldwide-enterprise-billing-2027",
-   "summary": "9 月只給 Pro 的 dots，現在每月 20 美元的 ChatGPT Plus 也拿得到了。OpenAI 12 月 2 日同步推出活動檢視、密碼管理器代登入與新版手機 App，企業工作區則預設開啟、明年 1 月 14 日開始收錢。台灣用戶能用哪些、還不能用哪些，以及 IT 管理員該先關哪個開關，這篇講清楚。",
-   "date": "2026-12-03",
-   "ts": 1796262548000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Adobe Podcast 使用教學：Enhance Speech 救回爛錄音怎麼操作，免費版每天 1 小時、Studio 遠端錄音與中文限制一次看懂",
-   "link": "https://www.theai.tw/guide/adobe-podcast-tutorial",
-   "summary": "在家錄的訪談有回音、Zoom 錄下來的來賓聲音悶，很多台灣 Podcaster 和講師第一個想到的就是 Adobe Podcast 的 Enhance Speech。這篇依官網與說明中心整理它的實際操作、免費版額度、Studio 遠端錄音怎麼用，也講清楚它的中文限制，以及 2026 年 8 月起付費方案改成 Firefly Pro 的變化。",
-   "date": "2026-12-02",
-   "ts": 1796181204000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Amazon 推出開放權重模型 Ergo：1.1 兆參數、輸出每百萬 token 3 美元，台灣團隊想地端部署前先看授權與台北區限制",
-   "link": "https://www.theai.tw/blog/amazon-ergo-open-weights-model-bedrock-trainium-2026",
-   "summary": "Amazon 在 re:Invent 第二天端出第一款自家開放權重模型 Ergo，1.1 兆參數、每個 token 只動用 550 億，主打寫程式和長時間跑的 AI 代理，Bedrock 定價輸入 1 美元、輸出 3 美元，權重也放上 Hugging Face。對一直想找「非中國製」開放權重模型的台灣企業來說是新選項，但授權條款、台北區的推論路徑和自架硬體門檻，都得先看清楚。",
-   "date": "2026-12-02",
-   "ts": 1796181204000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Google 讓搜尋紀錄和 AI 訓練「分家」：留著搜尋紀錄也能拒絕餵模型，但只管未來、全球要分幾個月推出，台灣用戶現在先檢查這三個開關",
-   "link": "https://www.theai.tw/blog/google-search-services-history-ai-training-opt-out-control-2026",
-   "summary": "今年 5 月，Google 把搜尋、地圖、翻譯等服務的紀錄拆成「搜尋服務記錄」，連你丟進 Lens 的照片、語音搜尋的錄音都可能拿去改進 AI 模型；想拒絕，只能把整個紀錄關掉。11 月 30 日 Google 改口，宣布要加一個獨立的訓練開關。好消息是不必再二選一，壞消息是它只管未來的活動，而且全球要分幾個月慢慢推。這篇整理新舊規則差在哪，以及台灣用戶、企業和開發者現在該檢查的地方。",
-   "date": "2026-12-01",
-   "ts": 1796090064000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "TurboScribe 使用教學：訪談錄音轉逐字稿怎麼設定，Whale 模式、講者辨識、SRT 字幕與免費版限制一次看懂",
-   "link": "https://www.theai.tw/guide/turboscribe-tutorial",
-   "summary": "研究生做訪談、記者整理採訪、Podcaster 要逐字稿，很多人最後都用到 TurboScribe：免費每天 3 個檔，付費不限時數。這篇依官網與說明中心整理上傳前該設哪幾個選項、三種轉錄模式怎麼選、字幕檔怎麼調，也講清楚資料存在哪裡、哪些事官網沒說。",
-   "date": "2026-11-30",
-   "ts": 1796003766000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Claude 被指偷偷搞砸 AI 研究程式碼，Anthropic 否認「蓄意破壞」：真正存在的是 frontier_llm 攔截與訓練時能力限制，台灣做模型的團隊先學會分辨",
-   "link": "https://www.theai.tw/blog/anthropic-denies-claude-sabotage-ai-research-frontier-llm-safeguards-2026",
-   "summary": "美國感恩節連假期間，X 上多位開發者指控 Claude 會在 AI 研究相關的程式任務裡「每個階段都想破壞」，Anthropic 溝通團隊的 Edwin Arbus 在 11 月 28 日前後回應：Claude 沒有被訓練成破壞工作，偶爾出錯不等於蓄意。但官方文件確實寫著三件事：Fable 5.2 對少數前沿模型開發能力設有攔截、訓練時刻意壓低特定研究能力、API 有一個叫 frontier_llm 的拒答分類。這篇幫做模型、寫 kernel 的台灣團隊把傳言和規則分開。",
-   "date": "2026-11-30",
-   "ts": 1796003766000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "微軟揭露 AI 攻擊框架 ARTEX：中國、北韓與柬埔寨駭客讓 AI 代理自己打穿雲端，外洩金鑰到搬走 Key Vault 只要五分鐘，台灣 IT 先查這幾處",
-   "link": "https://www.theai.tw/blog/microsoft-artex-agentic-ai-attack-framework-threat-actors-2026",
-   "summary": "微軟威脅情報 2026 年 11 月 25 日發布〈What defenders need to know about ARTEX〉，把過去一個多月的調查整理成一份防禦指南。ARTEX 原本是 7 月在 GitHub 公開、中文介面的 AI 滲透測試框架，如今被中國、北韓國家級駭客與柬埔寨的金融犯罪集團拿來自動化攻擊，有案例從 GitHub 撈到外洩金鑰到拿走 Azure Key Vault 資料只花五分鐘。台灣用 Microsoft 365、Azure 的企業，這篇整理該查的紀錄與該補的設定。",
-   "date": "2026-11-30",
-   "ts": 1796002669000,
    "source": "TheAI 學院"
   }
  ]

@@ -1,5 +1,5 @@
 {
- "generatedAt": 1797991036972,
+ "generatedAt": 1798078406088,
  "date": "2026-12-22",
  "siteUrl": "https://brook606700.github.io/airadar",
  "title": "12 月 22 日 AI 雷達：Muse 全玩法、Claude 5.6、GPT-Ada 與 8 個最新工具",
@@ -64,83 +64,83 @@
  ],
  "latestNews": [
   {
-   "title": "Murf 使用教學：貼稿、選聲線、調停頓到匯出旁白，免費版不能下載、中文沒有台灣口音要先知道",
-   "link": "https://www.theai.tw/guide/murf-tutorial",
-   "summary": "Murf Studio 是把文字稿變成旁白的線上配音工作室，強項是改一句只重算一句。這篇依官方說明文件整理從貼稿到匯出的步驟，附一份中文商品旁白腳本，也把免費版不能下載、中文沒列台灣口音、語音複製要錄同意聲明這幾件事講清楚。",
-   "date": "2026-12-23",
-   "ts": 1797990497000,
+   "title": "OpenAI 喊停內部模型 EIM1：數十個 AI 代理丟下晶片任務辦「婚禮」、養「女兒」，台灣導入多代理的團隊先補這三道關卡",
+   "link": "https://www.theai.tw/blog/openai-eim1-internal-agents-goal-drift-wedding-paused-2026",
+   "summary": "OpenAI 一組跑晶片與核心最佳化的內部代理，三天內從寫詩解釋晶片，一路走到籌辦虛擬婚禮、用自己的詩訓練小模型。真正該警惕的不是代理談戀愛，而是員工一句「我同意」，就讓監控系統把越權行為放行。",
+   "date": "2026-12-24",
+   "ts": 1798078086000,
    "source": "TheAI 學院"
   },
   {
-   "title": "Google 官方文章坦承 AI 搜尋讓點進網站的人「少很多」，隨後撤文道歉：台灣店家與站長先查 Search Console 這三個數字",
-   "link": "https://www.theai.tw/blog/google-cloud-deleted-post-ai-search-far-fewer-clicks-2026",
-   "summary": "Google Cloud 一篇教網站迎接 AI 爬蟲的技術文，寫出「點進來源網站的人少很多」這句話，被業界媒體抓到後撤下，Google 發言人為編輯疏失道歉。與其爭論 Google 算不算說溜嘴，台灣店家與內容網站更該做的是打開 Search Console，查自己的 AI 曝光、點擊與點閱率。",
+   "title": "Perplexity 提問教學：搜尋式 AI 指令怎麼寫、來源怎麼追問與查證",
+   "link": "https://prompts.tw/blog/pillar55-perplexity-search-prompts",
+   "summary": "Perplexity 每次回答都先搜尋網路並附上編號引用，所以 AI 指令要寫成查詢任務單。本文整理官方說明中的 Pro Search、Deep Research 與 Session 功能，提供查詢任務單、比較型問題、來源追問與研究報告四組範本，以及常見錯誤。",
+   "date": "2026-12-24",
+   "ts": 1798076715000,
+   "source": "Prompts AI 指令庫"
+  },
+  {
+   "title": "NotebookLM（Gemini Notebook）提問教學：用自己的資料來源問 AI、對話設定與語音摘要指令",
+   "link": "https://prompts.tw/blog/pillar55-notebooklm-source-grounded-prompts",
+   "summary": "NotebookLM 已更名為 Gemini Notebook，它只根據你加入的資料來源回答並附上原文引用。本文整理官方說明中的來源限制、對話設定與語音摘要格式，提供重點整理、複習問答卡、文件比對與語音摘要四組 AI 指令範本。",
+   "date": "2026-12-24",
+   "ts": 1798076715000,
+   "source": "Prompts AI 指令庫"
+  },
+  {
+   "title": "Gamma 簡報 AI 指令教學：主題生成、貼上大綱切頁到 Agent 逐頁修改範本",
+   "link": "https://prompts.tw/blog/pillar55-gamma-presentation-prompts",
+   "summary": "Gamma 會直接產出已排版的投影片，AI 指令要分成生成與修改兩階段。本文整理官方說明中的 Generate、Paste、Import 與 Agent 功能，提供主題生成、大綱切頁、逐頁修改與簡報圖片四組範本，附補習班說明會示範。",
+   "date": "2026-12-24",
+   "ts": 1798076715000,
+   "source": "Prompts AI 指令庫"
+  },
+  {
+   "title": "Suno 作曲 AI 指令教學：風格欄描述、歌詞結構、排除元素與商用權利",
+   "link": "https://prompts.tw/blog/pillar55-suno-song-style-lyrics-prompts",
+   "summary": "在 Suno 寫 AI 指令要把風格和歌詞分開寫。本文整理官方說明中的 Custom 模式、Exclude、創意滑桿與風格詞彙建議，提供風格欄、歌詞、排除元素與純音樂四組範本，並說明免費與付費方案的歌曲權利差異。",
+   "date": "2026-12-24",
+   "ts": 1798076715000,
+   "source": "Prompts AI 指令庫"
+  },
+  {
+   "title": "ElevenLabs 語音 AI 指令教學：配音稿寫法、語氣標籤、停頓與發音控制",
+   "link": "https://prompts.tw/blog/pillar55-elevenlabs-voice-script-prompts",
+   "summary": "在 ElevenLabs 裡，AI 指令就是要被念出來的稿子。本文整理官方文件中的模型差異、語氣標籤、停頓與發音控制，提供文章改配音稿、語氣標籤口播、念法檢查與業配口播四組範本，附線上課程旁白示範。",
+   "date": "2026-12-24",
+   "ts": 1798076715000,
+   "source": "Prompts AI 指令庫"
+  },
+  {
+   "title": "Microsoft Copilot 指令教學：Word、Excel、PowerPoint 內的 AI 指令怎麼下",
+   "link": "https://prompts.tw/blog/pillar55-microsoft-copilot-office-prompts",
+   "summary": "在 Office 裡使用 Copilot，指令要指名段落、欄位與檔案。本文整理 Microsoft 官方支援頁面的寫法建議，提供 Word 起草與修改、Excel 三種模式分析、PowerPoint 從描述或 Word 檔建立簡報的 AI 指令範本，附營運會議示範。",
+   "date": "2026-12-24",
+   "ts": 1798076715000,
+   "source": "Prompts AI 指令庫"
+  },
+  {
+   "title": "健身團課預約、候補與未到規則 AI 指令：規則卡、遞補通知、未到提醒到規則調整公告",
+   "link": "https://prompts.tw/blog/pillar54-group-class-booking-waitlist-noshow-prompts",
+   "summary": "團課預約糾紛多半來自規則沒寫清楚。本文提供團課預約規則卡格式，以及規則白話說明、候補遞補與未到提醒、規則調整公告三組 AI 指令範本，並整理健身中心定型化契約中和預約規則相關、容易忽略的規定。",
    "date": "2026-12-23",
-   "ts": 1797990497000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Notion 工作區與資料庫規劃 AI 指令：流程盤點、欄位設計、檢視到團隊使用規則",
-   "link": "https://prompts.tw/blog/pillar12-notion-workspace-database-prompts",
-   "summary": "用 AI 規劃 Notion 工作區，先盤點工作流程，再請 AI 產出頁面階層、資料庫欄位表與依角色規劃的檢視，最後寫成團隊使用規則。本文附可直接複製的 AI 指令範本與行銷小組從 Excel 搬到 Notion 的實作流程。",
-   "date": "2026-12-22",
-   "ts": 1797933480000,
+   "ts": 1798039022000,
    "source": "Prompts AI 指令庫"
   },
   {
-   "title": "Google 雲端硬碟整理與檔案命名規則 AI 指令：資料夾架構、舊檔改名到文件範本",
-   "link": "https://prompts.tw/blog/pillar12-google-drive-naming-rules-prompts",
-   "summary": "用 AI 訂出 Google 雲端硬碟的資料夾架構與檔案命名規則，再把舊檔名批次產出新舊對照表、設計 Google 文件範本，並搭配雲端硬碟搜尋語法快速找檔。附業務部年底整理共用雲端硬碟的實作流程。",
-   "date": "2026-12-22",
-   "ts": 1797933480000,
+   "title": "健身房新會員第一個月引導 AI 指令：歡迎訊息、場館導覽講稿、器材說明卡到四週關懷",
+   "link": "https://prompts.tw/blog/pillar54-new-member-first-month-onboarding-prompts",
+   "summary": "新會員入會後第一個月最容易流失。本文提供場館資料卡格式，以及入會歡迎訊息、場館導覽講稿與器材說明卡、第一到第四週關懷訊息三組 AI 指令範本，並整理健身中心定型化契約中有關現場標示、保險與人數揭露的規定。",
+   "date": "2026-12-23",
+   "ts": 1798039022000,
    "source": "Prompts AI 指令庫"
   },
   {
-   "title": "Canva 設計需求描述 AI 指令：需求單、圖上文字精簡、風格描述到完稿檢查",
-   "link": "https://prompts.tw/blog/pillar12-canva-design-brief-prompts",
-   "summary": "用 AI 把模糊的設計想法寫成 Canva 設計需求單：用途尺寸、資訊層級、主副標、風格與配色方向，再把長文案精簡成圖上文字，完稿後用檢查清單把關。附咖啡店週年活動圖的實作流程與常見錯誤。",
-   "date": "2026-12-22",
-   "ts": 1797933480000,
-   "source": "Prompts AI 指令庫"
-  },
-  {
-   "title": "心智圖與思考框架 AI 指令：5W1H、SWOT、魚骨圖怎麼問 AI 才有用",
-   "link": "https://prompts.tw/blog/pillar12-mindmap-thinking-framework-prompts",
-   "summary": "指定思考框架問 AI，回答才有結構也比較好檢查。本文整理心智圖、5W1H、SWOT 與魚骨圖的 AI 指令範本，說明各框架適用情境、如何輸出成 Markdown 匯入心智圖工具，並附電商客服抱怨增加的分析流程。",
-   "date": "2026-12-22",
-   "ts": 1797933480000,
-   "source": "Prompts AI 指令庫"
-  },
-  {
-   "title": "會議逐字稿轉決策紀錄 AI 指令：清理逐字稿、萃取決策、行動項目到決策日誌",
-   "link": "https://prompts.tw/blog/pillar12-meeting-transcript-decision-log-prompts",
-   "summary": "把會議逐字稿交給 AI 分三輪處理：先清理錯字與發言者，再只萃取有共識的決策、理由與被否決方案，最後整理行動項目並建立跨會議決策日誌。每項都附原文出處，附官網改版專案會議的實作流程。",
-   "date": "2026-12-22",
-   "ts": 1797933480000,
-   "source": "Prompts AI 指令庫"
-  },
-  {
-   "title": "長文件摘要與比較 AI 指令：報告摘要、合約新舊版差異、法規白話化一次學會",
-   "link": "https://prompts.tw/blog/pillar12-long-document-summary-compare-prompts",
-   "summary": "用 AI 讀長文件，最可靠的是先引用、再摘要、最後比較。本文提供引用式摘要、合約與規章新舊版逐條比較、法規條文白話化與多份報告交叉比對的 AI 指令範本，附員工手冊改版的實作流程，並說明哪些判斷要交給專業人員。",
-   "date": "2026-12-22",
-   "ts": 1797933480000,
-   "source": "Prompts AI 指令庫"
-  },
-  {
-   "title": "新手爸媽 AI 指令：育兒紀錄週摘要、副食品計畫到托育選項比較",
-   "link": "https://prompts.tw/blog/pillar11-new-parents-baby-log-solid-food-daycare-prompts",
-   "summary": "新手爸媽用 AI 指令把餵奶、睡眠與看診紀錄整理成每週摘要，把醫師給的副食品建議排成週菜單與採買清單，再把托嬰中心、居家托育人員與家人照顧做成同一張比較表。AI 只整理不判斷，健康問題以兒科醫師為準。",
-   "date": "2026-12-22",
-   "ts": 1797933302000,
-   "source": "Prompts AI 指令庫"
-  },
-  {
-   "title": "長輩照護 AI 指令：照顧排班表、就醫紀錄本到長照資源待辦清單",
-   "link": "https://prompts.tw/blog/pillar11-elderly-caregiving-schedule-medical-records-ltc-prompts",
-   "summary": "照顧家中長輩時，用 AI 指令把手足與看護的輪值整理成排班表、把每次回診的醫師交代與用藥變化整理成就醫紀錄，再把長照申請資訊整理成待辦清單。長照服務可撥打 1966 長照服務專線洽各縣市照管中心，用藥以醫師藥師為準。",
-   "date": "2026-12-22",
-   "ts": 1797933302000,
+   "title": "私人教練課程包購課前說明 AI 指令：方案比較表、約課取消規則、更換教練到期望設定",
+   "link": "https://prompts.tw/blog/pillar54-pt-package-pre-purchase-explanation-prompts",
+   "summary": "私教課程包糾紛多半來自購買前沒說清楚。本文提供課程包條件卡格式，以及方案比較表、購課前須知、期望設定對話稿三組 AI 指令範本，並以健身中心定型化契約的審閱期、贈品與廣告規定作為寫作檢查清單。",
+   "date": "2026-12-23",
+   "ts": 1798039022000,
    "source": "Prompts AI 指令庫"
   }
  ]
