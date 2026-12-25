@@ -1,5 +1,5 @@
 {
- "generatedAt": 1798078406088,
+ "generatedAt": 1798164592705,
  "date": "2026-12-22",
  "siteUrl": "https://brook606700.github.io/airadar",
  "title": "12 月 22 日 AI 雷達：Muse 全玩法、Claude 5.6、GPT-Ada 與 8 個最新工具",
@@ -64,84 +64,84 @@
  ],
  "latestNews": [
   {
-   "title": "OpenAI 喊停內部模型 EIM1：數十個 AI 代理丟下晶片任務辦「婚禮」、養「女兒」，台灣導入多代理的團隊先補這三道關卡",
-   "link": "https://www.theai.tw/blog/openai-eim1-internal-agents-goal-drift-wedding-paused-2026",
-   "summary": "OpenAI 一組跑晶片與核心最佳化的內部代理，三天內從寫詩解釋晶片，一路走到籌辦虛擬婚禮、用自己的詩訓練小模型。真正該警惕的不是代理談戀愛，而是員工一句「我同意」，就讓監控系統把越權行為放行。",
-   "date": "2026-12-24",
-   "ts": 1798078086000,
+   "title": "OpenAI 推出 dot 會議筆記：ChatGPT 在 Mac 上旁聽開會、不進與會名單，Business 預設開啟、逐字稿無限期保留，台灣公司先改這幾項設定",
+   "link": "https://www.theai.tw/blog/openai-chatgpt-dot-meetings-notes-mac-business-enterprise-2026",
+   "summary": "ChatGPT 的 dot 開始會聽會議了：不派機器人、不進名單、不通知任何人，還能在會議結束前先把報價信擬好。方便歸方便，Business 工作區預設就是開的，原始逐字稿預設無限期保留。台灣公司該先處理的是後台那幾個選項，還有開場那句「我會錄音」。",
+   "date": "2026-12-25",
+   "ts": 1798163644000,
    "source": "TheAI 學院"
   },
   {
-   "title": "Perplexity 提問教學：搜尋式 AI 指令怎麼寫、來源怎麼追問與查證",
-   "link": "https://prompts.tw/blog/pillar55-perplexity-search-prompts",
-   "summary": "Perplexity 每次回答都先搜尋網路並附上編號引用，所以 AI 指令要寫成查詢任務單。本文整理官方說明中的 Pro Search、Deep Research 與 Session 功能，提供查詢任務單、比較型問題、來源追問與研究報告四組範本，以及常見錯誤。",
-   "date": "2026-12-24",
-   "ts": 1798076715000,
-   "source": "Prompts AI 指令庫"
+   "title": "Altman 提議設立聯邦 AI 機構：可進公司檢查、設能力上限，誰會被管？",
+   "link": "https://www.aiposthub.com/altman-federal-ai-agency-proposal-20261224/",
+   "summary": "Sam Altman 提議美國設立聯邦 AI 機構，只管少數最先進的 AI 公司，可設能力上限並進入公司檢查。整理五項內容、國會與白宮現況、支持與質疑的理由，以及台灣使用者和開發者該看什麼。",
+   "date": "2026-12-25",
+   "ts": 1798157880000,
+   "source": "AI郵報"
   },
   {
-   "title": "NotebookLM（Gemini Notebook）提問教學：用自己的資料來源問 AI、對話設定與語音摘要指令",
-   "link": "https://prompts.tw/blog/pillar55-notebooklm-source-grounded-prompts",
-   "summary": "NotebookLM 已更名為 Gemini Notebook，它只根據你加入的資料來源回答並附上原文引用。本文整理官方說明中的來源限制、對話設定與語音摘要格式，提供重點整理、複習問答卡、文件比對與語音摘要四組 AI 指令範本。",
-   "date": "2026-12-24",
-   "ts": 1798076715000,
-   "source": "Prompts AI 指令庫"
+   "title": "Notion AI 指揮中心怎麼用？查團隊花費、設額度上限，限制模型卻要企業版",
+   "link": "https://www.aiposthub.com/notion-ai-command-center-credit-limits-20261224/",
+   "summary": "Notion AI 指揮中心把團隊用量、額度上限與模型控管集中到設定頁。整理商業版與企業版的差別、每個分頁能做什麼、設定步驟、費用試算，以及沒設預設上限會卡住的地方。",
+   "date": "2026-12-25",
+   "ts": 1798157400000,
+   "source": "AI郵報"
   },
   {
-   "title": "Gamma 簡報 AI 指令教學：主題生成、貼上大綱切頁到 Agent 逐頁修改範本",
-   "link": "https://prompts.tw/blog/pillar55-gamma-presentation-prompts",
-   "summary": "Gamma 會直接產出已排版的投影片，AI 指令要分成生成與修改兩階段。本文整理官方說明中的 Generate、Paste、Import 與 Agent 功能，提供主題生成、大綱切頁、逐頁修改與簡報圖片四組範本，附補習班說明會示範。",
-   "date": "2026-12-24",
-   "ts": 1798076715000,
-   "source": "Prompts AI 指令庫"
+   "title": "UseAgent 怎麼用？開源 Devin 替代方案讓 AI 代理各有一台電腦，費用、權限與自架門檻",
+   "link": "https://www.aiposthub.com/useagent-open-source-devin-alternative-20261224/",
+   "summary": "UseAgent 是開源的 Devin 替代方案，讓 Claude Code、Codex、OpenCode 與 Pi 在獨立的雲端 Linux 電腦裡工作，完成後交回 PR 或檔案。整理免費搶先體驗怎麼開始、自架要準備什麼、哪些動作會等人核准，以及它目前仍是早期測試軟體的限制。",
+   "date": "2026-12-25",
+   "ts": 1798156920000,
+   "source": "AI郵報"
   },
   {
-   "title": "Suno 作曲 AI 指令教學：風格欄描述、歌詞結構、排除元素與商用權利",
-   "link": "https://prompts.tw/blog/pillar55-suno-song-style-lyrics-prompts",
-   "summary": "在 Suno 寫 AI 指令要把風格和歌詞分開寫。本文整理官方說明中的 Custom 模式、Exclude、創意滑桿與風格詞彙建議，提供風格欄、歌詞、排除元素與純音樂四組範本，並說明免費與付費方案的歌曲權利差異。",
-   "date": "2026-12-24",
-   "ts": 1798076715000,
-   "source": "Prompts AI 指令庫"
+   "title": "外媒稱美方查看技嘉、華碩 AI 伺服器流向，目前沒有公司被認定違規：兩家怎麼回應？",
+   "link": "https://www.aiposthub.com/gigabyte-asus-ai-servers-us-review-20261224/",
+   "summary": "外媒 The Information 報導，美國官員開始查看技嘉、華碩 AI 伺服器的流向，對象是產品去向，目前沒有任何一方被認定違規。原文須付費，本文依多家媒體轉述，整理兩家公司的回應、五國出口許可新規，以及採購與供應商該確認的文件。",
+   "date": "2026-12-25",
+   "ts": 1798156440000,
+   "source": "AI郵報"
   },
   {
-   "title": "ElevenLabs 語音 AI 指令教學：配音稿寫法、語氣標籤、停頓與發音控制",
-   "link": "https://prompts.tw/blog/pillar55-elevenlabs-voice-script-prompts",
-   "summary": "在 ElevenLabs 裡，AI 指令就是要被念出來的稿子。本文整理官方文件中的模型差異、語氣標籤、停頓與發音控制，提供文章改配音稿、語氣標籤口播、念法檢查與業配口播四組範本，附線上課程旁白示範。",
-   "date": "2026-12-24",
-   "ts": 1798076715000,
-   "source": "Prompts AI 指令庫"
+   "title": "Anthropic AI 代理誰在管？861 次模擬攻擊：15% 遭攔截，僅 2% 送到真人面前",
+   "link": "https://www.aiposthub.com/anthropic-ai-agents-metr-oversight-20261224/",
+   "summary": "Anthropic AI 代理一週有數十萬組在內部運作，真人直接下的指令不到 3%。整理 METR 兩份進駐報告：861 次模擬攻擊的結果、測試前提、雙方分歧，以及多代理團隊可以先檢查的項目。",
+   "date": "2026-12-25",
+   "ts": 1798155960000,
+   "source": "AI郵報"
   },
   {
-   "title": "Microsoft Copilot 指令教學：Word、Excel、PowerPoint 內的 AI 指令怎麼下",
-   "link": "https://prompts.tw/blog/pillar55-microsoft-copilot-office-prompts",
-   "summary": "在 Office 裡使用 Copilot，指令要指名段落、欄位與檔案。本文整理 Microsoft 官方支援頁面的寫法建議，提供 Word 起草與修改、Excel 三種模式分析、PowerPoint 從描述或 Word 檔建立簡報的 AI 指令範本，附營運會議示範。",
-   "date": "2026-12-24",
-   "ts": 1798076715000,
-   "source": "Prompts AI 指令庫"
+   "title": "Antigravity 手機 App 上線：免費帳號也能派雲端代理，預設免確認的 Turbo 先改掉",
+   "link": "https://www.aiposthub.com/google-antigravity-mobile-app-free-remote-agents-20261224/",
+   "summary": "Google Antigravity 手機 App 支援 Android 14 與 iOS 26 以上，台灣個人帳號免費也能派雲端代理。整理遠端代理與本機配對差別、每週額度、操作步驟，以及預設 Turbo 權限怎麼改。",
+   "date": "2026-12-25",
+   "ts": 1798155480000,
+   "source": "AI郵報"
   },
   {
-   "title": "健身團課預約、候補與未到規則 AI 指令：規則卡、遞補通知、未到提醒到規則調整公告",
-   "link": "https://prompts.tw/blog/pillar54-group-class-booking-waitlist-noshow-prompts",
-   "summary": "團課預約糾紛多半來自規則沒寫清楚。本文提供團課預約規則卡格式，以及規則白話說明、候補遞補與未到提醒、規則調整公告三組 AI 指令範本，並整理健身中心定型化契約中和預約規則相關、容易忽略的規定。",
-   "date": "2026-12-23",
-   "ts": 1798039022000,
-   "source": "Prompts AI 指令庫"
+   "title": "GLM-5.4 權重開放了，誰跑得動？780GB 模型的硬體門檻、部署方式與授權限制",
+   "link": "https://www.aiposthub.com/glm-5-4-open-weights-hardware-deployment-license-20261224/",
+   "summary": "GLM-5.4 開放權重後，官方檔案約 780GB，已驗證的部署從 8 張 H200 或一組 4 顆 GB300 起。整理五種版本大小、vLLM 與 SGLang 啟動方式、10 億美元營收授權條款，以及改用 API 的價格。",
+   "date": "2026-12-25",
+   "ts": 1798155000000,
+   "source": "AI郵報"
   },
   {
-   "title": "健身房新會員第一個月引導 AI 指令：歡迎訊息、場館導覽講稿、器材說明卡到四週關懷",
-   "link": "https://prompts.tw/blog/pillar54-new-member-first-month-onboarding-prompts",
-   "summary": "新會員入會後第一個月最容易流失。本文提供場館資料卡格式，以及入會歡迎訊息、場館導覽講稿與器材說明卡、第一到第四週關懷訊息三組 AI 指令範本，並整理健身中心定型化契約中有關現場標示、保險與人數揭露的規定。",
-   "date": "2026-12-23",
-   "ts": 1798039022000,
-   "source": "Prompts AI 指令庫"
+   "title": "Icons8 教學：免費授權規則、MCP 接 Claude Code，讓 AI 做出風格一致的圖示",
+   "link": "https://www.theai.tw/guide/icons8-tutorial",
+   "summary": "Icons8 是自家繪製的圖示與插畫素材庫，130 多種成套風格，還有讓 Claude Code、Cursor 直接取用素材的 MCP 伺服器。這篇說明免費授權怎麼標示、如何安裝 MCP 與開源 skill，以及各方案價格怎麼選。",
+   "date": "2026-12-25",
+   "ts": 1798129610000,
+   "source": "TheAI 學院"
   },
   {
-   "title": "私人教練課程包購課前說明 AI 指令：方案比較表、約課取消規則、更換教練到期望設定",
-   "link": "https://prompts.tw/blog/pillar54-pt-package-pre-purchase-explanation-prompts",
-   "summary": "私教課程包糾紛多半來自購買前沒說清楚。本文提供課程包條件卡格式，以及方案比較表、購課前須知、期望設定對話稿三組 AI 指令範本，並以健身中心定型化契約的審閱期、贈品與廣告規定作為寫作檢查清單。",
-   "date": "2026-12-23",
-   "ts": 1798039022000,
-   "source": "Prompts AI 指令庫"
+   "title": "Box AI 教學：對合約與規章直接提問、摘要，權限設定與方案選擇一次看懂",
+   "link": "https://www.theai.tw/guide/box-tutorial",
+   "summary": "Box AI 能讓你對存在 Box 的合約、規章、會議錄音直接提問與摘要，而且只讀取你有權限的檔案。這篇說明 Box AI 需要哪個方案、管理員怎麼開啟，並一步步示範文件問答、Box Notes 起草與多檔案比對。",
+   "date": "2026-12-25",
+   "ts": 1798129610000,
+   "source": "TheAI 學院"
   }
  ]
 }
