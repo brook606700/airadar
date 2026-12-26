@@ -1,5 +1,5 @@
 {
- "generatedAt": 1798164592705,
+ "generatedAt": 1798250450254,
  "date": "2026-12-22",
  "siteUrl": "https://brook606700.github.io/airadar",
  "title": "12 月 22 日 AI 雷達：Muse 全玩法、Claude 5.6、GPT-Ada 與 8 個最新工具",
@@ -64,84 +64,84 @@
  ],
  "latestNews": [
   {
-   "title": "OpenAI 推出 dot 會議筆記：ChatGPT 在 Mac 上旁聽開會、不進與會名單，Business 預設開啟、逐字稿無限期保留，台灣公司先改這幾項設定",
-   "link": "https://www.theai.tw/blog/openai-chatgpt-dot-meetings-notes-mac-business-enterprise-2026",
-   "summary": "ChatGPT 的 dot 開始會聽會議了：不派機器人、不進名單、不通知任何人，還能在會議結束前先把報價信擬好。方便歸方便，Business 工作區預設就是開的，原始逐字稿預設無限期保留。台灣公司該先處理的是後台那幾個選項，還有開場那句「我會錄音」。",
-   "date": "2026-12-25",
-   "ts": 1798163644000,
+   "title": "荷蘭法院下令 Meta 停售智慧眼鏡：偷拍責任不能全推給使用者，1 月 18 日起每日最高罰 10 萬歐元，台灣買家與企業該看懂這三點",
+   "link": "https://www.theai.tw/blog/netherlands-court-bans-meta-smart-glasses-sales-privacy-2026",
+   "summary": "荷蘭法官認為，把鏡頭藏進一副普通眼鏡、賣給所有人，卻只靠一顆小燈提醒旁人，保護並不夠。禁令立即生效，但沒有禁止民眾使用已經買到的眼鏡。台灣買家不受判決約束，做穿戴裝置的公司卻該把這 35 頁讀完。",
+   "date": "2026-12-26",
+   "ts": 1798249729000,
    "source": "TheAI 學院"
   },
   {
-   "title": "Altman 提議設立聯邦 AI 機構：可進公司檢查、設能力上限，誰會被管？",
-   "link": "https://www.aiposthub.com/altman-federal-ai-agency-proposal-20261224/",
-   "summary": "Sam Altman 提議美國設立聯邦 AI 機構，只管少數最先進的 AI 公司，可設能力上限並進入公司檢查。整理五項內容、國會與白宮現況、支持與質疑的理由，以及台灣使用者和開發者該看什麼。",
-   "date": "2026-12-25",
-   "ts": 1798157880000,
+   "title": "騰訊 Hy World 3 用一句話做出可走動、可編輯的 3D 世界，權重還沒公開先看這些限制",
+   "link": "https://www.aiposthub.com/tencent-hy-world-3-editable-3d-world-model-guide-20261224/",
+   "summary": "騰訊 Hy World 3 能把文字、圖片或全景圖變成可走動、可匯出 Blender 的 3D 場景。整理生成流程、官方評測、試用入口，以及目前沒有公開權重與程式碼、想自架只能先看 HY-World 2.0 的原因。",
+   "date": "2026-12-26",
+   "ts": 1798244280000,
    "source": "AI郵報"
   },
   {
-   "title": "Notion AI 指揮中心怎麼用？查團隊花費、設額度上限，限制模型卻要企業版",
-   "link": "https://www.aiposthub.com/notion-ai-command-center-credit-limits-20261224/",
-   "summary": "Notion AI 指揮中心把團隊用量、額度上限與模型控管集中到設定頁。整理商業版與企業版的差別、每個分頁能做什麼、設定步驟、費用試算，以及沒設預設上限會卡住的地方。",
-   "date": "2026-12-25",
-   "ts": 1798157400000,
+   "title": "Mistral Vibe Max 值得買嗎？74.99 美元 5 倍用量，對照 Claude、ChatGPT",
+   "link": "https://www.aiposthub.com/mistral-vibe-max-plan-price-comparison-20261224/",
+   "summary": "Mistral Vibe Max 方案每月 74.99 美元，用量是 Pro 的 5 倍，適合整天用 AI 寫程式的人。本文以 2026 年 12 月 24 日官方價目，比較 Claude Max、ChatGPT Pro、Gemini Ultra 的月費與倍數基準，並說明每週上限、超額費用與升級時機。",
+   "date": "2026-12-26",
+   "ts": 1798243800000,
    "source": "AI郵報"
   },
   {
-   "title": "UseAgent 怎麼用？開源 Devin 替代方案讓 AI 代理各有一台電腦，費用、權限與自架門檻",
-   "link": "https://www.aiposthub.com/useagent-open-source-devin-alternative-20261224/",
-   "summary": "UseAgent 是開源的 Devin 替代方案，讓 Claude Code、Codex、OpenCode 與 Pi 在獨立的雲端 Linux 電腦裡工作，完成後交回 PR 或檔案。整理免費搶先體驗怎麼開始、自架要準備什麼、哪些動作會等人核准，以及它目前仍是早期測試軟體的限制。",
-   "date": "2026-12-25",
-   "ts": 1798156920000,
+   "title": "SK 海力士徵人研究讓 AI Agent 反覆設計與驗證晶片：職缺要求、CHIA 框架與三星美光做法",
+   "link": "https://www.aiposthub.com/sk-hynix-ai-agent-chip-design-automation-20261224/",
+   "summary": "SK 海力士美國子公司正在找能打造「設計迴圈」的研究員，讓 AI Agent 晶片設計自動反覆模擬與修正。本文讀完官方職缺，說明 CHIA 框架、HBM 團隊徵才、三星與美光進度，以及台灣晶片工程師該準備什麼。",
+   "date": "2026-12-26",
+   "ts": 1798243320000,
    "source": "AI郵報"
   },
   {
-   "title": "外媒稱美方查看技嘉、華碩 AI 伺服器流向，目前沒有公司被認定違規：兩家怎麼回應？",
-   "link": "https://www.aiposthub.com/gigabyte-asus-ai-servers-us-review-20261224/",
-   "summary": "外媒 The Information 報導，美國官員開始查看技嘉、華碩 AI 伺服器的流向，對象是產品去向，目前沒有任何一方被認定違規。原文須付費，本文依多家媒體轉述，整理兩家公司的回應、五國出口許可新規，以及採購與供應商該確認的文件。",
-   "date": "2026-12-25",
-   "ts": 1798156440000,
+   "title": "開源版 Google Workspace？Open Workspace 一行指令試用，上線前先看授權",
+   "link": "https://www.aiposthub.com/open-workspace-self-hosted-google-workspace-alternative-20261224/",
+   "summary": "Open Workspace 把文件、試算表、簡報、雲端硬碟、信箱與聊天放進自架平台，AI 代理也能一起工作。整理一行安裝指令、50 人以下硬體需求、Univer 編輯器授權限制，以及測試版目前不適合正式上線的原因。",
+   "date": "2026-12-26",
+   "ts": 1798242840000,
    "source": "AI郵報"
   },
   {
-   "title": "Anthropic AI 代理誰在管？861 次模擬攻擊：15% 遭攔截，僅 2% 送到真人面前",
-   "link": "https://www.aiposthub.com/anthropic-ai-agents-metr-oversight-20261224/",
-   "summary": "Anthropic AI 代理一週有數十萬組在內部運作，真人直接下的指令不到 3%。整理 METR 兩份進駐報告：861 次模擬攻擊的結果、測試前提、雙方分歧，以及多代理團隊可以先檢查的項目。",
-   "date": "2026-12-25",
-   "ts": 1798155960000,
+   "title": "Voxtral 3.1 更新什麼？54 語言逐字稿每小時 0.21 美元起，兩個資料限制先看",
+   "link": "https://www.aiposthub.com/voxtral-3-1-transcription-tts-pricing-data-residency-20261224/",
+   "summary": "Voxtral 3.1 把轉錄擴大到 54 種語言、加入粵語與 2 GB 長音檔，價格和 Voxtral 3 相同。整理四個模型的分工、每小時費用、API 呼叫方式，以及公開預覽期不適用零資料保留的重要限制。",
+   "date": "2026-12-26",
+   "ts": 1798242360000,
    "source": "AI郵報"
   },
   {
-   "title": "Antigravity 手機 App 上線：免費帳號也能派雲端代理，預設免確認的 Turbo 先改掉",
-   "link": "https://www.aiposthub.com/google-antigravity-mobile-app-free-remote-agents-20261224/",
-   "summary": "Google Antigravity 手機 App 支援 Android 14 與 iOS 26 以上，台灣個人帳號免費也能派雲端代理。整理遠端代理與本機配對差別、每週額度、操作步驟，以及預設 Turbo 權限怎麼改。",
-   "date": "2026-12-25",
-   "ts": 1798155480000,
+   "title": "Luma Build 怎麼用？一句話做出影像工具，Blockout Buddy 排鏡到剪片流程與每月 30 美元起費用",
+   "link": "https://www.aiposthub.com/luma-build-no-code-video-tools-20261224/",
+   "summary": "Luma Build 在 2026 年 12 月 21 日開放搶先體驗，用文字描述就能做出影像工具。本文整理 Blockout Buddy 排鏡、Timeline Editor 剪片的搭配順序、Remix 與更新規則、每月 30 美元起的點數費用，以及哪些人先不用急著付費。",
+   "date": "2026-12-26",
+   "ts": 1798241880000,
    "source": "AI郵報"
   },
   {
-   "title": "GLM-5.4 權重開放了，誰跑得動？780GB 模型的硬體門檻、部署方式與授權限制",
-   "link": "https://www.aiposthub.com/glm-5-4-open-weights-hardware-deployment-license-20261224/",
-   "summary": "GLM-5.4 開放權重後，官方檔案約 780GB，已驗證的部署從 8 張 H200 或一組 4 顆 GB300 起。整理五種版本大小、vLLM 與 SGLang 啟動方式、10 億美元營收授權條款，以及改用 API 的價格。",
-   "date": "2026-12-25",
-   "ts": 1798155000000,
+   "title": "SK 海力士最多拿 100 億美元投資 AI，和蓋記憶體廠是兩筆錢：基金、HYAICO、創投怎麼分",
+   "link": "https://www.aiposthub.com/sk-hynix-10-billion-ai-investment-fund-20261224/",
+   "summary": "SK 海力士公告 2027 年最多出資 100 億美元，透過外部基金投資 AI 與半導體。這筆錢和 54 兆韓元擴廠、美國 AI 公司 HYAICO、SK hynix Ventures 有什麼不同？本文整理用途、時程與對記憶體供應的影響。",
+   "date": "2026-12-26",
+   "ts": 1798241400000,
    "source": "AI郵報"
   },
   {
-   "title": "Icons8 教學：免費授權規則、MCP 接 Claude Code，讓 AI 做出風格一致的圖示",
-   "link": "https://www.theai.tw/guide/icons8-tutorial",
-   "summary": "Icons8 是自家繪製的圖示與插畫素材庫，130 多種成套風格，還有讓 Claude Code、Cursor 直接取用素材的 MCP 伺服器。這篇說明免費授權怎麼標示、如何安裝 MCP 與開源 skill，以及各方案價格怎麼選。",
+   "title": "ZONOS3-Small 開源語音模型：配音、逐字稿、聽懂聲音一次包，官方要求一張 80GB H100",
+   "link": "https://www.aiposthub.com/zonos3-small-open-source-speech-model-h100-guide-20261224/",
+   "summary": "ZONOS3-Small 用一個模型處理語音生成、轉錄與聲音理解，Apache 2.0 可商用，但自架要一張 H100 80GB。整理它和 ZONOS3-Mini 的差別、三種精度的顯存需求、官方安裝指令，以及聲音複製要先取得同意的提醒。",
    "date": "2026-12-25",
-   "ts": 1798129610000,
-   "source": "TheAI 學院"
+   "ts": 1798211880000,
+   "source": "AI郵報"
   },
   {
-   "title": "Box AI 教學：對合約與規章直接提問、摘要，權限設定與方案選擇一次看懂",
-   "link": "https://www.theai.tw/guide/box-tutorial",
-   "summary": "Box AI 能讓你對存在 Box 的合約、規章、會議錄音直接提問與摘要，而且只讀取你有權限的檔案。這篇說明 Box AI 需要哪個方案、管理員怎麼開啟，並一步步示範文件問答、Box Notes 起草與多檔案比對。",
+   "title": "Google 分析 6,000 萬次 Gemini 互動：AI 碰到近八成職業，卻很少涵蓋過半工作",
+   "link": "https://www.aiposthub.com/google-60m-gemini-jobs-study-atlas-2-20261224/",
+   "summary": "Google 的 ATLAS 2.0 報告分析逾 6,000 萬次 Gemini 與搜尋 AI 模式互動，發現最常用的 250 種工作活動出現在 78.2% 的職業，但只在 10.8% 的職業占到工作活動的一半以上。本文說明數字怎麼算、有哪些限制，以及台灣上班族怎麼盤點自己的工作。",
    "date": "2026-12-25",
-   "ts": 1798129610000,
-   "source": "TheAI 學院"
+   "ts": 1798211400000,
+   "source": "AI郵報"
   }
  ]
 }
