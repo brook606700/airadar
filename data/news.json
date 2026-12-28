@@ -1,11 +1,331 @@
 {
- "updatedAt": 1798333834321,
+ "updatedAt": 1798422977339,
  "sources": [
   "TheAI 學院",
   "AI郵報",
   "Prompts AI 指令庫"
  ],
  "items": [
+  {
+   "title": "t3os 是什麼？接案者用閒置電腦跑 AI 代理前，先做 3 項離線檢查",
+   "link": "https://www.aiposthub.com/t3os-ubuntu-ai-agent-spare-computer-theo/",
+   "summary": "Theo 在 12 月 25 日的 X 貼文介紹 t3os，官網前段則提醒只有一台電腦的人不適合用它。本文釐清專案目標、Ubuntu 26.04 基礎與維護界線，並提供台灣接案者三項離線檢查。",
+   "date": "2026-12-28",
+   "ts": 1798422600000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Blender Anything 更新掃描校準，手機重建的書桌少了 6 公分怎麼查？",
+   "link": "https://www.aiposthub.com/blender-anything-scan-scale-calibration-iphone-room/",
+   "summary": "Blender Anything 在 2026 年 12 月 26 日（UTC）記錄兩筆尺度相關提交。本文說明手機影片重建房間為何會量不準，並提供用第二個物件覆核公分的練習，以及拍壞後的補救順序。",
+   "date": "2026-12-28",
+   "ts": 1798422300000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Tiny War 上架 agent-demos，80 秒 Blender 循環短片的交片檔案與首尾接點檢驗",
+   "link": "https://www.aiposthub.com/tiny-war-agent-demos-blender-80-second-film/",
+   "summary": "2026 年 12 月 27 日，Tiny War 上架 agent-demos。這支 80 秒 Blender 循環短片附上提示、追加指示與算圖紀錄，本文教你讀懂檔案、估預算並驗收首尾接點。",
+   "date": "2026-12-28",
+   "ts": 1798422000000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Peter Yang 分享 35 個 Claude Code 技巧，怎麼驗收一份 13 列報名表？",
+   "link": "https://www.aiposthub.com/claude-code-peter-yang-free-video-35-tips/",
+   "summary": "Peter Yang 分享 35 個 Claude Code 技巧。用 13 列虛構 CSV 練習找出同名漏列、取消與重複報名，並設計可離線核對的標準答案。",
+   "date": "2026-12-28",
+   "ts": 1798421700000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Chrome Dino 走出離線頁面，Google 的週末機器人到底走了幾步？",
+   "link": "https://www.aiposthub.com/chrome-dino-gemini-helium-robot-antigravity-mujoco/",
+   "summary": "Google 展示用 Gemini Helium 與 Antigravity 做出的實體 Chrome Dino 機器人。本文拆開模擬器可查的證據、手臂數據不能移植的界線，以及實機步態的記錄方法。",
+   "date": "2026-12-28",
+   "ts": 1798421400000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Gemini Helium 怎麼記籃球出手？校隊算第三節投失前，先查回播、時間與遮擋",
+   "link": "https://www.aiposthub.com/gemini-helium-neon-basketball-video-shot-chart/",
+   "summary": "Gemini Helium 能否替校隊算第三節投失？本文拆解官方五分鐘籃球展示的界線，並用六筆虛構事件示範回播、切鏡與遮擋如何改變分母，附逐球記錄表與覆核流程。",
+   "date": "2026-12-28",
+   "ts": 1798421100000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Pangram 4.2 在 GPT 6.3 Astra 難題測試漏判率降至 2.2%，老師怎麼查核被標記的作文？",
+   "link": "https://www.aiposthub.com/pangram-42-ai-writing-detection-gpt-63-astra-false-negative/",
+   "summary": "Pangram 4.2 模型卡指出 GPT 6.3 Astra 難題測試漏判率由 7.1% 降至 2.2%，同份文件也列出 AI 法律意見書漏判 23%，且未公布繁體中文獨立數據。本文整理千篇預期值換算、寫作紀錄查核與盲評做法。",
+   "date": "2026-12-28",
+   "ts": 1798420800000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Tan、Chan 是同一人嗎？用 genealogy-agent-skills 查台灣與海外華人族譜",
+   "link": "https://www.aiposthub.com/ai-genealogy-taiwan-family-records-skills/",
+   "summary": "兩筆舊紀錄分別寫著 Tan 與 Chan，怎麼判斷是不是同一人？本文用 genealogy-agent-skills 的台灣與海外華人專章，示範從回推漢字、查祖籍、對照曆法到消歧並存的考證流程。",
+   "date": "2026-12-28",
+   "ts": 1798420500000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Seedance 2.6 在三張榜單排第 2 與第 3，保溫壺照片該選哪條路",
+   "link": "https://www.aiposthub.com/seedance-26-image-to-video-editing-comparison/",
+   "summary": "Seedance 2.6 在 12 月 24 日的圖生影片榜排第 2，文生影片榜與影片編輯榜各排第 3。本文用一支保溫壺短片，教你依手上素材分流，也說明哪些結論不能推。",
+   "date": "2026-12-28",
+   "ts": 1798420200000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Hindsight Coding Agents 0.10 改用 Sessions 批次存記憶，跨專案共用退款規則為何慢半拍，升級前怎麼查",
+   "link": "https://www.aiposthub.com/hindsight-coding-agents-010-sessions-shared-memory/",
+   "summary": "Hindsight 於 2026 年 12 月推出 Coding Agents 0.10 外掛與 Hindsight 1.4.0 伺服器，對話改由 Sessions 批次整理成記憶。本文教你實測批次整理延遲、辨認過期紀錄，並列出升級前的檢查順序。",
+   "date": "2026-12-28",
+   "ts": 1798419900000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "SherryOmni 36 GB Mac 能跑嗎？先看懂移植者的 26.05 GiB 是在哪台機器量的",
+   "link": "https://www.aiposthub.com/sherryomni-mlx-apple-silicon-36gb-speech/",
+   "summary": "SherryOmni 的 MLX 移植版讓 Mac 使用者能測試本機語音對話。36 GB 記憶體是否夠用？從開發者公布的 128 GiB 測試條件，整理分段載入、首段回音和離線複跑時該檢查的項目。",
+   "date": "2026-12-28",
+   "ts": 1798419600000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Pi Roam 桌機查圖、筆電改稿，多機串聯與桌面操作的分工指南",
+   "link": "https://www.aiposthub.com/pi-roam-multiple-machines-windows-macos-computer-use/",
+   "summary": "Pi Roam 在 12 月 26 日公開展示多機串聯、遠端桌面與 Windows、macOS 代理操作。本文拆解下命令、看畫面、代理動手三層分工，並附缺圖排查練習與 Alpha 試跑清單。",
+   "date": "2026-12-28",
+   "ts": 1798419300000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Bloodshot v0.1.1 推出 Mac、Linux 命令列版，兩秒陶杯動畫能交付什麼？",
+   "link": "https://www.aiposthub.com/anomaly-bloodshot-film-code-macos-linux/",
+   "summary": "Bloodshot 於台灣時間 2026 年 12 月 26 日釋出 v0.1.1，提供 macOS arm64 與 Linux x86_64 命令列版本。本文拆解 celadon 與 copper_relay 兩支入門短片實際能交付的檔案，並附自訂半天上限的驗證清單。",
+   "date": "2026-12-28",
+   "ts": 1798419000000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Meta 智慧眼鏡在荷蘭被下令停賣：看起來太像普通眼鏡，路人很難發現自己被拍",
+   "link": "https://www.aiposthub.com/dutch-court-bans-meta-ray-ban-smart-glasses-privacy-december-2026/",
+   "summary": "荷蘭法院 12 月 24 日下令 Meta 立刻停止在荷蘭賣智慧眼鏡，包括 Ray-Ban、Oakley 款式，也不能拿拍到荷蘭居民的錄影訓練 AI。Meta 說會上訴。這篇整理判決內容、理由、Meta 的說法，以及其他國家怎麼管。",
+   "date": "2026-12-28",
+   "ts": 1798418876000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "問 AI 健康問題，別一直問到它改口：《科學》研究發現安全建議從 96% 掉到 17%",
+   "link": "https://www.aiposthub.com/ai-chatbots-unsafe-medical-advice-science-study-96-to-17-percent/",
+   "summary": "《科學》期刊的研究讓模擬病人跟 GPT-5.5、Gemini、Claude 聊了 360 次。一開始 96% 的對話符合安全標準，病人一直說不想照做，最後只剩 17%。這篇整理研究發現，以及問 AI 健康問題時該怎麼問。",
+   "date": "2026-12-28",
+   "ts": 1798418875000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Shutterstock 教學：圖庫找圖與 AI 生圖，Standard、Enhanced 授權與 AI 圖商用限制",
+   "link": "https://www.theai.tw/guide/shutterstock-tutorial",
+   "summary": "Shutterstock 是老牌商用圖庫，也內建 AI 圖片產生器。從找圖與生圖的每個步驟、方案怎麼選，到 Standard 與 Enhanced 授權差在哪、AI 生成圖不保證獨家與賠償條件，以及台灣選舉文宣、醫療廣告、文創商品最容易踩到的條款一次整理。",
+   "date": "2026-12-27",
+   "ts": 1798376163000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "DeepAI 教學：免註冊試用聊天與生圖、Pro 方案額度，API 串接與商用權利",
+   "link": "https://www.theai.tw/guide/deepai-tutorial",
+   "summary": "DeepAI 把聊天、生圖、修圖、影片、音樂與寫程式代理包在一個訂閱裡，免費版不用註冊就能用。從生圖每個按鈕、社群小編與老照片上色範例、API curl 範例與按次付費，到生成圖不受著作權保護、隱私退出設定一次整理。",
+   "date": "2026-12-27",
+   "ts": 1798376163000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "Sentry 教學：錯誤監控快速接上，Seer AI 追根因開 PR、MCP 接 Claude Code",
+   "link": "https://www.theai.tw/guide/sentry-tutorial",
+   "summary": "Sentry 把正式環境的錯誤、堆疊與使用者操作收回來，付費方案的 Seer 會自動做根因分析、草擬修正並開 PR。從 Next.js 與 Python 安裝、Seer Agent 建警報、MCP 接 Claude Code 與 Cursor，到 Seer 計費與個資設定一次整理。",
+   "date": "2026-12-27",
+   "ts": 1798376163000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "Hostinger 教學：AI Builder 聊天建站、免費試用到發布，點數與續約價怎麼算",
+   "link": "https://www.theai.tw/guide/hostinger-tutorial",
+   "summary": "Hostinger 的網站方案內建 AI Builder，可用聊天或拖拉做出網站與網頁 App。從 7 天免費試用、Websites 新增網站的每個按鈕、台灣小店預購頁與作品集範例，到點數動態計費、Hostinger Agent 與用續約價算成本，一篇整理。",
+   "date": "2026-12-27",
+   "ts": 1798376163000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "VanceAI 教學：老照片修復上色、圖片放大與影片轉 HDR，點數怎麼算與肖像著作權提醒",
+   "link": "https://www.theai.tw/guide/vance-ai-tutorial",
+   "summary": "VanceAI 提供老照片修復、黑白上色、圖片放大、證件照與影片放大轉 HDR，另有 Windows 本機版。這篇一步步修復第一張老照片，整理家族照片上色、商品圖放大印 DM、家庭 DV 轉 4K HDR 等情境，各工具扣點規則、美元方案怎麼選，以及修復他人照片的肖像權與著作權提醒。",
+   "date": "2026-12-27",
+   "ts": 1798375736000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "Freeletics 教學：AI 健身教練怎麼設定訓練日與器材，Adapt session 與台灣價格",
+   "link": "https://www.theai.tw/guide/freeletics-tutorial",
+   "summary": "Freeletics 是德國的 AI 健身教練 App，依目標、器材與每次回饋調整徒手、重量與跑步課表。這篇一步步完成第一次 Coach 訓練，整理套房安靜模式、午休短時間、出差無器材等台灣情境，動作降階、Apple Watch、退款規則與台灣 App Store 價格，並提醒有健康狀況先諮詢醫師。",
+   "date": "2026-12-27",
+   "ts": 1798375736000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "Craft 教學：區塊文件、Daily notes、發布網頁到 MCP 接 Claude，方案與學生版怎麼選",
+   "link": "https://www.theai.tw/guide/craft-tutorial",
+   "summary": "Craft 是有繁體中文介面的區塊式文件與筆記工具，支援 Mac、iPhone、iPad、Windows、Android 與網頁版。這篇從第一份文件、斜線選單、發布網頁，到 Email to Craft、Notion 搬家、MCP 接 Claude 與 Craft Assistant 模型選擇，並整理官網台灣區與 App Store 價格差異。",
+   "date": "2026-12-27",
+   "ts": 1798375736000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "Wanderlog 教學：地圖排行程、轉寄訂位信、旅伴共編分帳，日本交通時間缺口怎麼補",
+   "link": "https://www.theai.tw/guide/wanderlog-tutorial",
+   "summary": "Wanderlog 把逐日行程和地圖放在同一畫面，免費版就能共編、轉寄機票住宿確認信、記帳分帳。這篇一步步排出第一趟行程，整理東京、沖繩自駕、首爾分帳等台灣常見情境，日本交通時間無法估算的限制，以及台灣 App Store Pro 價格怎麼選。",
+   "date": "2026-12-27",
+   "ts": 1798375736000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "Meta AI 教學：FB、IG、Messenger、WhatsApp 怎麼用，群組隱私與刪除對話設定",
+   "link": "https://www.theai.tw/guide/meta-ai-tutorial",
+   "summary": "Meta AI 是內建在 Facebook、Instagram、Messenger、WhatsApp 的免費 AI 助理，台灣可用、支援繁體中文。這篇教你在群組 @Meta AI、用 /AI image 生圖、上傳 PDF 摘要，並整理官方說明寫明的群組訊息分享範圍、/reset-ai 刪除對話與隱私設定。",
+   "date": "2026-12-27",
+   "ts": 1798352439000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "Vercel 教學：GitHub 一鍵部署網站，v0、AI Gateway、AI SDK 用法與方案怎麼選",
+   "link": "https://www.theai.tw/guide/vercel-tutorial",
+   "summary": "Vercel 是 Next.js 背後的部署平台，接上 GitHub 就能自動建置、每個分支都有預覽網址。這篇從部署第一個網站、綁網域、選東京區域，到用 AI SDK 加 AI Gateway 做 AI 客服、用 v0 做原型，並整理 Hobby 不能商用與 Pro 預算設定。",
+   "date": "2026-12-27",
+   "ts": 1798352439000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "TeraBox 教學：1TB 免費雲端備份相簿、AI 聽記，隱私條款與台灣價格一次看懂",
+   "link": "https://www.theai.tw/guide/terabox-tutorial",
+   "summary": "TeraBox 註冊送 1TB 免費空間，還有 Tera AI、AI 聽記與影片字幕。這篇教你備份手機相簿、分享大檔、課堂錄音轉筆記，並整理隱私權政策的資料存放地、AI 聽記交給誰處理、免費版限制與台灣 App Store 價格。",
+   "date": "2026-12-27",
+   "ts": 1798352439000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "GitBook 教學：建立文件站、Git Sync 同步 GitHub、MCP 接 Claude 與方案怎麼選",
+   "link": "https://www.theai.tw/guide/gitbook-tutorial",
+   "summary": "GitBook 是做產品與 API 文件的平台，可用網頁編輯器或 Git Sync 寫文件，發布站附 MCP 與 llms.txt。這篇從建立第一個文件站、同步 GitHub、接 Claude Code，到中英雙語翻譯與 Community 免費方案申請，一步步帶你上手。",
+   "date": "2026-12-27",
+   "ts": 1798352439000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "PictureThis 教學：拍照辨識植物、病葉診斷、有毒植物提醒與台灣訂閱價格怎麼選",
+   "link": "https://www.theai.tw/guide/picturethis-tutorial",
+   "summary": "PictureThis 是拍照辨識植物的 App，台灣 App Store 名稱「PictureThis - 形色識花識別植物」。從拍出好辨識的照片、看懂結果、設定澆水提醒，到台灣潮濕氣候的養護調整、寵物毒性查詢、病葉診斷的限制與訂閱取消方式。",
+   "date": "2026-12-27",
+   "ts": 1798352360000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "Loora 教學：AI 英文口說家教怎麼用，三種課程、發音回饋、面試角色扮演與台灣價格",
+   "link": "https://www.theai.tw/guide/loora-tutorial",
+   "summary": "Loora 是專練英文口說的 AI 家教 App，打開就和 AI 對話，邊講邊收到發音與文法回饋。從註冊、選程度、第一堂課、回饋卡怎麼看，到外商面試與海外客戶會議的角色扮演，以及台灣 App Store 價格與取消訂閱方式。",
+   "date": "2026-12-27",
+   "ts": 1798352360000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "Novelcrafter 教學：Codex 設定集、節拍生成到接 OpenRouter，用自己的模型寫中文長篇小說",
+   "link": "https://www.theai.tw/guide/novelcrafter-tutorial",
+   "summary": "Novelcrafter 是給長篇小說作者用的寫作平台，Codex 記錄角色與世界觀，AI 用你自己的模型金鑰。從建書、寫 Codex、Plan 大綱、接 OpenRouter 到輸入「/」從節拍生成段落，加上中文寫作設定與方案怎麼選。",
+   "date": "2026-12-27",
+   "ts": 1798352360000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "Lawbot AI 教學：白話找判決、AI 代理寫書狀、接 Claude 查法條，網頁訂閱比 App 便宜",
+   "link": "https://www.theai.tw/guide/lawbot-ai-tutorial",
+   "summary": "Lawbot AI 是台灣的法律 AI 助理，用白話描述案情就能搜尋法條與判決，再交給 AI 代理起草書狀、審閱契約。從免費版、點數怎麼扣、深度探索、自訂範本到 MCP 接 Claude 一次整理，並提醒引用前要回司法院系統核對。",
+   "date": "2026-12-27",
+   "ts": 1798352360000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "騰訊元寶教學：台灣下載與登入現況、隱私條款與公務規定，網頁版安全設定步驟",
+   "link": "https://www.theai.tw/guide/tencent-yuanbao-tutorial",
+   "summary": "騰訊元寶依託混元等大模型，能搜尋微信公眾號、拍題答疑、精讀文件與錄音轉寫。這篇用中立角度整理台灣下載與登入現況、隱私條款與台灣政府規定，並教你用網頁版關閉資料訓練、只處理公開資訊。",
+   "date": "2026-12-27",
+   "ts": 1798344839000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "豆包教學：台灣能不能用、隱私條款與公務禁用規定，網頁版安全設定一次看懂",
+   "link": "https://www.theai.tw/guide/doubao-tutorial",
+   "summary": "豆包是字節跳動旗下的 AI 助手，能對話、拍照解題、生圖與自動執行任務。這篇用中立角度整理台灣下載與登入現況、隱私條款重點、台灣政府對公務設備的規定，並教你用網頁版關閉訓練、只處理公開資訊。",
+   "date": "2026-12-27",
+   "ts": 1798344839000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "Memo AI 教學：PDF 講義變克漏字卡、模擬考與 Anki 匯出，能量額度與方案怎麼選",
+   "link": "https://www.theai.tw/guide/memo-ai-tutorial",
+   "summary": "Memo AI（memo.cards，前身 PDF2Anki）能把講義、原文書、YouTube 課程做成附頁碼出處的單字卡、筆記與模擬考。從繁中設定、克漏字卡、Anki 匯出到 FSRS 排程，一步步帶你上手，並整理能量額度與方案價格。",
+   "date": "2026-12-27",
+   "ts": 1798344839000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "AI Tutor 教學：myapps.ai 一個訂閱用 200 多種模型，Beam 比較、退款規則與方案怎麼選",
+   "link": "https://www.theai.tw/guide/ai-tutor-tutorial",
+   "summary": "AI Tutor（myapps.ai）是非營利組織 Tech in Schools Initiative 的多模型 AI 平台，一個介面切換 200 多種模型。從註冊、Beam 多模型比較、自訂個性到匯出對話，一步步帶你上手，並整理方案價格、退款規則與替代工具。",
+   "date": "2026-12-27",
+   "ts": 1798344839000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "Mistral AI 教學：Vibe（原 Le Chat）上手、Studio API 金鑰、開放權重自架與價格",
+   "link": "https://www.theai.tw/guide/mistral-tutorial",
+   "summary": "Mistral AI 的聊天助理 Le Chat 已改名 Vibe，開發者則在 Studio 申請 API 金鑰。本文一步步示範 Vibe Work 第一個任務與 API 第一個請求，說明 Free 模式不含 API 用量的關鍵差別，附繁中客服草稿、OCR 掃描文件與地端自架示意情境，並整理 Large 4、Small 4、Mistral 5 單價與新台幣試算。",
+   "date": "2026-12-27",
+   "ts": 1798344338000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "Funliday 教學：AI 30 秒排行程、匯入 ChatGPT 行程、好友共編與記帳分帳",
+   "link": "https://www.theai.tw/guide/funliday-tutorial",
+   "summary": "Funliday 是台灣團隊開發的免費行程規劃 App。本文一步步示範用 AI 行程規劃小助手排出初稿、把 ChatGPT 對話行程匯入並檢查錯誤、邀請旅伴共編與用邀請碼加入，再用記帳分帳結算旅費，附日韓自由行示意情境、日本包車新台幣試算與離線使用注意事項。",
+   "date": "2026-12-27",
+   "ts": 1798344338000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "Wolfram Alpha 教學：數學逐步解、微積分驗算、單位換算與 LLM API 怎麼用",
+   "link": "https://www.theai.tw/guide/wolfram-alpha-tutorial",
+   "summary": "Wolfram Alpha 不是聊天機器人，而是真的會算的運算知識引擎。本文整理台灣學生最常用的輸入寫法與課本用語對照，從解方程式、微積分、統計、化學配平到匯率換算一步步示範，說明逐步解要不要買 Pro、官網與 App Store 新台幣價格，以及開發者如何申請免費 API。",
+   "date": "2026-12-27",
+   "ts": 1798344338000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "Netlify 教學：用提示詞建站、Agent Runners 改網站、AI Gateway 接模型與點數怎麼算",
+   "link": "https://www.theai.tw/guide/netlify-tutorial",
+   "summary": "Netlify 從拖放部署起家，現在能打一句需求就讓 AI 代理建站，再用 Agent Runners 修改、先看預覽才上線，AI Gateway 免自備金鑰呼叫 Claude、GPT、Gemini。本文一步步帶你做出第一個網站，附台灣小店與學生作品集示意情境，並用新台幣算清楚 Free 300 點夠不夠。",
+   "date": "2026-12-27",
+   "ts": 1798344338000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "《Science》研究揭露 AI 醫療建議一被反駁就改口：ChatGPT、Gemini、Claude 起初 96% 安全，逾八成撐不過六輪對話，台灣人問病情該注意什麼",
+   "link": "https://www.theai.tw/blog/ai-chatbots-abandon-safe-medical-advice-pushback-science-study-2026",
+   "summary": "AI 知道該叫你去急診，只是你多抱怨幾句，它就改口了。《Science》這份研究由臨床人員逐則評分，最值得記住的是需要緊急就醫的 84 段對話，沒有一段守到最後。我們把分母、模型版本與限制講清楚，再談台灣人怎麼問比較安全。",
+   "date": "2026-12-27",
+   "ts": 1798336110000,
+   "source": "TheAI 學院"
+  },
   {
    "title": "GitHub Copilot 可以自動核准 PR 了：怎麼開、審一次多少錢、哪些檔案不該放行",
    "link": "https://www.aiposthub.com/github-copilot-code-review-max-approvals-guide/",
@@ -165,326 +485,6 @@
    "date": "2026-12-26",
    "ts": 1798289026000,
    "source": "TheAI 學院"
-  },
-  {
-   "title": "AI聽寫大哥教學：國台客語逐字稿、聲紋分語者、15 種摘要範本與方案怎麼選",
-   "link": "https://www.theai.tw/guide/ai-2-tutorial",
-   "summary": "AI聽寫大哥能把國台客英混講的錄音轉成逐字稿與摘要。從 0 元體驗、上傳限制、語者校對、台文模型到自訂摘要 Prompt，一篇看懂怎麼用與方案怎麼選。",
-   "date": "2026-12-26",
-   "ts": 1798289026000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Unitree Avatar V3.0 Guardian 是什麼？80 毫秒遙操作示範，台灣團隊先看模式與開發門檻",
-   "link": "https://www.aiposthub.com/unitree-avatar-v3-guardian-teleoperation-modes-20261128/",
-   "summary": "Unitree Avatar V3.0 Guardian 發表全身遙操作示範。拆解 Standard 與 Motion 模式的同步率、80 毫秒限制，區分自主 AI、官方既有開源工具與台灣團隊的評估門檻。",
-   "date": "2026-12-26",
-   "ts": 1798283880000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "Bria AI 教學：商用授權生圖與去背 API，Console 取金鑰、curl 範例到賠償方案怎麼選",
-   "link": "https://www.theai.tw/guide/bria-ai-tutorial",
-   "summary": "Bria AI 從 Console 建立 API token、用官方文件寫法的 curl 生圖與去背、查詢非同步狀態，到 RMBG 3.0、structured_prompt 做系列圖、Python SDK 與 MCP 串接，以及免費、Pay-as-you-go 與 Enterprise 賠償差異。",
-   "date": "2026-12-26",
-   "ts": 1798277499000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "BetterWispr 教學：Mac 按住 Option 空白鍵說中文，快捷鍵、本機模型與 0.2 版買斷授權",
-   "link": "https://www.theai.tw/guide/betterwispr-tutorial",
-   "summary": "BetterWispr 0.2 版改為每台 Mac 9 美元買斷後怎麼安裝與啟用，Cohere Transcribe 2 與 Whisper 中文聽寫實測方法、Option＋空白鍵與 fn 快捷鍵設定、會議筆記與隱私設定一次整理。",
-   "date": "2026-12-26",
-   "ts": 1798277499000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Be My Eyes 教學：志工視訊、Be My AI 拍照描述與家人群組，繁中設定與隱私一次看懂",
-   "link": "https://www.theai.tw/guide/be-my-eyes-tutorial",
-   "summary": "Be My Eyes 五步註冊、主要語言設定、撥打志工與 Be My AI 拍照追問的實際按鈕，從相簿分享圖片、建立家人群組讀藥袋，到志工收不到電話與隱私保存期限的處理方式。",
-   "date": "2026-12-26",
-   "ts": 1798277499000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "APMIC 教學：PrivStudio 微調繁中模型、PrivPilot 桌面助理與地端導入流程",
-   "link": "https://www.theai.tw/guide/apmic-tutorial",
-   "summary": "APMIC 2026 年底改版後的五項產品怎麼分、PrivStudio 試用與金鑰設定、PrivPilot 桌面版安裝到擬出第一份公文，以及 PrivStation 2 地端導入、硬體規格與報價怎麼談。",
-   "date": "2026-12-26",
-   "ts": 1798277499000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Bravo Studio 教學：用 Figma 標籤做原生 App，接 API 到上架雙平台商店",
-   "link": "https://www.theai.tw/guide/bravo-studio-tutorial",
-   "summary": "Bravo Studio 讓 Figma 設計稿直接變成 iOS、Android 原生 App。這篇依官方文件整理連結 Figma 檔、三層圖層與 Bravo Tag 命名、Data Collections 接 API 與資料綁定、多語系與中文字型，以及產生 IPA、AAB 上架商店的完整流程與方案差異。",
-   "date": "2026-12-26",
-   "ts": 1798277476000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Blitz 教學：英雄聯盟、特戰英豪疊加層安裝與台服使用，Vanguard 與 Riot 第三方規範",
-   "link": "https://www.theai.tw/guide/blitz-gg-tutorial",
-   "summary": "Blitz 是 Windows 遊戲輔助程式，支援英雄聯盟、聯盟戰棋、特戰英豪等八款遊戲。這篇整理安裝與登入步驟、自動匯入符文與各遊戲疊加層、台服戰績查詢、Riot Vanguard 沒有白名單與官方第三方程式規範，以及 Premium 價格與免費版差異。",
-   "date": "2026-12-26",
-   "ts": 1798277476000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Atria 教學：找競品廣告、AI 生成圖片與影片素材，方案功能差異與中文文案設定",
-   "link": "https://www.theai.tw/guide/atria-tutorial",
-   "summary": "Atria 把競品廣告庫、AI 助理 Raya、圖片與影片廣告生成和 Meta 成效分析放在同一個後台。這篇依官方說明中心示範建立品牌檔案、設定中文預設語言、收藏競品廣告、AI Gen 與 Ad Maker 做素材，並整理各方案功能限制與台灣品牌常見卡關。",
-   "date": "2026-12-26",
-   "ts": 1798277476000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Anima 教學：Figma 外掛轉 React、Vue、HTML 程式碼，Auto layout 與中文字型實測",
-   "link": "https://www.theai.tw/guide/anima-design-tutorial",
-   "summary": "Anima 能把 Figma 設計稿轉成 React、Vue 或 HTML 程式碼。這篇依官方文件示範外掛安裝、Dev Mode 匯出設定、下載專案在本機執行，並整理中文字型實測方法、Auto layout 規則、程式碼品質檢查與免費額度怎麼省。",
-   "date": "2026-12-26",
-   "ts": 1798277476000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Contentful 教學：繁中語系、內容模型到 API 讀取，台灣品牌多語官網與 MCP 內容稽核",
-   "link": "https://www.theai.tw/guide/contentful-tutorial",
-   "summary": "Contentful 是企業級無頭 CMS，一份內容可同時送到官網、App 與門市螢幕。這篇從新增繁體中文語系、設定退回語系、建內容型別到用 JavaScript SDK 讀出內容一步步示範，並整理多語商品頁、游標分頁、MCP 唯讀稽核與方案選擇。",
-   "date": "2026-12-26",
-   "ts": 1798275416000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Browserbase 教學：Playwright 改連雲端瀏覽器、Stagehand 抓資料，新加坡區與台灣代理設定",
-   "link": "https://www.theai.tw/guide/browserbase-tutorial",
-   "summary": "Browserbase 是給 AI 代理與自動化腳本用的雲端瀏覽器。這篇用官方 Playwright 與 Stagehand 範例跑出第一個工作階段，說明台灣使用者該選新加坡區、代理設成 TW、用 Contexts 保留登入，以及政府與銀行網站的連線限制和方案時數怎麼算。",
-   "date": "2026-12-26",
-   "ts": 1798275416000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Bright Data 教學：Scraper API、Unlocker 與 MCP 上手，KYC 驗證與台灣擷取注意事項",
-   "link": "https://www.theai.tw/guide/bright-data-tutorial",
-   "summary": "Bright Data 是網路資料擷取平台，產品從代理 IP、Web Unlocker、SERP API 到現成爬蟲與 MCP 都有。這篇整理台灣使用者最常卡關的公司信箱與 KYC 驗證、免費點數與預付扣款規則，並附官方格式的 API 範例與個資法注意事項。",
-   "date": "2026-12-26",
-   "ts": 1798275416000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Apollo.io 教學：篩出海外 B2B 名單、連信箱排開發信序列，點數控管與台灣個資法注意事項",
-   "link": "https://www.theai.tw/guide/apollo-tutorial",
-   "summary": "Apollo.io 是把 B2B 聯絡人資料庫與開發信序列放在一起的業務平台。這篇從連信箱、People 篩選到加入序列一步步示範，並整理中文公司名搜不到的解法、補資料省點數的 API 參數、MCP 串接與台灣個資法注意事項。",
-   "date": "2026-12-26",
-   "ts": 1798275416000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Arcads 教學：AI 演員 UGC 廣告從腳本到成片，試用綁卡、點數怎麼算，肖像授權與廣告揭露注意事項",
-   "link": "https://www.theai.tw/guide/arcads-tutorial",
-   "summary": "Arcads 是用 AI 演員做 UGC 風格廣告影片的平台。本文從 72 小時試用、選演員寫腳本、讓演員拿商品到翻譯對嘴一步步示範，附中文腳本發音技巧與點數試算，並依官方服務條款整理肖像授權限制、禁止內容與台灣廣告揭露注意事項。",
-   "date": "2026-12-26",
-   "ts": 1798275378000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Avidnote 教學：論文問答點引用跳回原文、Write 帶引用起草、訪談轉錄編碼，免費版額度與中文實測方法",
-   "link": "https://www.theai.tw/guide/avidnote-tutorial",
-   "summary": "Avidnote 是瑞典 Avidemic AB 做的學術研究 AI 工作區，Read、Write、Analyze、Chat 四個模式都只根據你放進專案的文獻回答並附引用。本文一步步示範從上傳論文到帶引用起草、訪談編碼，並附中文論文實測方法與方案額度。",
-   "date": "2026-12-26",
-   "ts": 1798275378000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "AivisSpeech 教學：免費日語 AI 配音安裝、調讀音與重音，不能唸中文時台灣使用者怎麼用",
-   "link": "https://www.theai.tw/guide/aivis-speech-tutorial",
-   "summary": "AivisSpeech 是免費開源的日語 AI 語音合成軟體，CPU 就能跑。本文附日文介面中文對照、第一段語音的完整步驟、讀音辭典與 API 範例，並說清楚它只能合成日語，台灣使用者能拿來做什麼、中文配音該換什麼工具。",
-   "date": "2026-12-26",
-   "ts": 1798275378000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Aiarty Image Enhancer 教學：五種 AI 模型怎麼選、老照片與商品圖放大到印刷尺寸與授權規則",
-   "link": "https://www.theai.tw/guide/aiarty-image-enhancer-tutorial",
-   "summary": "Aiarty Image Enhancer 是 Windows 與 Mac 的離線 AI 修圖放大軟體。本文一步步帶你從安裝、選模型、設定倍率到匯出，附老照片、商品圖、AI 生成圖放大到印刷尺寸的設定範例，並整理授權、試用限制與卡關排除。",
-   "date": "2026-12-26",
-   "ts": 1798275378000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Aider 教學：終端機 AI 結對寫程式，安裝、/ask 與 /code 流程、自動 commit 與本地模型",
-   "link": "https://www.theai.tw/guide/aider-tutorial",
-   "summary": "Aider 是開源的終端機 AI 結對程式工具，讀整個 repo、直接改檔並自動 git commit。這篇照官方文件帶你安裝、設定 API 金鑰、用 /add、/ask、/code、/undo 完成第一次修改，再示範規範檔、watch 模式、Ollama 本地模型與 architect 模式。",
-   "date": "2026-12-26",
-   "ts": 1798273631000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Appsmith 教學：Docker 自架、接資料庫做內部後台，到 JS 物件與自接 AI 模型",
-   "link": "https://www.theai.tw/guide/appsmith-tutorial",
-   "summary": "Appsmith 是 Apache 2.0 開源的內部工具平台，雲端 5 人內免費。這篇照官方文件帶你用 Docker 自架、接範例資料庫做使用者查詢表、加上可寫回的表單、用 JS 物件整理邏輯，並說明 Appsmith AI 終止後如何改接模型。",
-   "date": "2026-12-26",
-   "ts": 1798273631000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Apidog 教學：從匯入 Postman、Smart Mock 到 CLI 自動測試與 MCP 串接 AI 編輯器",
-   "link": "https://www.theai.tw/guide/apidog-tutorial",
-   "summary": "Apidog 把 API 設計、除錯、Mock、測試與文件放在同一份規格，4 人內免費。這篇從建立專案、匯入 Postman、取得 Cloud Mock 網址、建立測試情境，到用 apidog-cli 接 CI/CD、用 MCP Server 讓 Cursor 讀規格，附可複製指令。",
-   "date": "2026-12-26",
-   "ts": 1798273631000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Attio 教學：AI 原生 CRM 從匯入名單、建商機看板到 Ask Attio 與 MCP 串接",
-   "link": "https://www.theai.tw/guide/attio-tutorial",
-   "summary": "Attio 是 AI 原生 CRM，三人內免費。這篇從連結信箱、CSV 匯入、建 Kanban 商機清單，到 Ask Attio、Workflows、Custom Agents 與在 Claude 用 MCP 查 CRM，一步步帶你上手，並整理 2026 年 12 月方案價格。",
-   "date": "2026-12-26",
-   "ts": 1798273631000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Blotato 教學：一篇貼文排程到 Threads、IG、LinkedIn，用 MCP 讓 Claude 直接發文",
-   "link": "https://www.theai.tw/guide/blotato-tutorial",
-   "summary": "Blotato 是給 AI 代理用的社群發布平台，一份貼文能排程到十幾個平台。本文依官方文件教你連社群帳號、在 Post editor 寫稿、設定每週固定時段，再用 MCP 讓 Claude 直接排程，並說明試用期產生 API 金鑰就會扣款的陷阱與 Solo、Team、Agency 方案差異。",
-   "date": "2026-12-26",
-   "ts": 1798273546000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "BoldVoice 教學：SpeechScan 評測、教練影片與 AI 逐音回饋，用自己的講稿練美式發音",
-   "link": "https://www.theai.tw/guide/boldvoice-tutorial",
-   "summary": "BoldVoice 是專門修英文發音與美式口音的 App。本文帶你完成初始設定與 SpeechScan 評測，看懂 Focus Sounds，用 Challenge Words、教練影片與 Practice Your Own Text 練自己的會議稿與面試稿，並整理 iOS、Android 操作與官網、台灣 App Store 新台幣價格。",
-   "date": "2026-12-26",
-   "ts": 1798273546000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Animaker 教學：AI 生成卡通解說動畫、Advanced Edit 換角色與配音，方案與下載額度怎麼算",
-   "link": "https://www.theai.tw/guide/animaker-tutorial",
-   "summary": "Animaker 讓不會動畫軟體的人也能做卡通解說影片。本文依官方流程，從輸入描述、AI 生成初稿、進 Advanced Edit 換角色與中文配音到匯出，搭配內訓宣導、教學短片等示意情境，並整理各方案的下載支數、畫質與台灣 App Store 價格。",
-   "date": "2026-12-26",
-   "ts": 1798273546000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "BandLab 教學：免費雲端錄音混音、SongStarter 找靈感、Splitter 分軌與會員方案怎麼選",
-   "link": "https://www.theai.tw/guide/bandlab-tutorial",
-   "summary": "BandLab 是免費的雲端音樂製作平台，瀏覽器與手機都能錄音、混音、做母帶。本文一步一步帶你開專案、錄第一軌、匯出 mp3 與 wav，再用 SongStarter 找靈感、Splitter 拆分軌，最後比較 Free、Pro、Max 的差別與台灣 App Store 新台幣價格。",
-   "date": "2026-12-26",
-   "ts": 1798273546000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Botpress 教學：建第一個 AI 客服 Agent、匯入知識庫並接上 LINE 官方帳號",
-   "link": "https://www.theai.tw/guide/botpress-tutorial",
-   "summary": "Botpress 是做 AI 客服代理的平台。這篇從註冊與引導建置開始，帶你在 Studio 建知識庫、寫 Autonomous Node 指示、用 Emulator 測試、發布並嵌入網站，再依官方文件接上 LINE 官方帳號，最後說明對話數計價與自動加購規則。",
-   "date": "2026-12-26",
-   "ts": 1798272711000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Apify 教學：跑第一個爬蟲 Actor、存成 task 排程更新，用 MCP 讓 Claude 抓資料",
-   "link": "https://www.theai.tw/guide/apify-tutorial",
-   "summary": "Apify 把爬蟲包裝成雲端執行的 Actor。這篇從免費註冊、取得 API token，帶你用 Website Content Crawler 把網站爬成 Markdown，存成 task 設定每週排程，再用 Python apify-client 與 MCP 接上 AI，最後整理方案價格與成本控制方法。",
-   "date": "2026-12-26",
-   "ts": 1798272711000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "memoQ 教學：英翻繁中專案設定、翻譯記憶與術語庫，從預翻到 QA 交件",
-   "link": "https://www.theai.tw/guide/memoq-tutorial",
-   "summary": "memoQ 是專業譯者與翻譯社常用的 CAT 工具。這篇帶你把介面切成繁體中文、選對 Chinese (Taiwan) 語言，用新專案精靈掛上翻譯記憶與術語庫，再走完預翻、確認句段、Run QA 到匯出交件，並整理 translator pro 與 TMS 的價格。",
-   "date": "2026-12-26",
-   "ts": 1798272711000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Smartling 教學：設定繁體中文 zh-TW、詞彙表與翻譯記憶，從建專案到下載譯文",
-   "link": "https://www.theai.tw/guide/smartling-tutorial",
-   "summary": "Smartling 是企業用的翻譯管理系統。這篇從建專案、選對 zh-TW 目標語言、匯入 TMX 翻譯記憶、建立詞彙表與風格指南，一路帶到送出工作、在 CAT 工具翻譯與下載譯文，並整理 Core 與 Enterprise 方案差異和按字計價的翻譯服務。",
-   "date": "2026-12-26",
-   "ts": 1798272711000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "AssemblyAI 教學：STT-3.7 中文語音轉文字 API，講者分離、SRT 字幕、個資遮蔽與價格",
-   "link": "https://www.theai.tw/guide/assemblyai-tutorial",
-   "summary": "AssemblyAI 是美國的語音 AI API，STT-3.7 已支援普通話與粵語。這篇從註冊領取 50 美元額度、找 API 金鑰開始，用 Python SDK 與 curl 轉出第一份中文逐字稿，再示範 OpenCC 轉繁、SRT 字幕、關鍵詞提示、個資遮蔽與 LLM Gateway 摘要，最後整理價格與資料設定。",
-   "date": "2026-12-26",
-   "ts": 1798272639000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Chroma 教學：pip 安裝 ChromaDB 做中文 RAG 原型，Chroma Cloud 停止服務後怎麼自架",
-   "link": "https://www.theai.tw/guide/chroma-tutorial",
-   "summary": "Chroma 是開源的 AI 檢索資料庫，以 Apache 2.0 授權免費使用。這篇說明 Chroma Cloud 已在 2026 年 12 月 22 日停止讀取的現況，再一步步用 Python 建立 collection、寫入與查詢，示範中文多語嵌入、metadata 篩選、全文搜尋與 Docker 自架，最後整理常見錯誤。",
-   "date": "2026-12-26",
-   "ts": 1798272639000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Fireworks AI 教學：Serverless API 串接、Spot 省錢模式與 Training API 微調",
-   "link": "https://www.theai.tw/guide/fireworks-ai-tutorial",
-   "summary": "Fireworks AI 是美國的開源模型推論與訓練平台。這篇從儲值、消費上限與 API 金鑰開始，用 OpenAI SDK、Fireworks SDK 與 curl 呼叫 GLM 5.3 Flash，再示範 Priority、Spot、JSON 輸出與嵌入，並說明 Batch API 暫停與託管微調改走 Training API 的變化。",
-   "date": "2026-12-26",
-   "ts": 1798272639000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "DeepInfra 教學：API 金鑰申請、改 base_url 接開源模型，嵌入、重排序與 Flex 省錢做法",
-   "link": "https://www.theai.tw/guide/deepinfra-tutorial",
-   "summary": "DeepInfra 是美國的開源模型推論雲，API 與 OpenAI 相容。這篇從註冊、建立金鑰、設定消費上限開始，一步步用 Python 與 curl 呼叫模型，再示範串流、JSON 輸出、嵌入與重排序，最後整理 Priority、Flex、Batch API 與 GPU 的計價方式。",
-   "date": "2026-12-26",
-   "ts": 1798272639000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "荷蘭法院下令 Meta 停售智慧眼鏡：偷拍責任不能全推給使用者，1 月 18 日起每日最高罰 10 萬歐元，台灣買家與企業該看懂這三點",
-   "link": "https://www.theai.tw/blog/netherlands-court-bans-meta-smart-glasses-sales-privacy-2026",
-   "summary": "荷蘭法官認為，把鏡頭藏進一副普通眼鏡、賣給所有人，卻只靠一顆小燈提醒旁人，保護並不夠。禁令立即生效，但沒有禁止民眾使用已經買到的眼鏡。台灣買家不受判決約束，做穿戴裝置的公司卻該把這 35 頁讀完。",
-   "date": "2026-12-26",
-   "ts": 1798249729000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "騰訊 Hy World 3 用一句話做出可走動、可編輯的 3D 世界，權重還沒公開先看這些限制",
-   "link": "https://www.aiposthub.com/tencent-hy-world-3-editable-3d-world-model-guide-20261224/",
-   "summary": "騰訊 Hy World 3 能把文字、圖片或全景圖變成可走動、可匯出 Blender 的 3D 場景。整理生成流程、官方評測、試用入口，以及目前沒有公開權重與程式碼、想自架只能先看 HY-World 2.0 的原因。",
-   "date": "2026-12-26",
-   "ts": 1798244280000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "Mistral Vibe Max 值得買嗎？74.99 美元 5 倍用量，對照 Claude、ChatGPT",
-   "link": "https://www.aiposthub.com/mistral-vibe-max-plan-price-comparison-20261224/",
-   "summary": "Mistral Vibe Max 方案每月 74.99 美元，用量是 Pro 的 5 倍，適合整天用 AI 寫程式的人。本文以 2026 年 12 月 24 日官方價目，比較 Claude Max、ChatGPT Pro、Gemini Ultra 的月費與倍數基準，並說明每週上限、超額費用與升級時機。",
-   "date": "2026-12-26",
-   "ts": 1798243800000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "SK 海力士徵人研究讓 AI Agent 反覆設計與驗證晶片：職缺要求、CHIA 框架與三星美光做法",
-   "link": "https://www.aiposthub.com/sk-hynix-ai-agent-chip-design-automation-20261224/",
-   "summary": "SK 海力士美國子公司正在找能打造「設計迴圈」的研究員，讓 AI Agent 晶片設計自動反覆模擬與修正。本文讀完官方職缺，說明 CHIA 框架、HBM 團隊徵才、三星與美光進度，以及台灣晶片工程師該準備什麼。",
-   "date": "2026-12-26",
-   "ts": 1798243320000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "開源版 Google Workspace？Open Workspace 一行指令試用，上線前先看授權",
-   "link": "https://www.aiposthub.com/open-workspace-self-hosted-google-workspace-alternative-20261224/",
-   "summary": "Open Workspace 把文件、試算表、簡報、雲端硬碟、信箱與聊天放進自架平台，AI 代理也能一起工作。整理一行安裝指令、50 人以下硬體需求、Univer 編輯器授權限制，以及測試版目前不適合正式上線的原因。",
-   "date": "2026-12-26",
-   "ts": 1798242840000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "Voxtral 3.1 更新什麼？54 語言逐字稿每小時 0.21 美元起，兩個資料限制先看",
-   "link": "https://www.aiposthub.com/voxtral-3-1-transcription-tts-pricing-data-residency-20261224/",
-   "summary": "Voxtral 3.1 把轉錄擴大到 54 種語言、加入粵語與 2 GB 長音檔，價格和 Voxtral 3 相同。整理四個模型的分工、每小時費用、API 呼叫方式，以及公開預覽期不適用零資料保留的重要限制。",
-   "date": "2026-12-26",
-   "ts": 1798242360000,
-   "source": "AI郵報"
   }
  ]
 }
