@@ -1,11 +1,147 @@
 {
- "updatedAt": 1798422977339,
+ "updatedAt": 1798517232987,
  "sources": [
   "TheAI 學院",
   "AI郵報",
   "Prompts AI 指令庫"
  ],
  "items": [
+  {
+   "title": "Kitesurf 更新：瀏覽器正在變成代理可操作的執行環境",
+   "link": "https://www.aiposthub.com/cloudflare-kitesurf-agentic-browser-webmcp/",
+   "summary": "Cloudflare 更新 Kitesurf，加入 WebMCP、終端機渲染與更完整的網頁標準測試。本文說明代理瀏覽器與一般自動化的差異。",
+   "date": "2026-12-29",
+   "ts": 1798516800000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Claude Desktop 被抓到暗中檢查電腦環境，Anthropic 稱是抓帳號農場的測試、已關閉：哪些有證據、哪些只有官方說法，台灣使用者與 IT 先查版本",
+   "link": "https://www.theai.tw/blog/claude-desktop-umber-finch-device-check-anthropic-2026",
+   "summary": "加密模組、遠端開關、136 個欄位的電腦報告：Claude Desktop 的隱藏檢查確實存在，但「能查什麼」和「真的傳了什麼」是兩回事。Anthropic 說已關閉，測了多少人、資料留多久還沒交代。",
+   "date": "2026-12-29",
+   "ts": 1798508801000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "NVIDIA FLARE Auto-FL 是什麼？讓 AI Agent 自動跑 Federated Learning 研究",
+   "link": "https://www.aiposthub.com/nvidia-flare-auto-fl-ai-agent-research/",
+   "summary": "解析 FLARE Auto-FL 的 program.md、bounded mutation、results.tsv、literature recovery 與 medical VLM 案例。",
+   "date": "2026-12-29",
+   "ts": 1798503480000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Kumo Tabular 把表格變成預測工具：不用重訓模型，企業還要準備什麼？",
+   "link": "https://www.aiposthub.com/nvidia-kumo-tabular-business-prediction-guide/",
+   "summary": "NVIDIA 表格基礎模型降低試做預測的門檻。從資料標記、時間切分與結果覆核，判斷是否適合自己的業務。",
+   "date": "2026-12-29",
+   "ts": 1798503000000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "工廠警報太多怎麼辦？NVIDIA Nemotron 分析 Agent 架構與導入重點",
+   "link": "https://www.aiposthub.com/nvidia-nemotron-industrial-alarm-analysis-agent/",
+   "summary": "NVIDIA 以 Nemotron、NeMo Agent Toolkit、Retriever 與 OpenShell 建立工業警報分析 Agent。拆解證據、專家工具、政策閘門與 MVP。",
+   "date": "2026-12-29",
+   "ts": 1798502520000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Amazon Nova Act 自動化 UX 測試：從文件產生情境、批次執行到分析",
+   "link": "https://www.aiposthub.com/amazon-nova-act-automated-ux-flow-testing/",
+   "summary": "AWS 如何用 Amazon Nova Act 從文件產生測試情境、以 Fargate 平行執行瀏覽器流程，再分析成功率、耗時與 UX friction？",
+   "date": "2026-12-29",
+   "ts": 1798502040000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Raven 0.2：可以改造自己工作流程的多代理系統",
+   "link": "https://www.aiposthub.com/raven-0-2-self-evolving-multi-agent-harness/",
+   "summary": "Raven 0.2 是一套開源多代理系統，加入實驗性的 Curator，能依任務調整代理的記憶、規劃與工具。本文說明它的設計與限制。",
+   "date": "2026-12-29",
+   "ts": 1798501560000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Agentic Vision 是什麼？AWS 用 Bedrock 與 MCP 串起影像理解、搜尋與動作",
+   "link": "https://www.aiposthub.com/aws-agentic-vision-bedrock-mcp-computer-vision-agent/",
+   "summary": "AWS Agentic Vision 範例如何讓 AI Agent 描述、裁切、搜尋並分析圖片與影片？本文拆解 Strands Agents、MCP、Bedrock、Rekognition 與 OpenSearch 架構。",
+   "date": "2026-12-29",
+   "ts": 1798501080000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Claude API 使用者檔案是什麼？替終端客戶綁定 ID，縮小安全處置的範圍",
+   "link": "https://www.aiposthub.com/claude-api-user-profiles-end-customer-enforcement/",
+   "summary": "Anthropic 在 2026 年 10 月 20 日推出 Claude API 使用者檔案（user profiles）。平台業者可替每位終端客戶登記身分，讓安全處置有機會只落在單一客戶。本文說明運作方式、欄位、串接步驟、通知現況與限制。",
+   "date": "2026-12-29",
+   "ts": 1798500600000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Blendi 稱 Manhattan 有 45,167 棟建築，patch 如何區分原作與改版？",
+   "link": "https://www.aiposthub.com/manhattan-blendi-astra-browser-game-patch-remixes/",
+   "summary": "2026 年 12 月 26 日 Blendi 在 X 貼文介紹以 6.3 Astra 製作的 Manhattan 並自述 MIT 授權，同日 patch 更新公開改版命名、搜尋排序與報表規則，並附台灣原創港口紙上驗收練習。",
+   "date": "2026-12-28",
+   "ts": 1798473300000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Ollama Cloud 上架 Clef 2，客服工單怎麼分流、何時交給人工？",
+   "link": "https://www.aiposthub.com/ollama-cloud-clef-2-systemone-decision-model/",
+   "summary": "Ollama Cloud 開放呼叫 Cloudflare 決策模型 Clef 2，解析 systemone 介面與資料邊界、規格落差，並提供台灣客服離線分流演算與拒答評量。",
+   "date": "2026-12-28",
+   "ts": 1798473000000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Perplexity 執行長稱寫程式工具九天破 2 兆 token，每件交付成本怎麼算？",
+   "link": "https://www.aiposthub.com/perplexity-coding-two-trillion-tokens-nine-days-usage/",
+   "summary": "Perplexity 執行長於 2026 年 12 月 27 日稱寫程式工具九天破 2 兆 token，整理公告邊界、Agent API 多代理成本彙整與台灣團隊假想帳本算法。",
+   "date": "2026-12-28",
+   "ts": 1798472700000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "兩人同秒搶最後一盒怎麼辦？Google AI Studio 串接 Cloud SQL 能防團購超賣嗎",
+   "link": "https://www.aiposthub.com/google-ai-studio-build-cloud-sql-postgres-data-demo/",
+   "summary": "Google Cloud Tech 示範在 Google AI Studio 串接 Cloud SQL，本文核對官方文件、免費額度、縮放歸零與區域鎖定規則，並用紙上推演示範台灣小店如何防範團購超賣。",
+   "date": "2026-12-28",
+   "ts": 1798472400000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "馬斯克稱 Grok 4.8 選定 1.8T looped 方案，台灣開發者如何建立驗證基準",
+   "link": "https://www.aiposthub.com/grok-48-looped-model-beta-training-18t-what-is-known/",
+   "summary": "12 月 24 日馬斯克在 X 表示 Grok 4.8 團隊選用 1.8T looped 方案當時正進行強化學習；本文對照 12 月 7 日模型頁，整理台灣團隊事前備妥合成測試集、驗收流程與試算基準的做法。",
+   "date": "2026-12-28",
+   "ts": 1798472100000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "ActionMeshV2 如何讓 3D 模型跟著影片走？先檢查首幀姿勢與授權",
+   "link": "https://www.aiposthub.com/meta-actionmeshv2-motion-transfer-mesh-gpu-license/",
+   "summary": "深入解析 ActionMeshV2 的 128 個表面變形節點機制、網格與 3D 高斯取捨、自拍走動鏡頭免安裝五項檢核演練、分層失敗排查順序、NVIDIA GPU 條件及 FAIR 非商業研究授權邊界。",
+   "date": "2026-12-28",
+   "ts": 1798471800000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Claude Token 在程式碼上真的比較省嗎？繁中、英文與 PDF 用量估算指南",
+   "link": "https://www.aiposthub.com/claude-token-counting-bilingual-code-pdf-estimate/",
+   "summary": "針對 Eric Xu 的 Claude Token 分詞觀察，本文對照 Anthropic 官方文件，整理新版增幅、端點限制與繁中、英文、程式碼及 PDF 的輸入估算規則與紙上試算。",
+   "date": "2026-12-28",
+   "ts": 1798471500000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Google 跟進限制 AI 破密：Gemini 4 Carbon、Neon 不再協助破解主流加密，後量子遷移與教科書題照做，台灣資安團隊和研究生先分清這條線",
+   "link": "https://www.theai.tw/blog/google-gemini-cryptanalysis-safeguards-carbon-neon-2026",
+   "summary": "Anthropic、OpenAI 之後，Google 也替 Gemini 畫了密碼學紅線：想破解主流加密、削弱背後的數學假設，Carbon 與 Neon 會擋；幫你把系統換成後量子加密、讀懂教科書上的攻擊法，照常可以。真正會卡到的，是做密碼理論的研究者。",
+   "date": "2026-12-28",
+   "ts": 1798423509000,
+   "source": "TheAI 學院"
+  },
   {
    "title": "t3os 是什麼？接案者用閒置電腦跑 AI 代理前，先做 3 項離線檢查",
    "link": "https://www.aiposthub.com/t3os-ubuntu-ai-agent-spare-computer-theo/",
@@ -349,142 +485,6 @@
    "date": "2026-12-27",
    "ts": 1798329720000,
    "source": "AI郵報"
-  },
-  {
-   "title": "用 Lovable 做提案：該做網站還是簡報？九段結構、提示詞與分享設定一次整理",
-   "link": "https://www.aiposthub.com/lovable-proposal-website-slides-prompts/",
-   "summary": "用 Lovable 做客戶提案，先決定要網站還是簡報。整理九段提案結構、可直接貼上的提示詞、只讓客戶看到的分享設定，以及免費方案的額度。",
-   "date": "2026-12-27",
-   "ts": 1798329240000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "iPhone 18 Pro Max 和 iPhone Duo 怎麼選？差價 2.5 萬元，差在相機、螢幕與重量",
-   "link": "https://www.aiposthub.com/iphone-18-pro-max-vs-iphone-duo-flagship-comparison-buying-guide-2026/",
-   "summary": "iPhone 18 Pro Max 台灣售價 NT$49,900 起，iPhone Duo NT$74,900 起。本文用 Apple 官方規格比較螢幕、相機、電池、重量與 eSIM 限制，說明哪種人適合買哪一支。",
-   "date": "2026-12-27",
-   "ts": 1798328760000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "Claude 記憶功能怎麼用？它記住什麼、怎麼刪、專案與 Claude Code 有何不同",
-   "link": "https://www.aiposthub.com/claude-memory-settings-chat-projects-code-guide/",
-   "summary": "Claude 的記憶預設是開啟的，刪掉對話不會刪掉記憶。整理查看與刪除步驟、敏感話題設定、專案記憶，以及 Claude Code 和 API 的做法。",
-   "date": "2026-12-27",
-   "ts": 1798328280000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "GitHub Copilot Fusion 怎麼選？Standard、High、Max 差別、計費方式與 12/31 前的 7 折",
-   "link": "https://www.aiposthub.com/github-copilot-fusion-multi-model-routing-cost-guide/",
-   "summary": "Copilot Fusion 會自動幫你挑選模型。整理 Standard、High、Max 的差別、實際怎麼計費、付費方案 7 折到 12 月 31 日，以及什麼時候該自己選模型。",
-   "date": "2026-12-27",
-   "ts": 1798327800000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "Inkling 2 Mini GSQ-RCO 是什麼？26B 模型壓到 9–11GB，12GB 顯卡先看這些條件",
-   "link": "https://www.aiposthub.com/inkling-2-mini-gsq-rco-gguf-12gb-gpu/",
-   "summary": "ISTA 推出 Inkling 2 Mini GSQ-RCO 四種 GGUF 量化權重。解析99.2%測試口徑、9–11GB檔案與顯卡記憶體差別，以及 llama.cpp 版本、圖片與 DSpark 額外需求。",
-   "date": "2026-12-26",
-   "ts": 1798298280000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "Strands Decider v2 開源5款模型：客服分流不用寫長答案，CPU也能試？",
-   "link": "https://www.aiposthub.com/strands-decider-v2-cpu-customer-ticket-triage/",
-   "summary": "AWS Strands Decider v2推出五款Gemma 4決策模型。整理CPU試用、最小版10.3GB權重與24GB顯卡需求、工單分流指令，以及選項機率、confidence、繁體中文測試與官方成本數字的限制。",
-   "date": "2026-12-26",
-   "ts": 1798297800000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "Inkworks 免費3D動畫 Skill：用 Claude Code、Codex 做可拖曳原理解說，怎麼安裝與錄影？",
-   "link": "https://www.aiposthub.com/inkworks-free-3d-mechanism-animation-skill-claude-codex/",
-   "summary": "Inkworks把工程圖做成可暫停、拖曳與旋轉的3D原理解說頁。整理Claude Code、Codex技能安裝、Python範例預覽、兩種版型、機構檢查與60fps錄影需求，區分免費工具和AI模型費用。",
-   "date": "2026-12-26",
-   "ts": 1798297320000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "Kandinsky ImageSR 2.0 是什麼？免費放大圖片 2 倍、4 倍，先看試用方法與細節失真",
-   "link": "https://www.aiposthub.com/kandinsky-imagesr-2-open-image-upscaler-guide/",
-   "summary": "Kandinsky ImageSR 2.0 以同一組 MIT 模型支援圖片兩倍、四倍放大。整理官方網頁示範、創意滑桿、Python 安裝、H100 測速條件，以及生成細節失真與商用授權界線。",
-   "date": "2026-12-26",
-   "ts": 1798296840000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "Kagi Mail 是什麼？60 天免費試用、AI 分信與查郵件，搬離 Gmail 前先看限制",
-   "link": "https://www.aiposthub.com/kagi-mail-public-beta-ai-rules-privacy-guide-20261128/",
-   "summary": "Kagi Mail 開放公開測試，60 天試用後每月 9 美元或每年 99 美元另計稅金。整理 AI 分信、Highlights、Ask、唯讀 MCP、Gmail 匯入與非端對端加密限制，先用一條規則驗證是否值得換信箱。",
-   "date": "2026-12-26",
-   "ts": 1798296360000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "Magnitude 0.3 是什麼？SSD 也能放大模型，64GB Mac 跑 180B 前先看限制",
-   "link": "https://www.aiposthub.com/magnitude-03-ssd-expert-streaming-local-ai-20261128/",
-   "summary": "Magnitude 0.3 加入 GPU、RAM 與 SSD 專家串流。看懂 180B 模型、66GB 量化檔與 64K 上下文的差別，整理 Mac、RTX 硬體條件、桌面下載與 OpenCode 連線方法。",
-   "date": "2026-12-26",
-   "ts": 1798295880000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "DeepSeek 關機抗拒測試 40%？Concordia 新報告揭 API 防護與自架模型差別",
-   "link": "https://www.aiposthub.com/deepseek-v4pro-concordia-guardrails-shutdown-evaluation-20261129/",
-   "summary": "Concordia 新評估比較 DeepSeek V4 Pro 0813 有無外部防護的專用 API。看懂100樣本中的40%與12%、委託研究與出版限制，以及台灣團隊選API或自架時的權限驗收。",
-   "date": "2026-12-26",
-   "ts": 1798295400000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "Storyflow 教學：AI 無限畫布做分鏡、拍攝清單到提案簡報，MCP 接 Claude 與方案怎麼選",
-   "link": "https://www.theai.tw/guide/storyflow-tutorial",
-   "summary": "Storyflow 是給創意團隊的 AI 視覺工作區，在無限畫布上整合參考圖、文件與分鏡，AI 能直接建出看板、拍攝清單與提案簡報。這篇從開板、下指令、匯出 PowerPoint，到 MCP 接 Claude、五個台灣創作者情境與 Plus、Pro、Max 方案怎麼選。",
-   "date": "2026-12-26",
-   "ts": 1798289448000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Baseten 教學：Model APIs 改 base_url 上手、專屬 GPU 部署開源模型與成本怎麼算",
-   "link": "https://www.theai.tw/guide/baseten-tutorial",
-   "summary": "Baseten 是美國的 AI 推論平台。這篇從建立 API 金鑰、用 OpenAI 與 Anthropic SDK 呼叫 Model APIs，到用 CLI 把開源模型部署到專屬 GPU、設定自動擴縮與預算上限，並以台灣團隊的客服摘要情境試算每月新台幣成本。",
-   "date": "2026-12-26",
-   "ts": 1798289448000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Bitbucket 教學：Pipelines、AI 審 PR 與 Agentic Pipelines 接 Claude",
-   "link": "https://www.theai.tw/guide/bitbucket-tutorial",
-   "summary": "Bitbucket 是 Atlassian 的 Git 託管與 CI/CD 平台。這篇從建儲存庫、用範本做出第一條 Pipeline、設定加密變數，到 Rovo 寫 YAML、Code Reviewer 自動審 PR、Agentic Pipelines 接 Claude 更新 README，以及建置分鐘與新台幣試算，一次整理。",
-   "date": "2026-12-26",
-   "ts": 1798289448000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Studdy 教學：AI 白板家教用自己的講義上課、出練習題，台灣 App Store 方案怎麼選",
-   "link": "https://www.theai.tw/guide/studdy-tutorial",
-   "summary": "Studdy 是會在白板上邊寫邊講的 AI 家教，上傳講義、PDF 或作業題就能上課並出練習題。這篇從註冊、上第一堂課到五個台灣學生情境，整理白板家教 App 與拍照解題 App 的差別、繁中支援，以及台灣 App Store 週繳、季繳、年繳怎麼選。",
-   "date": "2026-12-26",
-   "ts": 1798289448000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Revisely 教學：講義、手寫筆記、YouTube 變閃卡與測驗，免費額度、Anki 匯出與方案",
-   "link": "https://www.theai.tw/guide/revisely-tutorial",
-   "summary": "Revisely 把講義、手寫筆記與 YouTube 影片變成閃卡和測驗。從上傳、填空卡、考試模式、Anki 匯出到免費額度與年繳月繳試算，一篇看懂怎麼用。",
-   "date": "2026-12-26",
-   "ts": 1798289026000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Translated 與 Lara Translate 教學：繁中詞彙表、Add Context、真人翻譯報價與方案",
-   "link": "https://www.theai.tw/guide/translated-tutorial",
-   "summary": "日常機翻用 Lara Translate，對外文件交給 Translated 真人審訂。從繁中設定、Add Context、詞彙表 CSV 到 Instant quote 報價與方案，一篇看懂怎麼用。",
-   "date": "2026-12-26",
-   "ts": 1798289026000,
-   "source": "TheAI 學院"
   }
  ]
 }

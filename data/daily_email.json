@@ -1,5 +1,5 @@
 {
- "generatedAt": 1798422977522,
+ "generatedAt": 1798517233225,
  "date": "2026-12-22",
  "siteUrl": "https://brook606700.github.io/airadar",
  "title": "12 月 22 日 AI 雷達：Muse 全玩法、Claude 5.6、GPT-Ada 與 8 個最新工具",
@@ -64,83 +64,83 @@
  ],
  "latestNews": [
   {
-   "title": "t3os 是什麼？接案者用閒置電腦跑 AI 代理前，先做 3 項離線檢查",
-   "link": "https://www.aiposthub.com/t3os-ubuntu-ai-agent-spare-computer-theo/",
-   "summary": "Theo 在 12 月 25 日的 X 貼文介紹 t3os，官網前段則提醒只有一台電腦的人不適合用它。本文釐清專案目標、Ubuntu 26.04 基礎與維護界線，並提供台灣接案者三項離線檢查。",
-   "date": "2026-12-28",
-   "ts": 1798422600000,
+   "title": "Kitesurf 更新：瀏覽器正在變成代理可操作的執行環境",
+   "link": "https://www.aiposthub.com/cloudflare-kitesurf-agentic-browser-webmcp/",
+   "summary": "Cloudflare 更新 Kitesurf，加入 WebMCP、終端機渲染與更完整的網頁標準測試。本文說明代理瀏覽器與一般自動化的差異。",
+   "date": "2026-12-29",
+   "ts": 1798516800000,
    "source": "AI郵報"
   },
   {
-   "title": "Blender Anything 更新掃描校準，手機重建的書桌少了 6 公分怎麼查？",
-   "link": "https://www.aiposthub.com/blender-anything-scan-scale-calibration-iphone-room/",
-   "summary": "Blender Anything 在 2026 年 12 月 26 日（UTC）記錄兩筆尺度相關提交。本文說明手機影片重建房間為何會量不準，並提供用第二個物件覆核公分的練習，以及拍壞後的補救順序。",
-   "date": "2026-12-28",
-   "ts": 1798422300000,
+   "title": "Claude Desktop 被抓到暗中檢查電腦環境，Anthropic 稱是抓帳號農場的測試、已關閉：哪些有證據、哪些只有官方說法，台灣使用者與 IT 先查版本",
+   "link": "https://www.theai.tw/blog/claude-desktop-umber-finch-device-check-anthropic-2026",
+   "summary": "加密模組、遠端開關、136 個欄位的電腦報告：Claude Desktop 的隱藏檢查確實存在，但「能查什麼」和「真的傳了什麼」是兩回事。Anthropic 說已關閉，測了多少人、資料留多久還沒交代。",
+   "date": "2026-12-29",
+   "ts": 1798508801000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "NVIDIA FLARE Auto-FL 是什麼？讓 AI Agent 自動跑 Federated Learning 研究",
+   "link": "https://www.aiposthub.com/nvidia-flare-auto-fl-ai-agent-research/",
+   "summary": "解析 FLARE Auto-FL 的 program.md、bounded mutation、results.tsv、literature recovery 與 medical VLM 案例。",
+   "date": "2026-12-29",
+   "ts": 1798503480000,
    "source": "AI郵報"
   },
   {
-   "title": "Tiny War 上架 agent-demos，80 秒 Blender 循環短片的交片檔案與首尾接點檢驗",
-   "link": "https://www.aiposthub.com/tiny-war-agent-demos-blender-80-second-film/",
-   "summary": "2026 年 12 月 27 日，Tiny War 上架 agent-demos。這支 80 秒 Blender 循環短片附上提示、追加指示與算圖紀錄，本文教你讀懂檔案、估預算並驗收首尾接點。",
-   "date": "2026-12-28",
-   "ts": 1798422000000,
+   "title": "Kumo Tabular 把表格變成預測工具：不用重訓模型，企業還要準備什麼？",
+   "link": "https://www.aiposthub.com/nvidia-kumo-tabular-business-prediction-guide/",
+   "summary": "NVIDIA 表格基礎模型降低試做預測的門檻。從資料標記、時間切分與結果覆核，判斷是否適合自己的業務。",
+   "date": "2026-12-29",
+   "ts": 1798503000000,
    "source": "AI郵報"
   },
   {
-   "title": "Peter Yang 分享 35 個 Claude Code 技巧，怎麼驗收一份 13 列報名表？",
-   "link": "https://www.aiposthub.com/claude-code-peter-yang-free-video-35-tips/",
-   "summary": "Peter Yang 分享 35 個 Claude Code 技巧。用 13 列虛構 CSV 練習找出同名漏列、取消與重複報名，並設計可離線核對的標準答案。",
-   "date": "2026-12-28",
-   "ts": 1798421700000,
+   "title": "工廠警報太多怎麼辦？NVIDIA Nemotron 分析 Agent 架構與導入重點",
+   "link": "https://www.aiposthub.com/nvidia-nemotron-industrial-alarm-analysis-agent/",
+   "summary": "NVIDIA 以 Nemotron、NeMo Agent Toolkit、Retriever 與 OpenShell 建立工業警報分析 Agent。拆解證據、專家工具、政策閘門與 MVP。",
+   "date": "2026-12-29",
+   "ts": 1798502520000,
    "source": "AI郵報"
   },
   {
-   "title": "Chrome Dino 走出離線頁面，Google 的週末機器人到底走了幾步？",
-   "link": "https://www.aiposthub.com/chrome-dino-gemini-helium-robot-antigravity-mujoco/",
-   "summary": "Google 展示用 Gemini Helium 與 Antigravity 做出的實體 Chrome Dino 機器人。本文拆開模擬器可查的證據、手臂數據不能移植的界線，以及實機步態的記錄方法。",
-   "date": "2026-12-28",
-   "ts": 1798421400000,
+   "title": "Amazon Nova Act 自動化 UX 測試：從文件產生情境、批次執行到分析",
+   "link": "https://www.aiposthub.com/amazon-nova-act-automated-ux-flow-testing/",
+   "summary": "AWS 如何用 Amazon Nova Act 從文件產生測試情境、以 Fargate 平行執行瀏覽器流程，再分析成功率、耗時與 UX friction？",
+   "date": "2026-12-29",
+   "ts": 1798502040000,
    "source": "AI郵報"
   },
   {
-   "title": "Gemini Helium 怎麼記籃球出手？校隊算第三節投失前，先查回播、時間與遮擋",
-   "link": "https://www.aiposthub.com/gemini-helium-neon-basketball-video-shot-chart/",
-   "summary": "Gemini Helium 能否替校隊算第三節投失？本文拆解官方五分鐘籃球展示的界線，並用六筆虛構事件示範回播、切鏡與遮擋如何改變分母，附逐球記錄表與覆核流程。",
-   "date": "2026-12-28",
-   "ts": 1798421100000,
+   "title": "Raven 0.2：可以改造自己工作流程的多代理系統",
+   "link": "https://www.aiposthub.com/raven-0-2-self-evolving-multi-agent-harness/",
+   "summary": "Raven 0.2 是一套開源多代理系統，加入實驗性的 Curator，能依任務調整代理的記憶、規劃與工具。本文說明它的設計與限制。",
+   "date": "2026-12-29",
+   "ts": 1798501560000,
    "source": "AI郵報"
   },
   {
-   "title": "Pangram 4.2 在 GPT 6.3 Astra 難題測試漏判率降至 2.2%，老師怎麼查核被標記的作文？",
-   "link": "https://www.aiposthub.com/pangram-42-ai-writing-detection-gpt-63-astra-false-negative/",
-   "summary": "Pangram 4.2 模型卡指出 GPT 6.3 Astra 難題測試漏判率由 7.1% 降至 2.2%，同份文件也列出 AI 法律意見書漏判 23%，且未公布繁體中文獨立數據。本文整理千篇預期值換算、寫作紀錄查核與盲評做法。",
-   "date": "2026-12-28",
-   "ts": 1798420800000,
+   "title": "Agentic Vision 是什麼？AWS 用 Bedrock 與 MCP 串起影像理解、搜尋與動作",
+   "link": "https://www.aiposthub.com/aws-agentic-vision-bedrock-mcp-computer-vision-agent/",
+   "summary": "AWS Agentic Vision 範例如何讓 AI Agent 描述、裁切、搜尋並分析圖片與影片？本文拆解 Strands Agents、MCP、Bedrock、Rekognition 與 OpenSearch 架構。",
+   "date": "2026-12-29",
+   "ts": 1798501080000,
    "source": "AI郵報"
   },
   {
-   "title": "Tan、Chan 是同一人嗎？用 genealogy-agent-skills 查台灣與海外華人族譜",
-   "link": "https://www.aiposthub.com/ai-genealogy-taiwan-family-records-skills/",
-   "summary": "兩筆舊紀錄分別寫著 Tan 與 Chan，怎麼判斷是不是同一人？本文用 genealogy-agent-skills 的台灣與海外華人專章，示範從回推漢字、查祖籍、對照曆法到消歧並存的考證流程。",
-   "date": "2026-12-28",
-   "ts": 1798420500000,
+   "title": "Claude API 使用者檔案是什麼？替終端客戶綁定 ID，縮小安全處置的範圍",
+   "link": "https://www.aiposthub.com/claude-api-user-profiles-end-customer-enforcement/",
+   "summary": "Anthropic 在 2026 年 10 月 20 日推出 Claude API 使用者檔案（user profiles）。平台業者可替每位終端客戶登記身分，讓安全處置有機會只落在單一客戶。本文說明運作方式、欄位、串接步驟、通知現況與限制。",
+   "date": "2026-12-29",
+   "ts": 1798500600000,
    "source": "AI郵報"
   },
   {
-   "title": "Seedance 2.6 在三張榜單排第 2 與第 3，保溫壺照片該選哪條路",
-   "link": "https://www.aiposthub.com/seedance-26-image-to-video-editing-comparison/",
-   "summary": "Seedance 2.6 在 12 月 24 日的圖生影片榜排第 2，文生影片榜與影片編輯榜各排第 3。本文用一支保溫壺短片，教你依手上素材分流，也說明哪些結論不能推。",
+   "title": "Blendi 稱 Manhattan 有 45,167 棟建築，patch 如何區分原作與改版？",
+   "link": "https://www.aiposthub.com/manhattan-blendi-astra-browser-game-patch-remixes/",
+   "summary": "2026 年 12 月 26 日 Blendi 在 X 貼文介紹以 6.3 Astra 製作的 Manhattan 並自述 MIT 授權，同日 patch 更新公開改版命名、搜尋排序與報表規則，並附台灣原創港口紙上驗收練習。",
    "date": "2026-12-28",
-   "ts": 1798420200000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "Hindsight Coding Agents 0.10 改用 Sessions 批次存記憶，跨專案共用退款規則為何慢半拍，升級前怎麼查",
-   "link": "https://www.aiposthub.com/hindsight-coding-agents-010-sessions-shared-memory/",
-   "summary": "Hindsight 於 2026 年 12 月推出 Coding Agents 0.10 外掛與 Hindsight 1.4.0 伺服器，對話改由 Sessions 批次整理成記憶。本文教你實測批次整理延遲、辨認過期紀錄，並列出升級前的檢查順序。",
-   "date": "2026-12-28",
-   "ts": 1798419900000,
+   "ts": 1798473300000,
    "source": "AI郵報"
   }
  ]
