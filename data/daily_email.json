@@ -1,5 +1,5 @@
 {
- "generatedAt": 1798517233225,
+ "generatedAt": 1798597517247,
  "date": "2026-12-22",
  "siteUrl": "https://brook606700.github.io/airadar",
  "title": "12 月 22 日 AI 雷達：Muse 全玩法、Claude 5.6、GPT-Ada 與 8 個最新工具",
@@ -64,83 +64,83 @@
  ],
  "latestNews": [
   {
-   "title": "Kitesurf 更新：瀏覽器正在變成代理可操作的執行環境",
-   "link": "https://www.aiposthub.com/cloudflare-kitesurf-agentic-browser-webmcp/",
-   "summary": "Cloudflare 更新 Kitesurf，加入 WebMCP、終端機渲染與更完整的網頁標準測試。本文說明代理瀏覽器與一般自動化的差異。",
-   "date": "2026-12-29",
-   "ts": 1798516800000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "Claude Desktop 被抓到暗中檢查電腦環境，Anthropic 稱是抓帳號農場的測試、已關閉：哪些有證據、哪些只有官方說法，台灣使用者與 IT 先查版本",
-   "link": "https://www.theai.tw/blog/claude-desktop-umber-finch-device-check-anthropic-2026",
-   "summary": "加密模組、遠端開關、136 個欄位的電腦報告：Claude Desktop 的隱藏檢查確實存在，但「能查什麼」和「真的傳了什麼」是兩回事。Anthropic 說已關閉，測了多少人、資料留多久還沒交代。",
-   "date": "2026-12-29",
-   "ts": 1798508801000,
+   "title": "Google 證實 Gemini 4 兩款模型程式碼遭竊：Hydrogen、Carbon 的權重有沒有外流沒說，台灣企業先查測試環境與員工憑證",
+   "link": "https://www.theai.tw/blog/google-gemini-4-hydrogen-carbon-code-theft-testing-environment-2026",
+   "summary": "被拿走的是「程式碼副本」，Google 沒說裡面有沒有模型權重，而這正是事情嚴不嚴重的分界。一般使用者目前不必急著換密碼，企業倒是該翻一翻自己的測試環境，看看還有哪些員工憑證開得了門。",
+   "date": "2026-12-30",
+   "ts": 1798595591000,
    "source": "TheAI 學院"
   },
   {
-   "title": "NVIDIA FLARE Auto-FL 是什麼？讓 AI Agent 自動跑 Federated Learning 研究",
-   "link": "https://www.aiposthub.com/nvidia-flare-auto-fl-ai-agent-research/",
-   "summary": "解析 FLARE Auto-FL 的 program.md、bounded mutation、results.tsv、literature recovery 與 medical VLM 案例。",
+   "title": "Felo AI 教學：用中文跨語言搜尋日文英文資料、上傳檔案摘要、心智圖與 AI 簡報，免費版與 Pro 怎麼選",
+   "link": "https://www.theai.tw/guide/felo-ai-tutorial",
+   "summary": "Felo 是日本團隊推出的多語言 AI 搜尋，用中文提問就能找外文資料並附來源。這篇從登入、一般搜尋與 Pro 搜尋、上傳 PDF 摘要、產生心智圖與 AI 簡報，到免費版限制與 Pro 點數、新台幣價格，一步一步說明。",
    "date": "2026-12-29",
-   "ts": 1798503480000,
-   "source": "AI郵報"
+   "ts": 1798542553000,
+   "source": "TheAI 學院"
   },
   {
-   "title": "Kumo Tabular 把表格變成預測工具：不用重訓模型，企業還要準備什麼？",
-   "link": "https://www.aiposthub.com/nvidia-kumo-tabular-business-prediction-guide/",
-   "summary": "NVIDIA 表格基礎模型降低試做預測的門檻。從資料標記、時間切分與結果覆核，判斷是否適合自己的業務。",
+   "title": "NVivo 教學：AI Cloud 與 Desktop 怎麼選，AURA 主題建議、AI 編碼到稽核紀錄的質性分析流程",
+   "link": "https://www.theai.tw/guide/nvivo-tutorial",
+   "summary": "NVivo 是老牌質性資料分析軟體，2026 年推出瀏覽器版 NVivo AI Cloud，內建 AURA 研究助理。這篇說明 AI Cloud 與 Desktop 的差別、六階段分析流程、AURA Chat 提問範例、點數額度與新台幣價格。",
    "date": "2026-12-29",
-   "ts": 1798503000000,
-   "source": "AI郵報"
+   "ts": 1798542553000,
+   "source": "TheAI 學院"
   },
   {
-   "title": "工廠警報太多怎麼辦？NVIDIA Nemotron 分析 Agent 架構與導入重點",
-   "link": "https://www.aiposthub.com/nvidia-nemotron-industrial-alarm-analysis-agent/",
-   "summary": "NVIDIA 以 Nemotron、NeMo Agent Toolkit、Retriever 與 OpenShell 建立工業警報分析 Agent。拆解證據、專家工具、政策閘門與 MVP。",
+   "title": "MyEdit 教學：商品去背、對話式修圖、語音轉文字與去人聲，點數與方案怎麼選",
+   "link": "https://www.theai.tw/guide/myedit-tutorial",
+   "summary": "MyEdit 是訊連科技（CyberLink）的線上 AI 圖片、影片與音訊編輯平台。這篇從註冊領免費點數、商品照去背，到對話式修圖指令、錄音轉逐字稿、做卡拉 OK 伴奏，以及三種 Pro 訂閱的點數差異，一次整理。",
    "date": "2026-12-29",
-   "ts": 1798502520000,
-   "source": "AI郵報"
+   "ts": 1798542553000,
+   "source": "TheAI 學院"
   },
   {
-   "title": "Amazon Nova Act 自動化 UX 測試：從文件產生情境、批次執行到分析",
-   "link": "https://www.aiposthub.com/amazon-nova-act-automated-ux-flow-testing/",
-   "summary": "AWS 如何用 Amazon Nova Act 從文件產生測試情境、以 Fargate 平行執行瀏覽器流程，再分析成功率、耗時與 UX friction？",
+   "title": "Papago 教學：韓文翻譯、拍照翻菜單、HWPX 文件翻譯與 Papago Plus 方案怎麼選",
+   "link": "https://www.theai.tw/guide/papago-tutorial",
+   "summary": "Papago 是 NAVER 的免費 AI 翻譯，韓翻中語感自然。這篇從網頁版第一段翻譯、App 拍照翻菜單、字彙表固定譯名，到 HWPX 文件翻譯與 Papago Plus 四級方案，一步一步講清楚。",
    "date": "2026-12-29",
-   "ts": 1798502040000,
-   "source": "AI郵報"
+   "ts": 1798542553000,
+   "source": "TheAI 學院"
   },
   {
-   "title": "Raven 0.2：可以改造自己工作流程的多代理系統",
-   "link": "https://www.aiposthub.com/raven-0-2-self-evolving-multi-agent-harness/",
-   "summary": "Raven 0.2 是一套開源多代理系統，加入實驗性的 Curator，能依任務調整代理的記憶、規劃與工具。本文說明它的設計與限制。",
+   "title": "Otterly AI 教學：監測品牌在 ChatGPT、AI Overviews 的提及與引用，提示詞與點數怎麼算",
+   "link": "https://www.theai.tw/guide/otterly-tutorial",
+   "summary": "OtterlyAI 每天把一組問題丟給 ChatGPT、Google AI Overviews、Perplexity 等 12 個 AI 引擎，記錄品牌有沒有被提到、排第幾、引用哪些網址。從 7 天免卡試用、建立品牌報告、批次與 CSV 匯入提示詞、看懂 Share of Voice 與 Brand Visibility Index，到 Recommendations 與點數試算，一次整理。",
    "date": "2026-12-29",
-   "ts": 1798501560000,
-   "source": "AI郵報"
+   "ts": 1798542500000,
+   "source": "TheAI 學院"
   },
   {
-   "title": "Agentic Vision 是什麼？AWS 用 Bedrock 與 MCP 串起影像理解、搜尋與動作",
-   "link": "https://www.aiposthub.com/aws-agentic-vision-bedrock-mcp-computer-vision-agent/",
-   "summary": "AWS Agentic Vision 範例如何讓 AI Agent 描述、裁切、搜尋並分析圖片與影片？本文拆解 Strands Agents、MCP、Bedrock、Rekognition 與 OpenSearch 架構。",
+   "title": "GetResponse 教學：匯入名單、AI campaign 一次生成登陸頁與歡迎信，免費帳號限制與方案怎麼選",
+   "link": "https://www.theai.tw/guide/getresponse-tutorial",
+   "summary": "GetResponse 是波蘭的 email 行銷平台，把電子報、自動回覆信、登陸頁、網路研討會與線上課程放在同一個帳號。從永久免費帳號與 14 天進階功能、匯入名單與同意確認、用 AI campaign 生成整套活動，到講座提醒信序列、AI 主旨產生器，再到 Starter、Marketer、Creator 怎麼選，一次整理。",
    "date": "2026-12-29",
-   "ts": 1798501080000,
-   "source": "AI郵報"
+   "ts": 1798542500000,
+   "source": "TheAI 學院"
   },
   {
-   "title": "Claude API 使用者檔案是什麼？替終端客戶綁定 ID，縮小安全處置的範圍",
-   "link": "https://www.aiposthub.com/claude-api-user-profiles-end-customer-enforcement/",
-   "summary": "Anthropic 在 2026 年 10 月 20 日推出 Claude API 使用者檔案（user profiles）。平台業者可替每位終端客戶登記身分，讓安全處置有機會只落在單一客戶。本文說明運作方式、欄位、串接步驟、通知現況與限制。",
+   "title": "Convex 教學：npx convex dev 建即時清單、mutation 與排程，Claude Code 外掛",
+   "link": "https://www.theai.tw/guide/convex-tutorial",
+   "summary": "Convex 是用 TypeScript 寫的即時後端，前端用 useQuery 訂閱的資料一變畫面就自動更新。照官方 React 快速入門做出第一個即時清單，再寫 mutation、crons.ts 排程、scheduler 延遲取消訂單，並整理 Claude Code 外掛安裝、Vercel 上線設定、區域與 Free、Professional 方案差異。",
    "date": "2026-12-29",
-   "ts": 1798500600000,
-   "source": "AI郵報"
+   "ts": 1798542500000,
+   "source": "TheAI 學院"
   },
   {
-   "title": "Blendi 稱 Manhattan 有 45,167 棟建築，patch 如何區分原作與改版？",
-   "link": "https://www.aiposthub.com/manhattan-blendi-astra-browser-game-patch-remixes/",
-   "summary": "2026 年 12 月 26 日 Blendi 在 X 貼文介紹以 6.3 Astra 製作的 Manhattan 並自述 MIT 授權，同日 patch 更新公開改版命名、搜尋排序與報表規則，並附台灣原創港口紙上驗收練習。",
-   "date": "2026-12-28",
-   "ts": 1798473300000,
+   "title": "Railway 教學：GitHub 部署、Postgres 參照變數、Cron 排程與 MCP，用量上限怎麼設",
+   "link": "https://www.theai.tw/guide/railway-tutorial",
+   "summary": "Railway 把程式碼、Postgres、排程與網域放在同一張畫布，按秒計費，新加坡有 Southeast Asia Metal 區域。從 New Project 部署 GitHub 程式碼庫、設定參照變數接資料庫、用 UTC 寫 Cron Schedule，到 railway setup agent 讓 AI 代理部署，再到 Free、Hobby、Pro 方案與用量硬上限怎麼設，一次整理。",
+   "date": "2026-12-29",
+   "ts": 1798542500000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "Anthropic 兩度拒絕交出完整安全報告，英國國會改要「閱覽室」：外界到底能查到什麼？",
+   "link": "https://www.aiposthub.com/uk-parliament-anthropic-metr-report-reading-room/",
+   "summary": "英國國會三次要求看 Anthropic 的完整 METR 報告，兩次被拒，並約 2027 年 2 月 2 日到場說明。整理時間線、刪掉了什麼，以及怎麼判斷 AI 安全報告。",
+   "date": "2026-12-29",
+   "ts": 1798540680000,
    "source": "AI郵報"
   }
  ]
