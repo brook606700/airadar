@@ -1,5 +1,5 @@
 {
- "generatedAt": 1798597517247,
+ "generatedAt": 1798682903840,
  "date": "2026-12-22",
  "siteUrl": "https://brook606700.github.io/airadar",
  "title": "12 月 22 日 AI 雷達：Muse 全玩法、Claude 5.6、GPT-Ada 與 8 個最新工具",
@@ -64,84 +64,84 @@
  ],
  "latestNews": [
   {
-   "title": "Google 證實 Gemini 4 兩款模型程式碼遭竊：Hydrogen、Carbon 的權重有沒有外流沒說，台灣企業先查測試環境與員工憑證",
-   "link": "https://www.theai.tw/blog/google-gemini-4-hydrogen-carbon-code-theft-testing-environment-2026",
-   "summary": "被拿走的是「程式碼副本」，Google 沒說裡面有沒有模型權重，而這正是事情嚴不嚴重的分界。一般使用者目前不必急著換密碼，企業倒是該翻一翻自己的測試環境，看看還有哪些員工憑證開得了門。",
+   "title": "律果簽 LegalSign.ai 教學：電子合約發送簽署、CLM 合約管理與法樂多 AI 審約方案怎麼選",
+   "link": "https://www.theai.tw/guide/legalsign-ai-tutorial",
+   "summary": "LegalSign.ai 是律果科技的合約平台，律果簽可線上發送簽署合約並保留稽核軌跡，另有 CLM 合約管理、律師撰擬範本庫與 AI 法務助理 Freego 法樂多。整理第一份電子合約發送步驟、旅行業與薪資確認情境、月繳年繳價格與加購簽署包。",
    "date": "2026-12-30",
-   "ts": 1798595591000,
+   "ts": 1798616562000,
    "source": "TheAI 學院"
   },
   {
-   "title": "Felo AI 教學：用中文跨語言搜尋日文英文資料、上傳檔案摘要、心智圖與 AI 簡報，免費版與 Pro 怎麼選",
-   "link": "https://www.theai.tw/guide/felo-ai-tutorial",
-   "summary": "Felo 是日本團隊推出的多語言 AI 搜尋，用中文提問就能找外文資料並附來源。這篇從登入、一般搜尋與 Pro 搜尋、上傳 PDF 摘要、產生心智圖與 AI 簡報，到免費版限制與 Pro 點數、新台幣價格，一步一步說明。",
-   "date": "2026-12-29",
-   "ts": 1798542553000,
+   "title": "秘塔 AI 搜尋教學：學術、文庫搜尋與腦圖匯出，台灣登入、積分與資料管轄一次看懂",
+   "link": "https://www.theai.tw/guide/metaso-tutorial",
+   "summary": "秘塔 AI 搜尋是上海秘塔科技的無廣告中文 AI 搜尋，答案附來源並自動產生大綱、腦圖與人物事件表。整理全網、學術、文庫範圍與三種強度怎麼選、可複製的提問範例、手機號碼登入、積分規則與資料存放地。",
+   "date": "2026-12-30",
+   "ts": 1798616562000,
    "source": "TheAI 學院"
   },
   {
-   "title": "NVivo 教學：AI Cloud 與 Desktop 怎麼選，AURA 主題建議、AI 編碼到稽核紀錄的質性分析流程",
-   "link": "https://www.theai.tw/guide/nvivo-tutorial",
-   "summary": "NVivo 是老牌質性資料分析軟體，2026 年推出瀏覽器版 NVivo AI Cloud，內建 AURA 研究助理。這篇說明 AI Cloud 與 Desktop 的差別、六階段分析流程、AURA Chat 提問範例、點數額度與新台幣價格。",
-   "date": "2026-12-29",
-   "ts": 1798542553000,
+   "title": "Saga 教學：筆記自動連結、任務指派、Live Blocks 與 Saga AI，3 人免費方案怎麼用",
+   "link": "https://www.theai.tw/guide/saga-tutorial",
+   "summary": "Saga 是把筆記、文件、任務與 AI 放在一起的輕量團隊工作區。從建立工作區、會議紀錄轉任務、Live Blocks 同步內容、自訂 Saga AI 指令，到 Free、Standard、Business 方案與中文使用限制一次整理。",
+   "date": "2026-12-30",
+   "ts": 1798616562000,
    "source": "TheAI 學院"
   },
   {
-   "title": "MyEdit 教學：商品去背、對話式修圖、語音轉文字與去人聲，點數與方案怎麼選",
-   "link": "https://www.theai.tw/guide/myedit-tutorial",
-   "summary": "MyEdit 是訊連科技（CyberLink）的線上 AI 圖片、影片與音訊編輯平台。這篇從註冊領免費點數、商品照去背，到對話式修圖指令、錄音轉逐字稿、做卡拉 OK 伴奏，以及三種 Pro 訂閱的點數差異，一次整理。",
-   "date": "2026-12-29",
-   "ts": 1798542553000,
+   "title": "Weaver 教學：Gmail、Outlook 信件依事情串成 Thread，待辦、排程任務與台灣使用限制",
+   "link": "https://www.theai.tw/guide/weaver-app-tutorial",
+   "summary": "Weaver 是接 Gmail 與 Outlook 的 AI 信件助理，把跨週信件依事情串成 Thread、列出待辦並草擬回覆，寄出前等你核准。整理註冊連線步驟、Chat 指令範例、排程任務權限、隱私政策重點與只限美國使用者的條款。",
+   "date": "2026-12-30",
+   "ts": 1798616562000,
    "source": "TheAI 學院"
   },
   {
-   "title": "Papago 教學：韓文翻譯、拍照翻菜單、HWPX 文件翻譯與 Papago Plus 方案怎麼選",
-   "link": "https://www.theai.tw/guide/papago-tutorial",
-   "summary": "Papago 是 NAVER 的免費 AI 翻譯，韓翻中語感自然。這篇從網頁版第一段翻譯、App 拍照翻菜單、字彙表固定譯名，到 HWPX 文件翻譯與 Papago Plus 四級方案，一步一步講清楚。",
-   "date": "2026-12-29",
-   "ts": 1798542553000,
+   "title": "PrepEx 教學：托福、雅思、PTE 等八種英語檢定 AI 模考與 Petra 家教怎麼用，Pro 怎麼選",
+   "link": "https://www.theai.tw/guide/prepex-tutorial",
+   "summary": "PrepEx 是香港團隊的英語檢定 AI 備考平台，涵蓋托福、雅思、PTE、CELPIP、Duolingo、多益、OET 與 LanguageCert。這篇整理 Test Finder 選考試、第一次模考回饋步驟、Petra 提問範例、托福八週排程，以及各考試 Pro 價格。",
+   "date": "2026-12-30",
+   "ts": 1798616092000,
    "source": "TheAI 學院"
   },
   {
-   "title": "Otterly AI 教學：監測品牌在 ChatGPT、AI Overviews 的提及與引用，提示詞與點數怎麼算",
-   "link": "https://www.theai.tw/guide/otterly-tutorial",
-   "summary": "OtterlyAI 每天把一組問題丟給 ChatGPT、Google AI Overviews、Perplexity 等 12 個 AI 引擎，記錄品牌有沒有被提到、排第幾、引用哪些網址。從 7 天免卡試用、建立品牌報告、批次與 CSV 匯入提示詞、看懂 Share of Voice 與 Brand Visibility Index，到 Recommendations 與點數試算，一次整理。",
-   "date": "2026-12-29",
-   "ts": 1798542500000,
+   "title": "EzRemove 教學：線上 AI 去背、批次換白底與情境背景生成，每日免費點數和付費方案怎麼選",
+   "link": "https://www.theai.tw/guide/ezremove-tutorial",
+   "summary": "EzRemove 是瀏覽器直接用的 AI 去背工具，上傳圖片按 Generate 就能拿到透明 PNG。這篇整理第一張去背的步驟、批次換白底與商品情境圖範例、上架前檢查清單、每日免費點數規則，以及點數包、月訂與年繳怎麼選。",
+   "date": "2026-12-30",
+   "ts": 1798616092000,
    "source": "TheAI 學院"
   },
   {
-   "title": "GetResponse 教學：匯入名單、AI campaign 一次生成登陸頁與歡迎信，免費帳號限制與方案怎麼選",
-   "link": "https://www.theai.tw/guide/getresponse-tutorial",
-   "summary": "GetResponse 是波蘭的 email 行銷平台，把電子報、自動回覆信、登陸頁、網路研討會與線上課程放在同一個帳號。從永久免費帳號與 14 天進階功能、匯入名單與同意確認、用 AI campaign 生成整套活動，到講座提醒信序列、AI 主旨產生器，再到 Starter、Marketer、Creator 怎麼選，一次整理。",
-   "date": "2026-12-29",
-   "ts": 1798542500000,
+   "title": "Langua 教學：AI 口說教練糾錯設定、Call Mode 與字卡，方案和台灣價格怎麼選",
+   "link": "https://www.theai.tw/guide/langua-tutorial",
+   "summary": "Langua 是 LanguaTalk 推出的 AI 口說教練，用母語者複製的聲音陪你聊天、角色扮演，聊完給報告並把生字變成字卡。這篇整理註冊與試用規則、糾錯風格設定、面試與旅遊情境範例、一週練習排程，以及台灣 App Store 價格。",
+   "date": "2026-12-30",
+   "ts": 1798616092000,
    "source": "TheAI 學院"
   },
   {
-   "title": "Convex 教學：npx convex dev 建即時清單、mutation 與排程，Claude Code 外掛",
-   "link": "https://www.theai.tw/guide/convex-tutorial",
-   "summary": "Convex 是用 TypeScript 寫的即時後端，前端用 useQuery 訂閱的資料一變畫面就自動更新。照官方 React 快速入門做出第一個即時清單，再寫 mutation、crons.ts 排程、scheduler 延遲取消訂單，並整理 Claude Code 外掛安裝、Vercel 上線設定、區域與 Free、Professional 方案差異。",
-   "date": "2026-12-29",
-   "ts": 1798542500000,
+   "title": "Cathoven 教學：雅思寫作口說 AI 評分、模考與免費 CEFR 工具怎麼用，週訂月訂怎麼選",
+   "link": "https://www.theai.tw/guide/cathoven-tutorial",
+   "summary": "Cathoven 是 AI 雅思備考平台，寫作與口說依四項評分標準細項回饋。這篇整理註冊到第一份寫作回饋的步驟、學術組與一般組練法、老師用的免費 CEFR 工具，以及週訂、月訂、3 個月方案與成績保證條件。",
+   "date": "2026-12-30",
+   "ts": 1798616092000,
    "source": "TheAI 學院"
   },
   {
-   "title": "Railway 教學：GitHub 部署、Postgres 參照變數、Cron 排程與 MCP，用量上限怎麼設",
-   "link": "https://www.theai.tw/guide/railway-tutorial",
-   "summary": "Railway 把程式碼、Postgres、排程與網域放在同一張畫布，按秒計費，新加坡有 Southeast Asia Metal 區域。從 New Project 部署 GitHub 程式碼庫、設定參照變數接資料庫、用 UTC 寫 Cron Schedule，到 railway setup agent 讓 AI 代理部署，再到 Free、Hobby、Pro 方案與用量硬上限怎麼設，一次整理。",
-   "date": "2026-12-29",
-   "ts": 1798542500000,
+   "title": "Snaptrude 教學：AI 從需求書產生空間計畫、量體轉 BIM 與匯出 Revit 步驟",
+   "link": "https://www.theai.tw/guide/snaptrude-tutorial",
+   "summary": "Snaptrude 是瀏覽器裡的建築設計與 BIM 平台。從註冊、用 AI Program Creator 把需求書變成空間計畫、Design 模式做量體與面積檢核，到匯出 Revit 的兩種方式與 Free、Pro、Max 方案差異。",
+   "date": "2026-12-30",
+   "ts": 1798609843000,
    "source": "TheAI 學院"
   },
   {
-   "title": "Anthropic 兩度拒絕交出完整安全報告，英國國會改要「閱覽室」：外界到底能查到什麼？",
-   "link": "https://www.aiposthub.com/uk-parliament-anthropic-metr-report-reading-room/",
-   "summary": "英國國會三次要求看 Anthropic 的完整 METR 報告，兩次被拒，並約 2027 年 2 月 2 日到場說明。整理時間線、刪掉了什麼，以及怎麼判斷 AI 安全報告。",
-   "date": "2026-12-29",
-   "ts": 1798540680000,
-   "source": "AI郵報"
+   "title": "文心助手教學：原文心一言怎麼用、台灣登入與資料管轄，查大陸資訊的安全用法",
+   "link": "https://www.theai.tw/guide/ernie-bot-tutorial",
+   "summary": "百度文心一言網頁版已收攏為文心助手。整理新舊網址、登入與實名要求、資料存放與法律管轄、公務禁用規定，以及查大陸政策、讀簡體報告、定時任務的可複製提問範例。",
+   "date": "2026-12-30",
+   "ts": 1798609843000,
+   "source": "TheAI 學院"
   }
  ]
 }

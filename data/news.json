@@ -1,11 +1,203 @@
 {
- "updatedAt": 1798597517089,
+ "updatedAt": 1798682903595,
  "sources": [
   "TheAI 學院",
   "AI郵報",
   "Prompts AI 指令庫"
  ],
  "items": [
+  {
+   "title": "律果簽 LegalSign.ai 教學：電子合約發送簽署、CLM 合約管理與法樂多 AI 審約方案怎麼選",
+   "link": "https://www.theai.tw/guide/legalsign-ai-tutorial",
+   "summary": "LegalSign.ai 是律果科技的合約平台，律果簽可線上發送簽署合約並保留稽核軌跡，另有 CLM 合約管理、律師撰擬範本庫與 AI 法務助理 Freego 法樂多。整理第一份電子合約發送步驟、旅行業與薪資確認情境、月繳年繳價格與加購簽署包。",
+   "date": "2026-12-30",
+   "ts": 1798616562000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "秘塔 AI 搜尋教學：學術、文庫搜尋與腦圖匯出，台灣登入、積分與資料管轄一次看懂",
+   "link": "https://www.theai.tw/guide/metaso-tutorial",
+   "summary": "秘塔 AI 搜尋是上海秘塔科技的無廣告中文 AI 搜尋，答案附來源並自動產生大綱、腦圖與人物事件表。整理全網、學術、文庫範圍與三種強度怎麼選、可複製的提問範例、手機號碼登入、積分規則與資料存放地。",
+   "date": "2026-12-30",
+   "ts": 1798616562000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "Saga 教學：筆記自動連結、任務指派、Live Blocks 與 Saga AI，3 人免費方案怎麼用",
+   "link": "https://www.theai.tw/guide/saga-tutorial",
+   "summary": "Saga 是把筆記、文件、任務與 AI 放在一起的輕量團隊工作區。從建立工作區、會議紀錄轉任務、Live Blocks 同步內容、自訂 Saga AI 指令，到 Free、Standard、Business 方案與中文使用限制一次整理。",
+   "date": "2026-12-30",
+   "ts": 1798616562000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "Weaver 教學：Gmail、Outlook 信件依事情串成 Thread，待辦、排程任務與台灣使用限制",
+   "link": "https://www.theai.tw/guide/weaver-app-tutorial",
+   "summary": "Weaver 是接 Gmail 與 Outlook 的 AI 信件助理，把跨週信件依事情串成 Thread、列出待辦並草擬回覆，寄出前等你核准。整理註冊連線步驟、Chat 指令範例、排程任務權限、隱私政策重點與只限美國使用者的條款。",
+   "date": "2026-12-30",
+   "ts": 1798616562000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "PrepEx 教學：托福、雅思、PTE 等八種英語檢定 AI 模考與 Petra 家教怎麼用，Pro 怎麼選",
+   "link": "https://www.theai.tw/guide/prepex-tutorial",
+   "summary": "PrepEx 是香港團隊的英語檢定 AI 備考平台，涵蓋托福、雅思、PTE、CELPIP、Duolingo、多益、OET 與 LanguageCert。這篇整理 Test Finder 選考試、第一次模考回饋步驟、Petra 提問範例、托福八週排程，以及各考試 Pro 價格。",
+   "date": "2026-12-30",
+   "ts": 1798616092000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "EzRemove 教學：線上 AI 去背、批次換白底與情境背景生成，每日免費點數和付費方案怎麼選",
+   "link": "https://www.theai.tw/guide/ezremove-tutorial",
+   "summary": "EzRemove 是瀏覽器直接用的 AI 去背工具，上傳圖片按 Generate 就能拿到透明 PNG。這篇整理第一張去背的步驟、批次換白底與商品情境圖範例、上架前檢查清單、每日免費點數規則，以及點數包、月訂與年繳怎麼選。",
+   "date": "2026-12-30",
+   "ts": 1798616092000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "Langua 教學：AI 口說教練糾錯設定、Call Mode 與字卡，方案和台灣價格怎麼選",
+   "link": "https://www.theai.tw/guide/langua-tutorial",
+   "summary": "Langua 是 LanguaTalk 推出的 AI 口說教練，用母語者複製的聲音陪你聊天、角色扮演，聊完給報告並把生字變成字卡。這篇整理註冊與試用規則、糾錯風格設定、面試與旅遊情境範例、一週練習排程，以及台灣 App Store 價格。",
+   "date": "2026-12-30",
+   "ts": 1798616092000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "Cathoven 教學：雅思寫作口說 AI 評分、模考與免費 CEFR 工具怎麼用，週訂月訂怎麼選",
+   "link": "https://www.theai.tw/guide/cathoven-tutorial",
+   "summary": "Cathoven 是 AI 雅思備考平台，寫作與口說依四項評分標準細項回饋。這篇整理註冊到第一份寫作回饋的步驟、學術組與一般組練法、老師用的免費 CEFR 工具，以及週訂、月訂、3 個月方案與成績保證條件。",
+   "date": "2026-12-30",
+   "ts": 1798616092000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "Snaptrude 教學：AI 從需求書產生空間計畫、量體轉 BIM 與匯出 Revit 步驟",
+   "link": "https://www.theai.tw/guide/snaptrude-tutorial",
+   "summary": "Snaptrude 是瀏覽器裡的建築設計與 BIM 平台。從註冊、用 AI Program Creator 把需求書變成空間計畫、Design 模式做量體與面積檢核，到匯出 Revit 的兩種方式與 Free、Pro、Max 方案差異。",
+   "date": "2026-12-30",
+   "ts": 1798609843000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "文心助手教學：原文心一言怎麼用、台灣登入與資料管轄，查大陸資訊的安全用法",
+   "link": "https://www.theai.tw/guide/ernie-bot-tutorial",
+   "summary": "百度文心一言網頁版已收攏為文心助手。整理新舊網址、登入與實名要求、資料存放與法律管轄、公務禁用規定，以及查大陸政策、讀簡體報告、定時任務的可複製提問範例。",
+   "date": "2026-12-30",
+   "ts": 1798609843000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "Marble 教學：停止服務前下載 splat、網格與全景圖，匯入 Blender 與 API 備份方法",
+   "link": "https://www.theai.tw/guide/marble-world-labs-tutorial",
+   "summary": "World Labs 的 Marble 將在 2027 年 1 月 8 日停止服務。整理停服時間表、各方案能下載哪些檔案、匯入 Blender 的座標修正、API 世界的直接連結保存方法，以及後繼產品 Atlas。",
+   "date": "2026-12-30",
+   "ts": 1798609843000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "Codex 教學：CLI 安裝、AGENTS.md、沙箱權限與 PR 自動審查，ChatGPT 方案怎麼選",
+   "link": "https://www.theai.tw/guide/openai-codex-tutorial",
+   "summary": "Codex 是 OpenAI 的程式代理，含在 ChatGPT 各方案內。從安裝 CLI、寫 AGENTS.md、設定沙箱權限，到 codex exec 放進 CI、GitHub 自動審查與雲端任務，一次整理方案差異。",
+   "date": "2026-12-30",
+   "ts": 1798609843000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "Japan Travel by NAVITIME 教學：周遊券查路線、Check & Ride 確認搭車與進階版",
+   "link": "https://www.theai.tw/guide/japan-travel-by-navitime-tutorial",
+   "summary": "Japan Travel by NAVITIME 是給訪日旅客的交通與旅遊 App，有繁體中文介面。這篇照官方說明整理依 JR Pass 等周遊券查路線、看車廂月台與擁擠度、用 Check & Ride 拍看板確認、排行程與叫計程車，以及台灣 App Store 進階版的價格。",
+   "date": "2026-12-30",
+   "ts": 1798609498000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "Covidence 教學：系統性文獻回顧從匯入、雙人盲篩到 PRISMA 流程圖，價格與機構授權怎麼選",
+   "link": "https://www.theai.tw/guide/covidence-tutorial",
+   "summary": "Covidence 是非營利組織經營的系統性回顧平台。這篇照官方知識庫整理建立回顧、設定納入排除條件、匯入去重、雙人盲篩與解決衝突、全文審查、資料萃取到下載 PRISMA 的步驟，加上 RCT 分類器、AI 萃取建議與方案價格。",
+   "date": "2026-12-30",
+   "ts": 1798609498000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "QSearch 教學：Trend+ 查網路聲量、搜尋語法、LINE 危機快訊與方案怎麼選",
+   "link": "https://www.theai.tw/guide/qsearch-tutorial",
+   "summary": "QSearch 是數解人意科技的社群數據品牌，主力 Trend+ 監測 FB、IG、YouTube、Threads、PTT、Dcard 與新聞聲量。這篇照官方說明中心整理第一份聲量分析的步驟、AND／OR 搜尋語法、LINE 危機快訊設定、Segment 鎖定粉專與三個方案差異。",
+   "date": "2026-12-30",
+   "ts": 1798609498000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "Captions 教學：AI Edit 剪口播短片、Clips 長片切短影音、中文字幕與點數方案怎麼選",
+   "link": "https://www.theai.tw/guide/captions-tutorial",
+   "summary": "Captions 從字幕 App 轉型為會先報價再開工的剪輯代理。這篇照官方說明整理 iPhone 的 AI Edit 九個步驟、Clips 長片切短片、中文影片加英文字幕，點數區間怎麼看，以及 Free、Max、Frontier 怎麼選。",
+   "date": "2026-12-30",
+   "ts": 1798609498000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "Edcafe AI 教學：從課文、YouTube 產生測驗與閃卡，派給學生作答與方案怎麼選",
+   "link": "https://www.theai.tw/guide/edcafe-tutorial",
+   "summary": "Edcafe AI 是給老師的 AI 課堂互動平台。從 Create New 產生測驗、YouTube 影片出題、選擇三種作答模式派給學生，到聊天機器人、作業批改與 Free、Pro、Premium 方案差異。",
+   "date": "2026-12-30",
+   "ts": 1798608302000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "ReadTheory 教學：老師建班、學生做 benchmark 定位，自適應英文閱讀練習與方案怎麼選",
+   "link": "https://www.theai.tw/guide/readtheory-tutorial",
+   "summary": "ReadTheory 是自適應英文閱讀理解練習平台。從老師註冊、My Classes 建班、學生用班級代碼加入與完成 benchmark，到看 Class Progress 報表與 Basic、School Champion 方案差異。",
+   "date": "2026-12-30",
+   "ts": 1798608302000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "TestGorilla 教學：建立技能測驗評量、公開連結邀請候選人，防作弊設定與方案怎麼選",
+   "link": "https://www.theai.tw/guide/testgorilla-tutorial",
+   "summary": "TestGorilla 是荷蘭的技能測驗招募平台。從 Jobs 建立評量、挑選最多 5 項測驗、公開連結邀請候選人，到防作弊設定與 Assessments、Sourcing 方案差異一次整理。",
+   "date": "2026-12-30",
+   "ts": 1798608302000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "Omnisend 教學：Shopify 購物車放棄信、AI 表單與分群，免費版與 Standard、Pro 怎麼選",
+   "link": "https://www.theai.tw/guide/omnisend-tutorial",
+   "summary": "Omnisend 是電商 email、簡訊與網頁推播行銷平台。從 Shopify 串接、啟用購物車放棄流程、用 AI 建表單與分群，到 Free、Standard、Pro 方案差異一次整理。",
+   "date": "2026-12-30",
+   "ts": 1798608302000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "Move AI 教學：用 iPhone 拍出 3D 動作捕捉，匯入 Blender、Unity 與點數怎麼算",
+   "link": "https://www.theai.tw/guide/move-ai-tutorial",
+   "summary": "Move AI 的 Move One 用一支 iPhone 就能做無標記動作捕捉。這篇從註冊、錄第一段動作、下載 FBX，到 Blender 外掛、Unity 重定向、網頁上傳影片、VTuber 舞蹈分段錄，再整理點數計算、各方案價格與 Genesis 多攝影機系統規格。",
+   "date": "2026-12-30",
+   "ts": 1798608094000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "Topaz Video 教學：舊影片放大 4K、Starlight 修復、補幀慢動作與方案怎麼選",
+   "link": "https://www.theai.tw/guide/topaz-video-ai-tutorial",
+   "summary": "Topaz Video（舊名 Topaz Video AI）是本機算圖的影片修復與放大軟體。這篇從系統需求、試用浮水印、第一段影片的匯入預覽輸出，到 DV 帶修復、人臉、慢動作、防手震與外掛用法，再整理 Personal、Pro、網頁版與 Studio 價格。",
+   "date": "2026-12-30",
+   "ts": 1798608094000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "Stability AI 教學：Stable Audio 做配樂、Signature Model 與自架 SD 3.5",
+   "link": "https://www.theai.tw/guide/stability-ai-tutorial",
+   "summary": "Stability AI 的官方 API 自 2026 年 12 月 10 日起停用影像與 3D，只提供 Stable Audio。這篇從申請金鑰、用 cURL 生成第一段配樂、音效與分軌提示詞，到 Signature Model 訓練流程、點數計價與自架 Stable Diffusion 3.5 的授權，一次說清楚。",
+   "date": "2026-12-30",
+   "ts": 1798608094000,
+   "source": "TheAI 學院"
+  },
+  {
+   "title": "HuggingChat 教學：Omni 自動選模型、手動比較開源模型、接 MCP 工具與額度怎麼買",
+   "link": "https://www.theai.tw/guide/huggingchat-tutorial",
+   "summary": "HuggingChat 是 Hugging Face 的開源模型聊天介面，可在同一視窗比較上百個模型。這篇從登入、確認額度、看懂 Omni 選了哪個模型，到比較模型、附圖提問、接 MCP 與自架 chat-ui，一步一步說明。",
+   "date": "2026-12-30",
+   "ts": 1798608094000,
+   "source": "TheAI 學院"
+  },
   {
    "title": "Google 證實 Gemini 4 兩款模型程式碼遭竊：Hydrogen、Carbon 的權重有沒有外流沒說，台灣企業先查測試環境與員工憑證",
    "link": "https://www.theai.tw/blog/google-gemini-4-hydrogen-carbon-code-theft-testing-environment-2026",
@@ -293,198 +485,6 @@
    "date": "2026-12-29",
    "ts": 1798520717000,
    "source": "Prompts AI 指令庫"
-  },
-  {
-   "title": "限時動態直式背景咒語（Midjourney）",
-   "link": "https://prompts.tw/p/mj-story-vertical-bg",
-   "summary": "生成 9:16 直式背景，上下預留文字區，適合 IG、Threads 限時動態與短影音封面。",
-   "date": "2026-12-29",
-   "ts": 1798520717000,
-   "source": "Prompts AI 指令庫"
-  },
-  {
-   "title": "台灣公寓室內設計提案咒語（Midjourney）",
-   "link": "https://prompts.tw/p/mj-tw-apartment-interior",
-   "summary": "把台灣常見的小坪數公寓空間，快速生成不同風格的室內設計示意圖。",
-   "date": "2026-12-29",
-   "ts": 1798520717000,
-   "source": "Prompts AI 指令庫"
-  },
-  {
-   "title": "品牌吉祥物 Niji 插畫咒語（Midjourney）",
-   "link": "https://prompts.tw/p/mj-niji-mascot",
-   "summary": "用 Niji 模型設計可愛的品牌吉祥物，一次產出多個造型方向。",
-   "date": "2026-12-29",
-   "ts": 1798520717000,
-   "source": "Prompts AI 指令庫"
-  },
-  {
-   "title": "網站橫幅留白主視覺咒語（Midjourney）",
-   "link": "https://prompts.tw/p/mj-hero-banner-copyspace",
-   "summary": "生成一側留白可放標題的橫式主視覺，適合官網首頁、活動頁與廣告橫幅。",
-   "date": "2026-12-29",
-   "ts": 1798520717000,
-   "source": "Prompts AI 指令庫"
-  },
-  {
-   "title": "包裝紙與布料無縫圖樣咒語（Midjourney）",
-   "link": "https://prompts.tw/p/mj-seamless-pattern",
-   "summary": "用 --tile 做可以無限拼接的圖樣，適合禮盒包裝、布料與網頁背景。",
-   "date": "2026-12-29",
-   "ts": 1798520717000,
-   "source": "Prompts AI 指令庫"
-  },
-  {
-   "title": "手作商品俯拍平鋪咒語（Midjourney）",
-   "link": "https://prompts.tw/p/mj-handmade-flatlay",
-   "summary": "生成手作商品的俯拍平鋪圖，適合文創市集、網路賣場主圖與 IG 方圖。",
-   "date": "2026-12-29",
-   "ts": 1798520717000,
-   "source": "Prompts AI 指令庫"
-  },
-  {
-   "title": "夜市小吃美食攝影咒語（Midjourney）",
-   "link": "https://prompts.tw/p/mj-tw-night-market-food",
-   "summary": "把台灣夜市小吃拍成有煙火氣的美食攝影，適合菜單、貼文與店家看板。",
-   "date": "2026-12-29",
-   "ts": 1798520717000,
-   "source": "Prompts AI 指令庫"
-  },
-  {
-   "title": "Citavi 教學：文獻匯入、PDF 摘錄排大綱、Word 插入引用，台灣新台幣價格怎麼選",
-   "link": "https://www.theai.tw/guide/citavi-tutorial",
-   "summary": "Citavi 把蒐集文獻、PDF 畫重點摘錄、依論文大綱整理想法與 Word 插入引用放在同一個專案。這篇依 Citavi 7 手冊一步步做出第一份帶引用的草稿，整理文獻回顧、AI 重點篩選、切換期刊格式等情境，以及 Mac 限制、無中文介面與台灣官方商店價格。",
-   "date": "2026-12-29",
-   "ts": 1798520361000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Harvey 教學：法律 AI 的 Vault 批次審約、Review Tables，台灣事務所的使用限制",
-   "link": "https://www.theai.tw/guide/harvey-tutorial",
-   "summary": "Harvey 是律所與企業法務使用的法律 AI 平台，沒有個人註冊，需組織簽約開通。這篇整理登入方式、Threads 與 Vault 的操作步驟、Review Tables 批次抽取條款的寫法，英文審約、併購資料室、多法域比較等示意情境，以及資料區域、中文與台灣法規支援的限制。",
-   "date": "2026-12-29",
-   "ts": 1798520361000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Keyword Insights 教學：SERP 關鍵字分群、搜尋意圖判讀，繁中限制與點數怎麼算",
-   "link": "https://www.theai.tw/guide/keyword-insights-tutorial",
-   "summary": "Keyword Insights 依 Google 搜尋結果的網址重疊替關鍵字分群，告訴你哪些字寫同一頁、哪些要分開。這篇從 1 美元試用、建立工作區到上傳 XLSX 跑出第一份台灣分群報告，整理分類頁分工、文章互搶排名、代理商交付等情境，以及繁中支援範圍與點數規則。",
-   "date": "2026-12-29",
-   "ts": 1798520361000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Emma AI 教學：用公司文件建 AI 知識助手，串接 Shopify、Notion 與免費 Beta 的限制",
-   "link": "https://www.theai.tw/guide/emma-ai-tutorial",
-   "summary": "Emma AI 讓團隊上傳文件或串接 Shopify、Notion、Google Sheets 等 24 種工具，做出回答內部問題的 AI 助手。這篇一步步建立第一個助手、設計測試題，整理 HR 規章、電商查單、專案文件等示意情境，以及免費 Beta、無中文介面與資料條款不明的限制。",
-   "date": "2026-12-29",
-   "ts": 1798520361000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Gliglish 教學：免費每天 10 分鐘 AI 英文口說練習，面試演練、台灣華語與 Plus 怎麼選",
-   "link": "https://www.theai.tw/guide/gliglish-tutorial",
-   "summary": "Gliglish 讓你跟 AI 老師用講的練外語，免註冊每天 10 分鐘免費。從選語言口音、調語速、點字解釋到文法回饋的每一步，英文面試、泰國點餐、澳洲租屋與台灣華語開場白範例，到 Plus 台灣價格、取消與退款規則一次整理。",
-   "date": "2026-12-29",
-   "ts": 1798520298000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Powtoon 教學：Anything to Video 把文件變動畫內訓片，台灣國語配音、翻譯與點數怎麼算",
-   "link": "https://www.theai.tw/guide/powtoon-tutorial",
-   "summary": "Powtoon 用卡通角色與白板動畫做解說片，Anything to Video 能把 PDF、Word、PPT 直接轉成影片初稿。從範本開始、AI 旁白選台灣口音國語、AI 字幕與匯出 MP4，到多語翻譯、影片配音、AI 頭像點數與各方案匯出限制一次整理。",
-   "date": "2026-12-29",
-   "ts": 1798520298000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Glide 教學：GlideOS 把 Excel 與 Google Sheets 變成內部 App，點數與 MCP 用法",
-   "link": "https://www.theai.tw/guide/glide-tutorial",
-   "summary": "GlideOS 讓 AI 代理讀懂團隊的 Excel 與 Google Sheets，做出桌機與手機都能用的內部 App。從上傳試算表、預覽與發布的每個按鈕，巡檢與盤點 App 提示詞範例，到不會回寫試算表、點數三種模式、MCP 接 Claude 與方案怎麼選一次整理。",
-   "date": "2026-12-29",
-   "ts": 1798520298000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "微軟 VibeVoice 是什麼？免費把 60 分鐘會議轉成逐字稿，但最紅的配音功能已被下架",
-   "link": "https://www.aiposthub.com/microsoft-vibevoice-asr-tts-open-source-guide/",
-   "summary": "微軟開源的 VibeVoice 有 5.7 萬顆星。整理逐字稿、即時語音和多人配音三種功能，哪些還能用、需要什麼電腦、中文表現如何，附官方安裝指令。",
-   "date": "2026-12-29",
-   "ts": 1798519680000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "用 AI 查台灣判決，怎麼避免引用到假判決？免費工具、連接步驟與查證方法",
-   "link": "https://www.aiposthub.com/taiwan-legal-research-ai-tools-judgment-search-guide/",
-   "summary": "想用 ChatGPT 或 Claude 查台灣判決，又怕它編造字號？介紹免費的 Taiwan Legal RAG、司法院與法規資料庫，附連接步驟、提問範例和四步查證法。",
-   "date": "2026-12-29",
-   "ts": 1798519200000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "金融 AI 缺資料怎麼辦？NVIDIA 用 82 輪生成 50 萬筆金融標題",
-   "link": "https://www.aiposthub.com/nvidia-nemo-financial-synthetic-data-finheadlinemix/",
-   "summary": "NVIDIA 以 NeMo Data Designer、NeMo Curator 與 Nemotron 建立 502,536 筆金融合成標題。解析全域語意去重、類別校正、成本與風險。",
-   "date": "2026-12-29",
-   "ts": 1798518720000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "房地產金融文件從數天縮短到數分鐘：AWS 文件智慧案例解析",
-   "link": "https://www.aiposthub.com/built-technologies-aws-document-intelligence-real-estate-finance/",
-   "summary": "Built 把房地產金融文件的分類與擷取從 3～9 天縮短到數分鐘。本文拆解 OCR、切分、schema、信心評估、人審與 rule validation。",
-   "date": "2026-12-29",
-   "ts": 1798518240000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "Amazon Bedrock Managed Knowledge Base：企業如何替 AI Agent 建立搜尋層？",
-   "link": "https://www.aiposthub.com/amazon-bedrock-managed-knowledge-base-enterprise-search/",
-   "summary": "企業 AI Agent 最難的往往不是模型，而是搜尋層。本文拆解 Bedrock Managed Knowledge Base 的 connectors、解析、Agentic Retrieval、ACL、MCP 與選型。",
-   "date": "2026-12-29",
-   "ts": 1798517760000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "Cloudflare EmDash 1.0：網站外掛改用公開登錄與沙箱",
-   "link": "https://www.aiposthub.com/cloudflare-emdash-1-secure-plugin-registry/",
-   "summary": "Cloudflare 發布 EmDash 1.0，一套開源 Astro 內容管理系統，並以 AT Protocol 建立外掛登錄。本文說明它如何兼顧擴充與安全。",
-   "date": "2026-12-29",
-   "ts": 1798517280000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "Kitesurf 更新：瀏覽器正在變成代理可操作的執行環境",
-   "link": "https://www.aiposthub.com/cloudflare-kitesurf-agentic-browser-webmcp/",
-   "summary": "Cloudflare 更新 Kitesurf，加入 WebMCP、終端機渲染與更完整的網頁標準測試。本文說明代理瀏覽器與一般自動化的差異。",
-   "date": "2026-12-29",
-   "ts": 1798516800000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "Claude Desktop 被抓到暗中檢查電腦環境，Anthropic 稱是抓帳號農場的測試、已關閉：哪些有證據、哪些只有官方說法，台灣使用者與 IT 先查版本",
-   "link": "https://www.theai.tw/blog/claude-desktop-umber-finch-device-check-anthropic-2026",
-   "summary": "加密模組、遠端開關、136 個欄位的電腦報告：Claude Desktop 的隱藏檢查確實存在，但「能查什麼」和「真的傳了什麼」是兩回事。Anthropic 說已關閉，測了多少人、資料留多久還沒交代。",
-   "date": "2026-12-29",
-   "ts": 1798508801000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "NVIDIA FLARE Auto-FL 是什麼？讓 AI Agent 自動跑 Federated Learning 研究",
-   "link": "https://www.aiposthub.com/nvidia-flare-auto-fl-ai-agent-research/",
-   "summary": "解析 FLARE Auto-FL 的 program.md、bounded mutation、results.tsv、literature recovery 與 medical VLM 案例。",
-   "date": "2026-12-29",
-   "ts": 1798503480000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "Kumo Tabular 把表格變成預測工具：不用重訓模型，企業還要準備什麼？",
-   "link": "https://www.aiposthub.com/nvidia-kumo-tabular-business-prediction-guide/",
-   "summary": "NVIDIA 表格基礎模型降低試做預測的門檻。從資料標記、時間切分與結果覆核，判斷是否適合自己的業務。",
-   "date": "2026-12-29",
-   "ts": 1798503000000,
-   "source": "AI郵報"
   }
  ]
 }
