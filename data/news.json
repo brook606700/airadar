@@ -1,11 +1,131 @@
 {
- "updatedAt": 1798682903595,
+ "updatedAt": 1798770386906,
  "sources": [
   "TheAI 學院",
   "AI郵報",
   "Prompts AI 指令庫"
  ],
  "items": [
+  {
+   "title": "LLaDA3.0-Air-Preview開放權重：124B混合生成模型，233GiB下載與四GPU門檻怎麼看？",
+   "link": "https://www.aiposthub.com/llada-3-air-preview-open-weights-hardware-self-spec-guide/",
+   "summary": "LLaDA3.0-Air-Preview開放權重：124B混合生成模型，233GiB下載與四GPU門檻怎麼看？。看懂官方條件、實際可用性與首輪驗收。",
+   "date": "2027-01-01",
+   "ts": 1798760700000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Crush 1.2支援ACP：在Zed與JetBrains接續代理工作，先查權限與授權",
+   "link": "https://www.aiposthub.com/crush-1-2-acp-editor-session-permissions-guide/",
+   "summary": "Crush 1.2新增ACP編輯器整合，接續工具、核准與歷史。看懂Zed與JetBrains入口、工具改名、未儲存檔案、模型費用及FSL條件。",
+   "date": "2027-01-01",
+   "ts": 1798760520000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Mundus Dev是什麼？四張照片變3D場景，24GB顯卡、可走範圍與商用限制一次看",
+   "link": "https://www.aiposthub.com/mundus-dev-four-photos-3d-world-24gb-gpu-license-guide-20261231/",
+   "summary": "Mundus Dev開放照片與文字生成3D場景。看懂fast和dev、24GB顯示記憶體、20至64GB下載、SOG與PLY輸出、0.5至1.5公尺限制，以及500萬美元營收門檻與服務授權。",
+   "date": "2027-01-01",
+   "ts": 1798760340000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "啓碁CES 2027預告：Edge AI Box、Wi-Fi 8與毫米波感測，台灣網通廠要交付什麼？",
+   "link": "https://www.aiposthub.com/wnc-ces-2027-edge-ai-box-wifi8-physical-ai/",
+   "summary": "啓碁12月28日公布CES 2027連網AI展示，涵蓋Edge AI Box、Wi-Fi 8、車用通訊與毫米波感測。分清本機AI、衛星備援與工業認證範圍，追蹤台灣網通供應鏈實際交付條件。",
+   "date": "2027-01-01",
+   "ts": 1798760160000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Qwen-Audio-4上線：會議分人逐字稿、配音與可打斷助手，四種模型怎麼選？",
+   "link": "https://www.aiposthub.com/qwen-audio-4-asr-tts-live-speaker-transcription-cost-guide-20261231/",
+   "summary": "Qwen-Audio-4於12月30日上線ASR、串流辨識、TTS與Live。看懂分人逐字稿、熱詞、多語配音與前後台任務，按新加坡國際版核算秒數、字元與待機成本，再選適合的接入路線。",
+   "date": "2027-01-01",
+   "ts": 1798759980000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "NEO真的開始交貨了嗎？1X首批只給親友，開發者與一般家庭還要等什麼？",
+   "link": "https://www.aiposthub.com/1x-neo-first-deliveries-friends-family-2027-developer/",
+   "summary": "1X公布NEO首批交付進度，2026年僅限灣區公司親友預購者。看懂2027開發者資格、一般家庭未定時程、服務中心優先順序，以及機上自主運作宣稱和實際家務驗收的差別。",
+   "date": "2027-01-01",
+   "ts": 1798759800000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Hugging Face Hub 2.9改了什麼？代理身分、登出撤銷與GPU排隊時間怎麼分？",
+   "link": "https://www.aiposthub.com/hugging-face-hub-2-9-oauth-profiles-gpu-queue-guide/",
+   "summary": "Hugging Face Hub 2.9新增代理profile、OAuth登出撤銷與獨立排隊逾時。看懂指定憑證不回退、貼上token的例外，以及模型檔案搬移與驗收。",
+   "date": "2026-12-31",
+   "ts": 1798728120000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "上海「模塑申城」2.0要推2萬台機器人：重點領域智能體普及率85%目標怎麼看？",
+   "link": "https://www.aiposthub.com/shanghai-ai-plan-2028-agents-robots-token-factory-targets/",
+   "summary": "上海12月29日公開模塑申城新版方案，目標2028年重點領域智能體普及率85%、2萬台機器人實景應用。解析算力、Token工廠、OPC及台灣供應鏈如何追蹤試點、資格與正式需求。",
+   "date": "2026-12-31",
+   "ts": 1798727940000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Step Code Desktop是什麼？桌面AI寫程式、Step 5與網站發布先看這些門檻",
+   "link": "https://www.aiposthub.com/step-code-desktop-step-5-project-publishing-guide/",
+   "summary": "Step Code Desktop把Step 5程式代理、專案差異、終端與網站發布放進桌面工作區。看懂Mac與Windows條件、模型費用、shell權限和首個原型驗收。",
+   "date": "2026-12-31",
+   "ts": 1798727760000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "NORA 是什麼？智元AI偶像會記得你，但2027商業版還沒上市",
+   "link": "https://www.aiposthub.com/agibot-nora-embodied-ai-idol-concept-commercial-2027/",
+   "summary": "NORA是智元發表的具身AI偶像概念機，結合對話、表情與實體表演，商業版預計2027年推出。看懂記憶管理、103自由度與台灣零售活動團隊採購前該確認的服務條件。",
+   "date": "2026-12-31",
+   "ts": 1798727580000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "MAGI-2.5 怎麼用？70份參考素材、影片修改與延長，5秒80點該怎麼算？",
+   "link": "https://www.aiposthub.com/magi-25-higgsfield-70-references-edit-extend-credit-guide-20261231/",
+   "summary": "MAGI-2.5在Higgsfield新增70份參考素材、影片修改與前後延長。解析50張圖10段影片10段音訊的上限、4至30秒1080p、5秒80點和舊版差異，先做小樣再安排預算。",
+   "date": "2026-12-31",
+   "ts": 1798727400000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "MiniMax Code 0.9.4開放外掛市場：Skills、MCP核准與Bunny分工怎麼選？",
+   "link": "https://www.aiposthub.com/minimax-code-0-9-4-plugin-marketplace-skills-guide/",
+   "summary": "MiniMax Code 0.9.4將第三方外掛市場開放到公開版本，加入Skills管理、MCP核准與Bunny簡報。看懂安裝條件、遙測預設和首輪驗收。",
+   "date": "2026-12-31",
+   "ts": 1798713900000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "LLaDA3.0-Live 是什麼？開源語音邊聽邊說，打斷回答與交辦電腦工作怎麼分？",
+   "link": "https://www.aiposthub.com/llada30-live-full-duplex-speech-interruption-agent-guide-20261231/",
+   "summary": "LLaDA3.0-Live釋出中英全雙工語音模型與程式。看懂Thinker與Talker、打斷和取消任務差異、單GPU示範與雙GPU服務、效能口徑及外部代理授權，先用可逆小任務驗收。",
+   "date": "2026-12-31",
+   "ts": 1798713720000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Kimi Code CLI 2.12更新：簡體中文介面、會話交接與編輯器取消，升級前查什麼？",
+   "link": "https://www.aiposthub.com/kimi-code-cli-2-12-session-handoff-acp-guide/",
+   "summary": "Kimi Code CLI 2.12加入協調式會話交接、ACP復原與簡體中文介面。看懂終端和編輯器的預設差異、Read工具權限遷移，以及升級前的三項實務驗收。",
+   "date": "2026-12-31",
+   "ts": 1798713540000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "DreamLite2 是什麼？iPhone不到3秒生圖修圖，0.39B與實際下載大小差在哪？",
+   "link": "https://www.aiposthub.com/dreamlite2-on-device-image-editing-iphone-memory-license-20261231/",
+   "summary": "DreamLite2釋出程式與權重，主打手機生成及多圖修改。拆解iPhone17Pro不到3秒的測量範圍、0.39B與整套大小、base和mobile、四張參考圖，以及非商用權重限制。",
+   "date": "2026-12-31",
+   "ts": 1798713360000,
+   "source": "AI郵報"
+  },
   {
    "title": "律果簽 LegalSign.ai 教學：電子合約發送簽署、CLM 合約管理與法樂多 AI 審約方案怎麼選",
    "link": "https://www.theai.tw/guide/legalsign-ai-tutorial",
@@ -365,126 +485,6 @@
    "date": "2026-12-29",
    "ts": 1798534405000,
    "source": "TheAI 學院"
-  },
-  {
-   "title": "Astra AI 教學：上傳講義排讀書計畫、拍照解題與學測練習，Plus 價格與退款條件",
-   "link": "https://www.theai.tw/guide/astra-tutorial",
-   "summary": "Astra AI 是斯洛維尼亞團隊的 AI 家教與備考 App，能用自己的講義、考古題排出讀書計畫，再用模擬口試與筆試驗收。這篇整理考試準備的操作步驟、學測單元練習、家長與老師版用法，台灣 App Store 新台幣價格，以及成績保證退款的實際條件。",
-   "date": "2026-12-29",
-   "ts": 1798534405000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Atlassian Rovo 教學：在 Jira 用白話查工作項目、Confluence 摘要頁面，點數與方案怎麼選",
-   "link": "https://www.theai.tw/guide/atlassian-tutorial",
-   "summary": "Atlassian 的 AI 功能 Rovo 直接長在 Jira 與 Confluence 裡。這篇整理 Ask Rovo、Jira 自然語言搜尋、Confluence 一鍵摘要與建立自訂 Agent 的按鈕步驟，企業網域與方案條件、每人每月點數與隨用隨付規則，以及中文查詢的限制。",
-   "date": "2026-12-29",
-   "ts": 1798534405000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Kinetisense 教學：iPad Pro 無標記 3D 動作評估六步驟、KAMS 分數與診所導入前要問的事",
-   "link": "https://www.theai.tw/guide/kinetisense-tutorial",
-   "summary": "Kinetisense 用有 LiDAR 的 iPad Pro 做無標記 3D 動作評估，六步驟量測姿勢、關節活動度、平衡與坐站，產出 KAMS 分數與矯正建議。從硬體、簡中介面、個資與法規，到初診 SOP、採購提問清單與價格洽詢一次整理，並說明不能取代醫療診斷。",
-   "date": "2026-12-29",
-   "ts": 1798533706000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Songtell 教學：查英文歌詞意義、情緒曲線與測驗怎麼用，Tunelore 猜歌與英文課活用",
-   "link": "https://www.theai.tw/guide/songtell-tutorial",
-   "summary": "Songtell 用 AI 寫歌詞意義解析，每首歌附主題、情緒曲線、選擇題測驗、反向解讀與聆聽情境，熱門歌還有參考來源。從搜尋、Generate 按鈕、Google 登入留言到英文課題單、片語自學與 Tunelore 猜歌，免費怎麼用一次整理。",
-   "date": "2026-12-29",
-   "ts": 1798533706000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Swing Coach 教學：iPhone 揮桿 AI 語音回饋怎麼架、三種視角練什麼，台灣下載限制與訂閱",
-   "link": "https://www.theai.tw/guide/swing-coach-tutorial",
-   "summary": "Swing Coach 用 iPhone 鏡頭追蹤桿頭與身體，每揮完一桿就用語音回饋。從 iOS 26 需求、台灣 App Store 未上架、三種拍攝視角與英中術語對照，到練習場課表、在家空揮、ChatGPT 整理紀錄與月訂年訂怎麼選一次整理。",
-   "date": "2026-12-29",
-   "ts": 1798533706000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Banuba 教學：Face AR SDK 試用 token、Web 與手機整合，TINT 試妝與 MAU 授權怎麼談",
-   "link": "https://www.theai.tw/guide/banuba-tutorial",
-   "summary": "Banuba 是給開發團隊的 AR 元件：Face AR SDK 做即時美顏與 AR 濾鏡，Video Editor SDK 做短影音剪輯，TINT 讓電商網頁試妝。從索取試用 token、跑官方 Web 範例、iOS 與 Android 整合到 Agent Skills，再到 MAU 計價與 TINT 月費一次整理。",
-   "date": "2026-12-29",
-   "ts": 1798533706000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Upsampler 教學：AI 圖片放大到 100MP、影片放大 4K 補幀，免費工具、點數計價與 API 怎麼用",
-   "link": "https://www.theai.tw/guide/upsampler-tutorial",
-   "summary": "Upsampler 是點數計費的 AI 圖片與影片放大平台，圖片可放大到 100 百萬像素、影片到 4K 並補幀到 60fps。從免註冊免費工具與正式平台差在哪、忠實與創意模型怎麼選，到商品圖、老照片、影片放大的點數試算與 API 範例一次整理。",
-   "date": "2026-12-29",
-   "ts": 1798531638000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Reducto 教學：文件解析 API 的 Parse、Extract、Split 呼叫範例，附座標引用、批次折扣與方案",
-   "link": "https://www.theai.tw/guide/reducto-tutorial",
-   "summary": "Reducto 是文件處理 API，把 PDF、掃描檔、試算表轉成附座標的 JSON，也能依 JSON Schema 抽欄位、拆分文件包、分類與填表。從 Studio 取金鑰、cURL 與 Python 呼叫 Parse，到理賠收據抽欄位、貸款文件拆分、RAG 切 chunk 與每千頁計價一次整理。",
-   "date": "2026-12-29",
-   "ts": 1798531638000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Twee 教學：英文老師用 AI 依 CEFR 出閱讀、克漏字與聽力題，派作業、AI 批改與方案怎麼選",
-   "link": "https://www.theai.tw/guide/twee-tutorial",
-   "summary": "Twee 是語言老師的 AI 備課平台，輸入主題、單字表或影片，就能依 CEFR A1 到 C2 產生短文、克漏字與討論題，再派成互動作業讓 AI 批改。從建第一份 lesson、派發與開啟 AI 批改，到免費版不能匯出 PDF、Basic 與 Pro 差在哪一次看懂。",
-   "date": "2026-12-29",
-   "ts": 1798531638000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "StudyGlen 教學：講義變 AI 測驗與 FSRS 閃卡、Anki 匯入、課堂即時問答與點數方案怎麼選",
-   "link": "https://www.theai.tw/guide/studyglen-tutorial",
-   "summary": "StudyGlen 把 PDF、筆記照片、YouTube 與 Anki 牌組轉成測驗、閃卡和教育漫畫，老師還能開最多 50 人的即時問答。從出第一份測驗、設定考試日期排程、匯入 Anki，到簡體介面限制、點數包與 Premium 台灣價格一次整理。",
-   "date": "2026-12-29",
-   "ts": 1798531638000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Audiense 教學：免費 Action 找客群、Discover 受眾分析與六條產品線怎麼選",
-   "link": "https://www.theai.tw/guide/audiense-tutorial",
-   "summary": "Audiense 現在是橫跨社群、門市與電商追蹤的受眾情報平台。這篇用免費的 Audiense Action 走一遍 Find、Validate、Activate 做出活動簡報，附可複製的英文提問，整理 Discover、Enrich、Online 的用法、公開價格與台灣品牌試用前要確認的資料範圍。",
-   "date": "2026-12-29",
-   "ts": 1798531618000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Prolific 教學：線上招募受試者、串接問卷、費用計算與台灣受試者註冊",
-   "link": "https://www.theai.tw/guide/prolific-tutorial",
-   "summary": "Prolific 是英國的線上受試者招募平台，研究者付費招募經驗證的真人填問卷或評估 AI。這篇照官方指南走一遍建立專案、設定 Data collection 與完成路徑、篩選受眾到發布，整理學術費率、最低時薪與成本試算，以及台灣受試者註冊與 PayPal 領款規則。",
-   "date": "2026-12-29",
-   "ts": 1798531618000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "OpenEvidence 教學：醫療人員註冊驗證、臨床提問技巧與台灣醫師使用限制",
-   "link": "https://www.theai.tw/guide/openevidence-tutorial",
-   "summary": "OpenEvidence 是只給醫療專業人員使用的臨床 AI，回答附 NEJM、JAMA 等期刊引用。這篇整理使用條款的資格規定與 NPI 驗證、不開放的地區、Osler 到 Snow 的模型選擇、官方提問五原則與 Collections、Dotflows 用法，以及台灣醫師使用時的限制。",
-   "date": "2026-12-29",
-   "ts": 1798531618000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "LINE WORKS AiNote 教學：CLOVA Note 停止後怎麼開通、轉逐字稿與選方案",
-   "link": "https://www.theai.tw/guide/clova-note-tutorial",
-   "summary": "LINE 版 CLOVA Note 已在 2025 年 7 月底結束，官方接班的是 LINE WORKS AiNote。這篇整理開通服務環境、上傳音檔與錄線上會議的按鈕步驟，繁體中文辨識設定、免費與 Solo 方案差異，以及台灣使用者開通前要先確認的事。",
-   "date": "2026-12-29",
-   "ts": 1798531618000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "用 seed 比較關鍵字差異的咒語組（Midjourney）",
-   "link": "https://prompts.tw/p/mj-seed-ab-test",
-   "summary": "鎖定 --seed 只改一個關鍵字，看清楚每個詞對畫面的影響。",
-   "date": "2026-12-29",
-   "ts": 1798520717000,
-   "source": "Prompts AI 指令庫"
   }
  ]
 }
