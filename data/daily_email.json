@@ -1,5 +1,5 @@
 {
- "generatedAt": 1798770387061,
+ "generatedAt": 1798856717224,
  "date": "2026-12-22",
  "siteUrl": "https://brook606700.github.io/airadar",
  "title": "12 月 22 日 AI 雷達：Muse 全玩法、Claude 5.6、GPT-Ada 與 8 個最新工具",
@@ -64,83 +64,83 @@
  ],
  "latestNews": [
   {
-   "title": "LLaDA3.0-Air-Preview開放權重：124B混合生成模型，233GiB下載與四GPU門檻怎麼看？",
-   "link": "https://www.aiposthub.com/llada-3-air-preview-open-weights-hardware-self-spec-guide/",
-   "summary": "LLaDA3.0-Air-Preview開放權重：124B混合生成模型，233GiB下載與四GPU門檻怎麼看？。看懂官方條件、實際可用性與首輪驗收。",
+   "title": "三星C-Lab CES 2027帶15家新創：AI材料實驗、膝部機器人與即時口譯怎麼看？",
+   "link": "https://www.aiposthub.com/samsung-clab-ces-2027-ai-robotics-startups-validation/",
+   "summary": "三星C-Lab CES 2027預告15家新創，從NanoForge AI材料研發、ReboStep膝部輔助到SconChat即時口譯。分清累計1000團隊、非股權資助、技術驗證、醫療核准與台灣合作條件。",
+   "date": "2027-01-02",
+   "ts": 1798847280000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Stem Fission開放分軌模型：4GB顯存先看哪版，人聲、殘響與素材權利怎麼分？",
+   "link": "https://www.aiposthub.com/stem-fission-open-source-separation-small-4gb-gpu-guide-20261231/",
+   "summary": "Stem Fission開放分軌模型：4GB顯存先看哪版，人聲、殘響與素材權利怎麼分？。依官方資料核對功能、硬體、權利與地區條件，分清可下載或未來上市，保留未實測限制。",
+   "date": "2027-01-02",
+   "ts": 1798847100000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "LG Onspire是什麼？車用AI主代理整合五領域，CES示範不等於台灣新車已可用",
+   "link": "https://www.aiposthub.com/lg-onspire-ai-defined-vehicle-master-agent-ces-2027/",
+   "summary": "LG Onspire整合感測、運算、連線、顯示與AI軟體，預計CES 2027向受邀車廠展示。解析主代理、IVI與ADAS、高通與Gemini合作，以及T-Mobile驗證和台灣量產車可用性的界線。",
+   "date": "2027-01-02",
+   "ts": 1798846920000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Pocketalk發表Z、X與Catch：離線翻譯34語言、桌上口譯和字幕輔助怎麼選？",
+   "link": "https://www.aiposthub.com/pocketalk-z-x-catch-offline-translation-devices-ces-2027/",
+   "summary": "Pocketalk發表Z、X與Catch：離線翻譯34語言、桌上口譯和字幕輔助怎麼選？。依官方資料核對功能、硬體、權利與地區條件，分清可下載或未來上市，保留未實測限制。",
+   "date": "2027-01-02",
+   "ts": 1798846740000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "三星SDI擬全資接手StarPlus：車用電池廠瞄準儲能，為何不等於已拿AI資料中心訂單？",
+   "link": "https://www.aiposthub.com/samsung-sdi-starplus-stellantis-stake-ess-approval/",
+   "summary": "三星SDI StarPlus交易擬收購Stellantis的49%股權，仍待美國能源部核准。解析所有權、車用與儲能用途、客戶驗證及台灣供應鏈判讀，不把ESS方向當成AI資料中心訂單。",
+   "date": "2027-01-02",
+   "ts": 1798846560000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Joi C1-Avatar Turbo開放：單張4090做即時數位人，16GB、540p與CPU外掛怎麼分？",
+   "link": "https://www.aiposthub.com/joi-c1-avatar-turbo-4090-realtime-540p-cpu-companion-guide-20261231/",
+   "summary": "Joi C1-Avatar Turbo於12月28日公開程式與消費級GPU推論路線。看懂4090及50系列顯存、540p與720p、CPU客戶端和GPU服務差別，以及MiniMax H3權重條款。",
+   "date": "2027-01-02",
+   "ts": 1798846380000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "AirJet Mini G3是什麼？2.75毫米散熱晶片稱可移除10W熱量，AI筆電要看哪些實測？",
+   "link": "https://www.aiposthub.com/airjet-mini-g3-solid-state-cooling-ai-laptop-10w/",
+   "summary": "AirJet Mini G3以振動薄膜帶動空氣，厚2.75毫米，廠商稱移熱10W、噪音24dBA。看懂背壓與元件耗電差異、60W PAK模組，以及CES新筆電要驗收的持續效能與台灣供貨條件。",
+   "date": "2027-01-02",
+   "ts": 1798846200000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Refrain是什麼？8張參考圖固定雙角色，ComfyUI檔案、FP8與授權怎麼分？",
+   "link": "https://www.aiposthub.com/refrain-comfyui-two-character-reference-fp8-license-guide-20261231/",
+   "summary": "Refrain是什麼？8張參考圖固定雙角色，ComfyUI檔案、FP8與授權怎麼分？。依官方資料核對功能、硬體、權利與地區條件，分清可下載或未來上市，保留未實測限制。",
    "date": "2027-01-01",
-   "ts": 1798760700000,
+   "ts": 1798814880000,
    "source": "AI郵報"
   },
   {
-   "title": "Crush 1.2支援ACP：在Zed與JetBrains接續代理工作，先查權限與授權",
-   "link": "https://www.aiposthub.com/crush-1-2-acp-editor-session-permissions-guide/",
-   "summary": "Crush 1.2新增ACP編輯器整合，接續工具、核准與歷史。看懂Zed與JetBrains入口、工具改名、未儲存檔案、模型費用及FSL條件。",
+   "title": "oh-my-pi 19.9把媒體工具搬進eval：圖片、語音工作怎麼接，升級規則先查什麼？",
+   "link": "https://www.aiposthub.com/oh-my-pi-19-9-eval-media-workflow-upgrade-guide/",
+   "summary": "oh-my-pi 19.9把圖片與語音移到eval媒體介面，設定和核准規則有不相容變更。分清同步與提交、模型參數調整、實際格式、暫存路徑及獨立媒體額度。",
    "date": "2027-01-01",
-   "ts": 1798760520000,
+   "ts": 1798814700000,
    "source": "AI郵報"
   },
   {
-   "title": "Mundus Dev是什麼？四張照片變3D場景，24GB顯卡、可走範圍與商用限制一次看",
-   "link": "https://www.aiposthub.com/mundus-dev-four-photos-3d-world-24gb-gpu-license-guide-20261231/",
-   "summary": "Mundus Dev開放照片與文字生成3D場景。看懂fast和dev、24GB顯示記憶體、20至64GB下載、SOG與PLY輸出、0.5至1.5公尺限制，以及500萬美元營收門檻與服務授權。",
+   "title": "擷發科CES 2027推AI無人機整合：非紅供應鏈、機上運算與台廠合作要驗什麼？",
+   "link": "https://www.aiposthub.com/microip-ces-2027-uav-edge-ai-non-red-supply-chain/",
+   "summary": "擷發科CES 2027將展出整合飛行、機上AI、地面控制和通訊的無人機方案，以及車載與邊緣運算。分清非紅來源、採購資格、印度商轉與美國展示，掌握台廠合作的驗收條件。",
    "date": "2027-01-01",
-   "ts": 1798760340000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "啓碁CES 2027預告：Edge AI Box、Wi-Fi 8與毫米波感測，台灣網通廠要交付什麼？",
-   "link": "https://www.aiposthub.com/wnc-ces-2027-edge-ai-box-wifi8-physical-ai/",
-   "summary": "啓碁12月28日公布CES 2027連網AI展示，涵蓋Edge AI Box、Wi-Fi 8、車用通訊與毫米波感測。分清本機AI、衛星備援與工業認證範圍，追蹤台灣網通供應鏈實際交付條件。",
-   "date": "2027-01-01",
-   "ts": 1798760160000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "Qwen-Audio-4上線：會議分人逐字稿、配音與可打斷助手，四種模型怎麼選？",
-   "link": "https://www.aiposthub.com/qwen-audio-4-asr-tts-live-speaker-transcription-cost-guide-20261231/",
-   "summary": "Qwen-Audio-4於12月30日上線ASR、串流辨識、TTS與Live。看懂分人逐字稿、熱詞、多語配音與前後台任務，按新加坡國際版核算秒數、字元與待機成本，再選適合的接入路線。",
-   "date": "2027-01-01",
-   "ts": 1798759980000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "NEO真的開始交貨了嗎？1X首批只給親友，開發者與一般家庭還要等什麼？",
-   "link": "https://www.aiposthub.com/1x-neo-first-deliveries-friends-family-2027-developer/",
-   "summary": "1X公布NEO首批交付進度，2026年僅限灣區公司親友預購者。看懂2027開發者資格、一般家庭未定時程、服務中心優先順序，以及機上自主運作宣稱和實際家務驗收的差別。",
-   "date": "2027-01-01",
-   "ts": 1798759800000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "Hugging Face Hub 2.9改了什麼？代理身分、登出撤銷與GPU排隊時間怎麼分？",
-   "link": "https://www.aiposthub.com/hugging-face-hub-2-9-oauth-profiles-gpu-queue-guide/",
-   "summary": "Hugging Face Hub 2.9新增代理profile、OAuth登出撤銷與獨立排隊逾時。看懂指定憑證不回退、貼上token的例外，以及模型檔案搬移與驗收。",
-   "date": "2026-12-31",
-   "ts": 1798728120000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "上海「模塑申城」2.0要推2萬台機器人：重點領域智能體普及率85%目標怎麼看？",
-   "link": "https://www.aiposthub.com/shanghai-ai-plan-2028-agents-robots-token-factory-targets/",
-   "summary": "上海12月29日公開模塑申城新版方案，目標2028年重點領域智能體普及率85%、2萬台機器人實景應用。解析算力、Token工廠、OPC及台灣供應鏈如何追蹤試點、資格與正式需求。",
-   "date": "2026-12-31",
-   "ts": 1798727940000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "Step Code Desktop是什麼？桌面AI寫程式、Step 5與網站發布先看這些門檻",
-   "link": "https://www.aiposthub.com/step-code-desktop-step-5-project-publishing-guide/",
-   "summary": "Step Code Desktop把Step 5程式代理、專案差異、終端與網站發布放進桌面工作區。看懂Mac與Windows條件、模型費用、shell權限和首個原型驗收。",
-   "date": "2026-12-31",
-   "ts": 1798727760000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "NORA 是什麼？智元AI偶像會記得你，但2027商業版還沒上市",
-   "link": "https://www.aiposthub.com/agibot-nora-embodied-ai-idol-concept-commercial-2027/",
-   "summary": "NORA是智元發表的具身AI偶像概念機，結合對話、表情與實體表演，商業版預計2027年推出。看懂記憶管理、103自由度與台灣零售活動團隊採購前該確認的服務條件。",
-   "date": "2026-12-31",
-   "ts": 1798727580000,
+   "ts": 1798814520000,
    "source": "AI郵報"
   }
  ]

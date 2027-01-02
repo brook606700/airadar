@@ -1,11 +1,131 @@
 {
- "updatedAt": 1798770386906,
+ "updatedAt": 1798856716982,
  "sources": [
   "TheAI 學院",
   "AI郵報",
   "Prompts AI 指令庫"
  ],
  "items": [
+  {
+   "title": "三星C-Lab CES 2027帶15家新創：AI材料實驗、膝部機器人與即時口譯怎麼看？",
+   "link": "https://www.aiposthub.com/samsung-clab-ces-2027-ai-robotics-startups-validation/",
+   "summary": "三星C-Lab CES 2027預告15家新創，從NanoForge AI材料研發、ReboStep膝部輔助到SconChat即時口譯。分清累計1000團隊、非股權資助、技術驗證、醫療核准與台灣合作條件。",
+   "date": "2027-01-02",
+   "ts": 1798847280000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Stem Fission開放分軌模型：4GB顯存先看哪版，人聲、殘響與素材權利怎麼分？",
+   "link": "https://www.aiposthub.com/stem-fission-open-source-separation-small-4gb-gpu-guide-20261231/",
+   "summary": "Stem Fission開放分軌模型：4GB顯存先看哪版，人聲、殘響與素材權利怎麼分？。依官方資料核對功能、硬體、權利與地區條件，分清可下載或未來上市，保留未實測限制。",
+   "date": "2027-01-02",
+   "ts": 1798847100000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "LG Onspire是什麼？車用AI主代理整合五領域，CES示範不等於台灣新車已可用",
+   "link": "https://www.aiposthub.com/lg-onspire-ai-defined-vehicle-master-agent-ces-2027/",
+   "summary": "LG Onspire整合感測、運算、連線、顯示與AI軟體，預計CES 2027向受邀車廠展示。解析主代理、IVI與ADAS、高通與Gemini合作，以及T-Mobile驗證和台灣量產車可用性的界線。",
+   "date": "2027-01-02",
+   "ts": 1798846920000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Pocketalk發表Z、X與Catch：離線翻譯34語言、桌上口譯和字幕輔助怎麼選？",
+   "link": "https://www.aiposthub.com/pocketalk-z-x-catch-offline-translation-devices-ces-2027/",
+   "summary": "Pocketalk發表Z、X與Catch：離線翻譯34語言、桌上口譯和字幕輔助怎麼選？。依官方資料核對功能、硬體、權利與地區條件，分清可下載或未來上市，保留未實測限制。",
+   "date": "2027-01-02",
+   "ts": 1798846740000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "三星SDI擬全資接手StarPlus：車用電池廠瞄準儲能，為何不等於已拿AI資料中心訂單？",
+   "link": "https://www.aiposthub.com/samsung-sdi-starplus-stellantis-stake-ess-approval/",
+   "summary": "三星SDI StarPlus交易擬收購Stellantis的49%股權，仍待美國能源部核准。解析所有權、車用與儲能用途、客戶驗證及台灣供應鏈判讀，不把ESS方向當成AI資料中心訂單。",
+   "date": "2027-01-02",
+   "ts": 1798846560000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Joi C1-Avatar Turbo開放：單張4090做即時數位人，16GB、540p與CPU外掛怎麼分？",
+   "link": "https://www.aiposthub.com/joi-c1-avatar-turbo-4090-realtime-540p-cpu-companion-guide-20261231/",
+   "summary": "Joi C1-Avatar Turbo於12月28日公開程式與消費級GPU推論路線。看懂4090及50系列顯存、540p與720p、CPU客戶端和GPU服務差別，以及MiniMax H3權重條款。",
+   "date": "2027-01-02",
+   "ts": 1798846380000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "AirJet Mini G3是什麼？2.75毫米散熱晶片稱可移除10W熱量，AI筆電要看哪些實測？",
+   "link": "https://www.aiposthub.com/airjet-mini-g3-solid-state-cooling-ai-laptop-10w/",
+   "summary": "AirJet Mini G3以振動薄膜帶動空氣，厚2.75毫米，廠商稱移熱10W、噪音24dBA。看懂背壓與元件耗電差異、60W PAK模組，以及CES新筆電要驗收的持續效能與台灣供貨條件。",
+   "date": "2027-01-02",
+   "ts": 1798846200000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Refrain是什麼？8張參考圖固定雙角色，ComfyUI檔案、FP8與授權怎麼分？",
+   "link": "https://www.aiposthub.com/refrain-comfyui-two-character-reference-fp8-license-guide-20261231/",
+   "summary": "Refrain是什麼？8張參考圖固定雙角色，ComfyUI檔案、FP8與授權怎麼分？。依官方資料核對功能、硬體、權利與地區條件，分清可下載或未來上市，保留未實測限制。",
+   "date": "2027-01-01",
+   "ts": 1798814880000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "oh-my-pi 19.9把媒體工具搬進eval：圖片、語音工作怎麼接，升級規則先查什麼？",
+   "link": "https://www.aiposthub.com/oh-my-pi-19-9-eval-media-workflow-upgrade-guide/",
+   "summary": "oh-my-pi 19.9把圖片與語音移到eval媒體介面，設定和核准規則有不相容變更。分清同步與提交、模型參數調整、實際格式、暫存路徑及獨立媒體額度。",
+   "date": "2027-01-01",
+   "ts": 1798814700000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "擷發科CES 2027推AI無人機整合：非紅供應鏈、機上運算與台廠合作要驗什麼？",
+   "link": "https://www.aiposthub.com/microip-ces-2027-uav-edge-ai-non-red-supply-chain/",
+   "summary": "擷發科CES 2027將展出整合飛行、機上AI、地面控制和通訊的無人機方案，以及車載與邊緣運算。分清非紅來源、採購資格、印度商轉與美國展示，掌握台廠合作的驗收條件。",
+   "date": "2027-01-01",
+   "ts": 1798814520000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "Vercel Eve 1.31是什麼？代理交辦可以恢復，部署前先分清工作狀態與核准",
+   "link": "https://www.aiposthub.com/vercel-eve-1-31-durable-agent-delegation-guide/",
+   "summary": "Vercel Eve 1.31統一可恢復代理委派，修正失敗取消狀態，並加入Slack互動控制與舊工作相容處理。分清模型、工具、核准與外部結果，從虛構工作驗收部署。",
+   "date": "2027-01-01",
+   "ts": 1798814340000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "GNM v4 Lite是什麼？38MB臉部追蹤用CPU跑，30fps與表情準確度怎麼看？",
+   "link": "https://www.aiposthub.com/gnm-v4-lite-cpu-face-tracking-38mb-limitations-20261231/",
+   "summary": "GNM v4 Lite是什麼？38MB臉部追蹤用CPU跑，30fps與表情準確度怎麼看？。依官方資料核對功能、硬體、權利與地區條件，分清可下載或未來上市，保留未實測限制。",
+   "date": "2027-01-01",
+   "ts": 1798814160000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "GitHub秘密掃描新增Anthropic OAuth偵測：Claude工具的Token外洩，推送保護開了沒？",
+   "link": "https://www.aiposthub.com/github-secret-scanning-anthropic-oauth-detectors-guide/",
+   "summary": "GitHub秘密掃描新增Anthropic OAuth與Baseten等偵測，Anthropic憑證在推送保護已啟用時預設阻擋。分清公開/私人方案、告警通報、撤銷輪替與結案，先盤點自己管理的專案。",
+   "date": "2027-01-01",
+   "ts": 1798813980000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "奇景LCoS微顯示器亮度35萬nits是什麼？AR眼鏡光源、控制器與整機功耗別混算",
+   "link": "https://www.aiposthub.com/himax-front-lit-lcos-hx7820-ar-display-power-brightness/",
+   "summary": "奇景LCoS新方案於12月30日公布，搭配HX7820，解析35萬nits、1.2流明和250mW光源，以及單眼與雙眼解析度、影像修正與整機功耗的界線。",
+   "date": "2027-01-01",
+   "ts": 1798813800000,
+   "source": "AI郵報"
+  },
+  {
+   "title": "魯肉飯TTS是什麼？3.96MiB台灣國語在瀏覽器朗讀，繁體前端與讀音怎麼驗收？",
+   "link": "https://www.aiposthub.com/luroufan-tts-taiwan-mandarin-browser-wasm-voice-guide-20261231/",
+   "summary": "魯肉飯TTS v3.1使用台灣語料與原生繁體前端，在瀏覽器本機生成語音。看懂3.96MiB整包、與mili-tts的差異、台北101和垃圾等讀音、網頁speak接入與Apache2條件。",
+   "date": "2027-01-01",
+   "ts": 1798800300000,
+   "source": "AI郵報"
+  },
   {
    "title": "LLaDA3.0-Air-Preview開放權重：124B混合生成模型，233GiB下載與四GPU門檻怎麼看？",
    "link": "https://www.aiposthub.com/llada-3-air-preview-open-weights-hardware-self-spec-guide/",
@@ -364,126 +484,6 @@
    "summary": "OtterlyAI 每天把一組問題丟給 ChatGPT、Google AI Overviews、Perplexity 等 12 個 AI 引擎，記錄品牌有沒有被提到、排第幾、引用哪些網址。從 7 天免卡試用、建立品牌報告、批次與 CSV 匯入提示詞、看懂 Share of Voice 與 Brand Visibility Index，到 Recommendations 與點數試算，一次整理。",
    "date": "2026-12-29",
    "ts": 1798542500000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "GetResponse 教學：匯入名單、AI campaign 一次生成登陸頁與歡迎信，免費帳號限制與方案怎麼選",
-   "link": "https://www.theai.tw/guide/getresponse-tutorial",
-   "summary": "GetResponse 是波蘭的 email 行銷平台，把電子報、自動回覆信、登陸頁、網路研討會與線上課程放在同一個帳號。從永久免費帳號與 14 天進階功能、匯入名單與同意確認、用 AI campaign 生成整套活動，到講座提醒信序列、AI 主旨產生器，再到 Starter、Marketer、Creator 怎麼選，一次整理。",
-   "date": "2026-12-29",
-   "ts": 1798542500000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Convex 教學：npx convex dev 建即時清單、mutation 與排程，Claude Code 外掛",
-   "link": "https://www.theai.tw/guide/convex-tutorial",
-   "summary": "Convex 是用 TypeScript 寫的即時後端，前端用 useQuery 訂閱的資料一變畫面就自動更新。照官方 React 快速入門做出第一個即時清單，再寫 mutation、crons.ts 排程、scheduler 延遲取消訂單，並整理 Claude Code 外掛安裝、Vercel 上線設定、區域與 Free、Professional 方案差異。",
-   "date": "2026-12-29",
-   "ts": 1798542500000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Railway 教學：GitHub 部署、Postgres 參照變數、Cron 排程與 MCP，用量上限怎麼設",
-   "link": "https://www.theai.tw/guide/railway-tutorial",
-   "summary": "Railway 把程式碼、Postgres、排程與網域放在同一張畫布，按秒計費，新加坡有 Southeast Asia Metal 區域。從 New Project 部署 GitHub 程式碼庫、設定參照變數接資料庫、用 UTC 寫 Cron Schedule，到 railway setup agent 讓 AI 代理部署，再到 Free、Hobby、Pro 方案與用量硬上限怎麼設，一次整理。",
-   "date": "2026-12-29",
-   "ts": 1798542500000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Anthropic 兩度拒絕交出完整安全報告，英國國會改要「閱覽室」：外界到底能查到什麼？",
-   "link": "https://www.aiposthub.com/uk-parliament-anthropic-metr-report-reading-room/",
-   "summary": "英國國會三次要求看 Anthropic 的完整 METR 報告，兩次被拒，並約 2027 年 2 月 2 日到場說明。整理時間線、刪掉了什麼，以及怎麼判斷 AI 安全報告。",
-   "date": "2026-12-29",
-   "ts": 1798540680000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "自駕車一定要裝光達嗎？馬斯克說會更危險，Waymo 與特斯拉一年後的現況",
-   "link": "https://www.aiposthub.com/self-driving-lidar-vs-camera-only-waymo-tesla-2026/",
-   "summary": "自駕車該裝光達，還是只靠鏡頭？整理馬斯克與 Uber 執行長的爭論、Waymo 上高速公路又召回的經過，以及特斯拉低能見度調查，看懂兩種做法的差別。",
-   "date": "2026-12-29",
-   "ts": 1798540200000,
-   "source": "AI郵報"
-  },
-  {
-   "title": "SE Ranking 教學：建立專案追台灣排名、Website Audit 健檢、AI 搜尋曝光與 MCP 串接",
-   "link": "https://www.theai.tw/guide/se-ranking-tutorial",
-   "summary": "SE Ranking 是排名追蹤、網站健檢、競品研究與 AI 搜尋能見度一套包的 SEO 平台。這篇依官方文件整理建立專案的按鈕步驟、關鍵字額度的乘法算法、繁中關鍵字分組與 Search Console 抽查做法、SE Visible 追蹤 AI 回答，以及在 Claude Code 接 MCP 的指令與方案價格。",
-   "date": "2026-12-29",
-   "ts": 1798537729000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Zendesk AI 教學：建立 AI 專員、開 Copilot、整理繁中知識庫，接 LINE 的台灣客服怎麼用",
-   "link": "https://www.theai.tw/guide/zendesk-tutorial",
-   "summary": "Zendesk 的 AI 分成對顧客的 AI 專員、幫客服草擬回覆的 Copilot，以及兩者共用的知識庫。這篇依官方文件整理建立 AI 專員的每個按鈕步驟、auto assist 設定、LINE 頻道串接，繁體中文支援的實際限制，以及席位價格與已驗證解決的計費方式。",
-   "date": "2026-12-29",
-   "ts": 1798537729000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "LiblibAI 教學：台灣怎麼登入、線上 WebUI 與 LoRA 出圖，積分與會員怎麼算",
-   "link": "https://www.theai.tw/guide/liblib-ai-tutorial",
-   "summary": "LiblibAI（哩布哩布 AI）是中國的 AI 繪圖模型社群，不用顯示卡就能線上跑 WebUI、ComfyUI 與訓練 LoRA，也整合 Seedance、可靈等影片模型。這篇整理登入方式與台灣門號限制、第一張圖的按鈕步驟、電商與國風情境範例、每日免費積分，以及資料管轄與授權要注意的地方。",
-   "date": "2026-12-29",
-   "ts": 1798537729000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "騰訊混元教學：Hunyuan3D 圖片轉 3D、Hy4.1 flash 串 API，台灣註冊限制與隱私怎麼看",
-   "link": "https://www.theai.tw/guide/hunyuan-tutorial",
-   "summary": "騰訊混元（國際品牌 Tencent Hy）的價值在開源權重：Hunyuan3D 2.1 能在自己的 GPU 把商品照轉成 3D，Hy-MT3 能在內網翻譯繁體中文。這篇整理自架步驟與顯示記憶體需求、OpenRouter 呼叫範例、各模型授權差異，以及元寶登入、台灣 App Store 與資安抽測的注意事項。",
-   "date": "2026-12-29",
-   "ts": 1798537729000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "ManyChat 教學：IG 留言自動私訊、Meta 24 小時規則與 WhatsApp 收費，能接 LINE 嗎",
-   "link": "https://www.theai.tw/guide/manychat-tutorial",
-   "summary": "ManyChat 是 IG 留言自動私訊的代表工具，支援 Instagram、Messenger、WhatsApp、TikTok、Telegram、簡訊與 Email，但官方頻道沒有 LINE。從 IG 帳號條件、Meta 私下回覆與 24 小時、7 天規則、WhatsApp 2026 年 10 月起的收費變動，到做出第一個留言拿連結自動化與五個訊息範本，一次整理。",
-   "date": "2026-12-29",
-   "ts": 1798537252000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "CrewAI 教學：uv 安裝、crew.jsonc 定義代理到 Flow 分流，護欄、MCP 與 AMP 部署一次上手",
-   "link": "https://www.theai.tw/guide/crewai-tutorial",
-   "summary": "CrewAI 是 MIT 授權的 Python 多代理框架。照官方快速入門用 uv 安裝、crewai create flow 建專案、寫 researcher.jsonc 與 crew.jsonc，跑出第一份研究報告；再用 Python 寫研究員加編輯的兩段式產文、護欄檢查、MCP 工具、router 分流與 kickoff_for_each，最後整理 AMP 方案與成本。",
-   "date": "2026-12-29",
-   "ts": 1798537252000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Coda 教學：更名 Superhuman Docs 後怎麼建連動表格、按鈕與自動化，Go 與 MCP 怎麼用",
-   "link": "https://www.theai.tw/guide/coda-tutorial",
-   "summary": "Coda 在 2026 年 7 月 8 日更名為 Superhuman Docs，舊文件與 Maker Billing 都保留。從建立第一張請購單表格、寫公式、加按鈕與自動化規則，到 Go in Docs、Packs 接 Slack、MCP 連 Claude Code，再到新訂閱改成 Superhuman 套組價格與 Editor 自動轉付費席位的陷阱，一次整理。",
-   "date": "2026-12-29",
-   "ts": 1798537252000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Vista Social 教學：連社群帳號、發文佇列、統一收件匣與 Ask Vista 代理，方案與加購怎麼算",
-   "link": "https://www.theai.tw/guide/vista-social-tutorial",
-   "summary": "Vista Social 把排程發文、統一收件匣、Google 評論與 AI 助理 Ask Vista 放在同一個後台。從連 FB、IG、Google 商家檔案、排出第一篇貼文、設定發文佇列，到 Agents 每日早報、Skills 週報與 Brain 知識庫，再到四個方案、X 與聆聽加購怎麼算一次整理。",
-   "date": "2026-12-29",
-   "ts": 1798537252000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "Momentic 教學：讓 AI 測試工程師 Mo 找 bug、自動測 PR，YAML 回歸測試與用量計費",
-   "link": "https://www.theai.tw/guide/momentic-tutorial",
-   "summary": "Momentic 是 AI 端對端測試平台，可以讓 AI 測試工程師 Mo 探索網站與 App 回報 bug，也能把關鍵流程寫成存在程式碼庫的 YAML 回歸測試。這篇整理 Mo 第一次探索、GitHub PR 自動測試、CLI 建立測試的步驟，雲端撰寫已棄用的變化，以及按用量計費怎麼估。",
-   "date": "2026-12-29",
-   "ts": 1798534405000,
-   "source": "TheAI 學院"
-  },
-  {
-   "title": "PixelLab 教學：AI 做八方向像素角色、動畫與地圖塊，Aseprite 外掛與 MCP 怎麼接",
-   "link": "https://www.theai.tw/guide/pixellab-tutorial",
-   "summary": "PixelLab 是專做遊戲像素美術的 AI 工具，能產出同一角色的四或八個方向與逐格動畫。這篇整理從免費試用做出第一個八方向角色、Rotate 補方向、地圖塊生成、Aseprite 外掛安裝與 Claude Code 接 MCP 的步驟，以及三個付費級距的月繳與年繳價格。",
-   "date": "2026-12-29",
-   "ts": 1798534405000,
    "source": "TheAI 學院"
   }
  ]
